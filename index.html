@@ -891,5 +891,185 @@
       document.getElementById('successMsg').style.display = 'block';
     }
   </script>
+
+  <!-- ── COMING SOON OVERLAY ── -->
+  <style>
+    #curtain {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: #060b18;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3rem;
+      transition: opacity 1.8s cubic-bezier(0.32, 0.72, 0, 1);
+    }
+    #curtain.hidden {
+      opacity: 0;
+      pointer-events: none;
+    }
+    #curtain canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+    #curtain-logo {
+      position: relative;
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 300;
+      font-size: clamp(5rem, 14vw, 11rem);
+      letter-spacing: 0.07em;
+      background: linear-gradient(180deg,
+        #ffffff 0%, #e2e2e2 12%, #909090 28%,
+        #f4f4f4 42%, #c8c8c8 54%, #6e6e6e 68%,
+        #bababa 82%, #ebebeb 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      filter: drop-shadow(0 2px 6px rgba(0,0,0,0.85));
+    }
+    #curtain-date {
+      position: relative;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 200;
+      font-size: clamp(0.55rem, 1vw, 0.72rem);
+      letter-spacing: 0.45em;
+      color: rgba(200, 212, 220, 0.55);
+      text-transform: uppercase;
+    }
+    #countdown {
+      position: relative;
+      display: flex;
+      gap: 2.5rem;
+      align-items: flex-start;
+    }
+    .cd-unit {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .cd-val {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 300;
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      color: rgba(210, 222, 230, 0.92);
+      letter-spacing: 0.05em;
+      line-height: 1;
+      min-width: 2ch;
+      text-align: center;
+    }
+    .cd-label {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 200;
+      font-size: 0.5rem;
+      letter-spacing: 0.3em;
+      color: rgba(168, 184, 196, 0.45);
+      text-transform: uppercase;
+    }
+    .cd-sep {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 300;
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      color: rgba(168, 184, 196, 0.25);
+      line-height: 1;
+      margin-top: 0;
+    }
+    #curtain-rule {
+      position: relative;
+      width: 1px;
+      height: 40px;
+      background: linear-gradient(to bottom, transparent, rgba(200,212,220,0.3), transparent);
+    }
+  </style>
+
+  <div id="curtain">
+    <canvas id="curtain-stars"></canvas>
+    <div id="curtain-logo">Guji</div>
+    <div id="curtain-rule"></div>
+    <div id="countdown">
+      <div class="cd-unit"><span class="cd-val" id="cd-d">--</span><span class="cd-label">jours</span></div>
+      <span class="cd-sep">·</span>
+      <div class="cd-unit"><span class="cd-val" id="cd-h">--</span><span class="cd-label">heures</span></div>
+      <span class="cd-sep">·</span>
+      <div class="cd-unit"><span class="cd-val" id="cd-m">--</span><span class="cd-label">minutes</span></div>
+      <span class="cd-sep">·</span>
+      <div class="cd-unit"><span class="cd-val" id="cd-s">--</span><span class="cd-label">secondes</span></div>
+    </div>
+    <div id="curtain-date">26 · 06 · 2026 &nbsp;·&nbsp; 06:26</div>
+  </div>
+
+  <script>
+    (function () {
+      var LAUNCH = new Date('2026-06-26T06:26:00').getTime();
+
+      /* starfield on curtain canvas */
+      var cc = document.getElementById('curtain-stars');
+      var ctx = cc.getContext('2d');
+      function resizeCC() { cc.width = window.innerWidth; cc.height = window.innerHeight; }
+      resizeCC();
+      window.addEventListener('resize', resizeCC);
+      var cStars = Array.from({length: 180}, function() {
+        return {
+          x: Math.random(), y: Math.random(),
+          r: Math.random() * 0.9 + 0.2,
+          a: Math.random() * 0.6 + 0.1,
+          s: Math.random() * 0.004 + 0.001
+        };
+      });
+      function drawCurtainStars() {
+        ctx.clearRect(0, 0, cc.width, cc.height);
+        cStars.forEach(function(s) {
+          s.a += s.s * (Math.random() > 0.5 ? 1 : -1);
+          s.a = Math.max(0.05, Math.min(0.75, s.a));
+          ctx.beginPath();
+          ctx.arc(s.x * cc.width, s.y * cc.height, s.r, 0, Math.PI * 2);
+          ctx.fillStyle = 'rgba(200,212,220,' + s.a + ')';
+          ctx.fill();
+        });
+      }
+
+      var curtain = document.getElementById('curtain');
+      var rafId;
+
+      function pad(n) { return String(Math.floor(n)).padStart(2, '0'); }
+
+      function tick() {
+        var now = Date.now();
+        var diff = LAUNCH - now;
+
+        drawCurtainStars();
+
+        if (diff <= 0) {
+          /* launch moment */
+          curtain.classList.add('hidden');
+          setTimeout(function() { curtain.remove(); }, 2000);
+          return;
+        }
+
+        var d = Math.floor(diff / 86400000);
+        var h = Math.floor((diff % 86400000) / 3600000);
+        var m = Math.floor((diff % 3600000) / 60000);
+        var s = Math.floor((diff % 60000) / 1000);
+
+        document.getElementById('cd-d').textContent = pad(d);
+        document.getElementById('cd-h').textContent = pad(h);
+        document.getElementById('cd-m').textContent = pad(m);
+        document.getElementById('cd-s').textContent = pad(s);
+
+        rafId = requestAnimationFrame(tick);
+      }
+
+      /* if already past launch, don't show curtain at all */
+      if (Date.now() >= LAUNCH) {
+        curtain.remove();
+      } else {
+        tick();
+      }
+    })();
+  </script>
 </body>
 </html>
