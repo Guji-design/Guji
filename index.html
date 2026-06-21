@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guji</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Montserrat:wght@200;300&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --night:        #060b18;
+      --night-mid:    #071228;
+      --silver:       #a8b8c4;
+      --silver-light: #bcc9d2;
+      --silver-dim:   rgba(168, 184, 196, 0.52);
+      --silver-faint: rgba(200, 212, 220, 0.10);
+      --ease-out:     cubic-bezier(0.32, 0.72, 0, 1);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--night);
+      color: var(--silver);
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 300;
+      overflow-x: hidden;
+      padding: 1.6rem;
+    }
+
+    /* ── PAGE FRAME ── */
+    #page-frame {
+      position: fixed;
+      inset: 1.6rem;
+      border: 0.5px solid rgba(200, 212, 220, 0.14);
+      border-radius: 2px;
+      pointer-events: none;
+      z-index: 150;
+    }
+
+    /* ── GRAIN OVERLAY ── */
+    body::after {
+      content: '';
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      pointer-events: none;
+      opacity: 0.038;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+      background-size: 160px 160px;
+    }
+
+    /* ── STARFIELD ── */
+    #stars {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    /* ── FLOATING PILL NAV ── */
+    nav {
+      position: fixed;
+      top: 1.5rem;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 200;
+      display: flex;
+      align-items: center;
+      gap: 3rem;
+      padding: 0.8rem 2rem;
+      background: rgba(6, 11, 24, 0.72);
+      border: 0.5px solid rgba(200, 212, 220, 0.13);
+      border-radius: 9999px;
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+      opacity: 0;
+      animation: fadeIn 1s var(--ease-out) 2s forwards;
+    }
+
+    .nav-logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 300;
+      font-size: 1.1rem;
+      letter-spacing: 0.22em;
+      color: var(--silver-light);
+      text-decoration: none;
+    }
+
+    .nav-sep {
+      width: 0.5px;
+      height: 14px;
+      background: var(--silver-faint);
+    }
+
+    .nav-link {
+      font-size: 0.58rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--silver-dim);
+      text-decoration: none;
+      transition: color 0.5s var(--ease-out);
+    }
+    .nav-link:hover { color: var(--silver-light); }
+
+    /* ── HERO ── */
+    .hero {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    /* ── PATCHWORK ── */
+    .patchwork-wrap {
+      position: absolute;
+      width: 94vw;
+      height: 78vh;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+      overflow: hidden;
+      opacity: 0;
+      animation: fadeIn 2s var(--ease-out) 0.3s forwards;
+    }
+
+    .p-photo {
+      position: absolute;
+      object-fit: cover;
+      opacity: 0.40;
+      border: 3.5px solid rgba(255, 255, 255, 0.75);
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.65);
+    }
+
+    /* ── HERO CONTENT ── */
+    .hero-content {
+      position: relative;
+      z-index: 10;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      pointer-events: none;
+    }
+
+    .dates-top {
+      font-size: 0.62rem;
+      letter-spacing: 0.52em;
+      text-transform: uppercase;
+      color: rgba(210, 222, 230, 0.92);
+      text-shadow: 0 1px 6px rgba(6, 11, 24, 1), 0 0 28px rgba(6, 11, 24, 0.9);
+      margin-bottom: 0.65rem;
+      opacity: 0;
+      animation: heroSlide 1s var(--ease-out) 0.6s forwards;
+    }
+
+    .brand-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 300;
+      font-size: clamp(7rem, 18vw, 15rem);
+      line-height: 0.88;
+      padding-bottom: 0.15em;
+      letter-spacing: 0.07em;
+      background: linear-gradient(
+        180deg,
+        #ffffff   0%,
+        #e2e2e2  12%,
+        #909090  28%,
+        #f4f4f4  42%,
+        #c8c8c8  54%,
+        #6e6e6e  68%,
+        #bababa  82%,
+        #ebebeb 100%
+      );
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      filter:
+        drop-shadow(0 2px 6px rgba(0,0,0,0.85))
+        drop-shadow(0 0 40px rgba(6,11,24,0.95));
+      opacity: 0;
+      animation: heroSlide 1.2s var(--ease-out) 0.85s forwards;
+    }
+
+    .hero-rule {
+      width: 0.5px;
+      height: 26px;
+      background: linear-gradient(to bottom, transparent, var(--silver-dim), transparent);
+      margin: 1.4rem auto;
+      opacity: 0;
+      animation: fadeIn 0.8s var(--ease-out) 1.6s forwards;
+    }
+
+    .slogan-fr {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-weight: 300;
+      font-size: clamp(0.9rem, 1.7vw, 1.2rem);
+      line-height: 1.85;
+      color: rgba(228, 236, 242, 0.97);
+      letter-spacing: 0.03em;
+      max-width: 520px;
+      text-shadow: 0 1px 8px rgba(6, 11, 24, 1), 0 0 48px rgba(6, 11, 24, 0.98);
+      opacity: 0;
+      animation: heroSlide 1s var(--ease-out) 1.5s forwards;
+    }
+
+    .slogan-en {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 300;
+      font-size: clamp(0.6rem, 1vw, 0.75rem);
+      line-height: 2.1;
+      color: rgba(200, 212, 220, 0.78);
+      letter-spacing: 0.18em;
+      max-width: 460px;
+      margin-top: 0.8rem;
+      text-shadow: 0 1px 8px rgba(6, 11, 24, 1), 0 0 40px rgba(6, 11, 24, 0.95);
+      opacity: 0;
+      animation: heroSlide 1s var(--ease-out) 1.8s forwards;
+    }
+
+    /* ── SECTION: DATES (Double-Bezel) ── */
+    .section-dates {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1fr 1px 1fr;
+      align-items: stretch;
+      padding: 9rem 10vw;
+      border-top: 0.5px solid var(--silver-faint);
+      gap: 0;
+    }
+
+    .date-shell {
+      background: rgba(200, 212, 220, 0.03);
+      border: 0.5px solid rgba(200, 212, 220, 0.09);
+      padding: 2px;
+      border-radius: 1.5rem;
+    }
+
+    .date-core {
+      background: rgba(7, 18, 40, 0.7);
+      border-radius: calc(1.5rem - 3px);
+      box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.07);
+      padding: 3rem 3.5rem;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+    }
+
+    .date-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 300;
+      font-size: clamp(2.6rem, 5.5vw, 4.8rem);
+      color: var(--silver-light);
+      letter-spacing: 0.08em;
+      line-height: 1;
+      display: block;
+    }
+
+    .date-sub {
+      font-size: 0.56rem;
+      letter-spacing: 0.42em;
+      text-transform: uppercase;
+      color: var(--silver-dim);
+      display: block;
+    }
+
+    .dates-sep-line {
+      width: 0.5px;
+      background: linear-gradient(to bottom, transparent, var(--silver-faint) 40%, var(--silver-faint) 60%, transparent);
+      margin: 2rem 4vw;
+    }
+
+    /* ── SECTION: GALLERY PATCHWORK ── */
+    .gallery-section {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      height: 75vh;
+      border-top: 0.5px solid var(--silver-faint);
+      overflow: hidden;
+    }
+
+    .gallery-wrap {
+      position: relative;
+      width: 100%;
+      height: 100%;
+    }
+
+    .gallery-wrap .p-photo {
+      opacity: 0.72;
+    }
+
+    /* ── SECTION: CONTACT (Double-Bezel) ── */
+    .contact-section {
+      position: relative;
+      z-index: 1;
+      padding: 2rem 5vw 10rem;
+      border-top: 0.5px solid var(--silver-faint);
+    }
+
+    .contact-shell {
+      max-width: 720px;
+      margin: 0 auto;
+      background: rgba(200, 212, 220, 0.025);
+      border: 0.5px solid rgba(200, 212, 220, 0.09);
+      padding: 2px;
+      border-radius: 2rem;
+    }
+
+    .contact-core {
+      background: rgba(6, 11, 24, 0.8);
+      border-radius: calc(2rem - 3px);
+      box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.06);
+      padding: 2.5rem 3rem 2.5rem;
+    }
+
+    .contact-header {
+      margin-bottom: 2rem;
+    }
+
+    .contact-header h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 300;
+      font-size: clamp(2.2rem, 4vw, 3.2rem);
+      color: var(--silver-light);
+      letter-spacing: 0.04em;
+      line-height: 1.1;
+    }
+
+    .contact-header p {
+      font-size: 0.68rem;
+      letter-spacing: 0.14em;
+      color: var(--silver-dim);
+      margin-top: 0.9rem;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+    }
+
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      padding: 1.4rem 0;
+      border-bottom: 0.5px solid var(--silver-faint);
+    }
+
+    .form-field:nth-child(odd)  { padding-right: 2.5rem; }
+    .form-field:nth-child(even) { padding-left: 2.5rem; border-left: 0.5px solid var(--silver-faint); }
+    .form-field.full            { grid-column: 1 / -1; padding-right: 0; padding-left: 0; border-left: none; }
+
+    label {
+      font-size: 0.54rem;
+      letter-spacing: 0.4em;
+      text-transform: uppercase;
+      color: var(--silver-dim);
+      margin-bottom: 0.65rem;
+    }
+
+    input, textarea {
+      background: transparent;
+      border: none;
+      color: var(--silver-light);
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 300;
+      font-size: 0.88rem;
+      letter-spacing: 0.05em;
+      padding: 0;
+      outline: none;
+      width: 100%;
+      caret-color: var(--silver);
+    }
+
+    input::placeholder, textarea::placeholder {
+      color: rgba(200, 212, 220, 0.15);
+    }
+
+    textarea { resize: none; min-height: 100px; line-height: 1.9; }
+
+    .form-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 2.8rem;
+    }
+
+    .form-meta {
+      font-size: 0.58rem;
+      letter-spacing: 0.16em;
+      color: var(--silver-dim);
+    }
+
+    /* ── PILL BUTTON with nested icon ── */
+    button[type="submit"] {
+      background: transparent;
+      border: 0.5px solid rgba(200, 212, 220, 0.3);
+      color: var(--silver-light);
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 300;
+      font-size: 0.6rem;
+      letter-spacing: 0.36em;
+      text-transform: uppercase;
+      padding: 0.85rem 1.1rem 0.85rem 2rem;
+      border-radius: 9999px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+      transition:
+        background 0.5s var(--ease-out),
+        border-color 0.5s var(--ease-out);
+    }
+
+    button[type="submit"]:hover {
+      background: rgba(200, 212, 220, 0.06);
+      border-color: rgba(200, 212, 220, 0.5);
+    }
+
+    button[type="submit"]:active { transform: scale(0.98); }
+
+    .btn-icon {
+      width: 2rem;
+      height: 2rem;
+      border-radius: 50%;
+      background: rgba(200, 212, 220, 0.1);
+      border: 0.5px solid rgba(200, 212, 220, 0.15);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: transform 0.5s var(--ease-out), background 0.5s var(--ease-out);
+    }
+
+    button[type="submit"]:hover .btn-icon {
+      transform: translateX(2px) translateY(-1px) scale(1.08);
+      background: rgba(200, 212, 220, 0.16);
+    }
+
+    .btn-icon svg {
+      width: 12px;
+      height: 12px;
+      stroke: var(--silver-light);
+      fill: none;
+      stroke-width: 1.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .success-msg {
+      display: none;
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 1.05rem;
+      color: var(--silver-light);
+      margin-top: 2rem;
+      opacity: 0.75;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      position: relative;
+      z-index: 1;
+      padding: 2rem 3rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 0.5px solid var(--silver-faint);
+    }
+
+    .f-logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 300;
+      font-size: 1rem;
+      letter-spacing: 0.22em;
+      color: var(--silver-dim);
+    }
+
+    .f-dates {
+      font-size: 0.56rem;
+      letter-spacing: 0.24em;
+      color: rgba(200, 212, 220, 0.25);
+    }
+
+    /* ── SCROLL REVEAL (with blur) ── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      filter: blur(5px);
+      transition:
+        opacity  0.95s var(--ease-out),
+        transform 0.95s var(--ease-out),
+        filter   0.95s var(--ease-out);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+      filter: blur(0);
+    }
+
+    .reveal-delay-1 { transition-delay: 0.12s; }
+    .reveal-delay-2 { transition-delay: 0.26s; }
+    .reveal-delay-3 { transition-delay: 0.42s; }
+
+    /* ── KEYFRAMES ── */
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+
+    @keyframes heroSlide {
+      from { opacity: 0; transform: translateY(20px); filter: blur(8px); }
+      to   { opacity: 1; transform: translateY(0);    filter: blur(0); }
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 768px) {
+      nav {
+        top: 1rem;
+        padding: 0.7rem 1.5rem;
+        gap: 1.8rem;
+      }
+      .patchwork-wrap { width: 98vw; height: 72vh; }
+      .section-dates {
+        grid-template-columns: 1fr;
+        padding: 5rem 1.5rem;
+        gap: 1.5rem;
+      }
+      .dates-sep-line { display: none; }
+      .date-core { padding: 2.2rem 2rem; }
+      .contact-section { padding: 2rem 1rem 7rem; }
+      .contact-core { padding: 2.5rem 1.8rem 2.5rem; }
+      .form-grid { grid-template-columns: 1fr; }
+      .form-field:nth-child(odd)  { padding-right: 0; }
+      .form-field:nth-child(even) { padding-left: 0; border-left: none; }
+      .form-actions { flex-direction: column-reverse; gap: 1.5rem; align-items: flex-start; }
+      footer { flex-direction: column; gap: 1rem; text-align: center; padding: 2rem 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <div id="page-frame"></div>
+  <canvas id="stars"></canvas>
+
+  <!-- FLOATING PILL NAV -->
+  <nav>
+    <a href="#" class="nav-logo">Guji</a>
+    <div class="nav-sep"></div>
+    <a href="#contact" class="nav-link">Contact</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+
+    <div class="hero-content">
+      <p class="dates-top">26.6.2006 &nbsp;&nbsp; 26.6.2026</p>
+      <h1 class="brand-name">Guji</h1>
+      <div class="hero-rule"></div>
+      <p class="slogan-fr">
+        La confiance est la valeur la plus rare.<br>
+        Raison pour laquelle si peu la méritent.
+      </p>
+      <p class="slogan-en">
+        Trust is the rarest of values.<br>
+        Which is why so few earn it.
+      </p>
+    </div>
+  </section>
+
+
+  <!-- PATCHWORK SECTION -->
+  <section class="gallery-section reveal">
+    <div class="gallery-wrap" id="galleryPatchwork"></div>
+  </section>
+
+  <!-- CONTACT (Double-Bezel) -->
+  <section class="contact-section" id="contact">
+    <div class="contact-shell reveal">
+      <div class="contact-core">
+
+        <div class="contact-header">
+          <h2>Prendre contact</h2>
+        </div>
+
+        <form id="contactForm" onsubmit="handleSubmit(event)">
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="fname">Prénom</label>
+              <input type="text" id="fname" name="fname" autocomplete="given-name" required />
+            </div>
+            <div class="form-field">
+              <label for="lname">Nom</label>
+              <input type="text" id="lname" name="lname" autocomplete="family-name" required />
+            </div>
+            <div class="form-field full">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" required />
+            </div>
+            <div class="form-field full">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" required></textarea>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <span class="form-meta">guillaumesoubiraa@gmail.com</span>
+            <button type="submit">
+              Envoyer
+              <span class="btn-icon">
+                <svg viewBox="0 0 16 16" aria-hidden="true">
+                  <line x1="3" y1="13" x2="13" y2="3"/>
+                  <polyline points="6,3 13,3 13,10"/>
+                </svg>
+              </span>
+            </button>
+          </div>
+
+          <p class="success-msg" id="successMsg">
+            Merci. Votre message a bien été reçu.
+          </p>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span class="f-logo">Guji</span>
+    <span class="f-dates">26.6.2006 &nbsp; 26.6.2026</span>
+  </footer>
+
+  <script>
+    /* ── STARFIELD ── */
+    (function () {
+      var canvas = document.getElementById('stars');
+      var ctx    = canvas.getContext('2d');
+
+      function resize() {
+        canvas.width  = window.innerWidth;
+        canvas.height = window.innerHeight;
+        draw();
+      }
+
+      function draw() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        var g = ctx.createLinearGradient(0, 0, 0, canvas.height);
+        g.addColorStop(0,   '#060b18');
+        g.addColorStop(0.5, '#071228');
+        g.addColorStop(1,   '#040910');
+        ctx.fillStyle = g;
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+        for (var i = 0; i < 500; i++) {
+          var x    = Math.random() * canvas.width;
+          var y    = Math.random() * canvas.height;
+          var r    = Math.random() * 1.05;
+          var a    = 0.1 + Math.random() * 0.5;
+          var blue = Math.random() > 0.62;
+          ctx.beginPath();
+          ctx.arc(x, y, r, 0, 6.28);
+          ctx.fillStyle = blue
+            ? 'rgba(150,180,255,' + a + ')'
+            : 'rgba(210,220,238,' + a + ')';
+          ctx.fill();
+        }
+        for (var j = 0; j < 32; j++) {
+          var x2 = Math.random() * canvas.width;
+          var y2 = Math.random() * canvas.height;
+          ctx.beginPath();
+          ctx.arc(x2, y2, 1.1 + Math.random() * 0.75, 0, 6.28);
+          ctx.fillStyle = 'rgba(230,238,255,' + (0.5 + Math.random() * 0.42) + ')';
+          ctx.fill();
+        }
+      }
+
+      window.addEventListener('resize', resize);
+      resize();
+    })();
+
+    /* ── PATCHWORK ── */
+    /* heroPhotos → grands espaces + portraits */
+    var heroPhotos = [
+      'Photos éparses site web/pamir2006 (23).jpg',
+      'Photos éparses site web/pamir2006 (53).jpg',
+      'Photos éparses site web/pamir2006 (62).jpg',
+      'Photos éparses site web/pamir2006 (64).jpg',
+      'Photos éparses site web/pamir2006 (30).jpg',
+      'Photos éparses site web/pamir2006 (31).jpg',
+      'Photos éparses site web/pamir2006 (60).jpg',
+      'Photos éparses site web/pamir2006 (17).jpg',
+      'Photos éparses site web/FE02china2006.jpg',
+      'Photos éparses site web/FE05china2006.jpg',
+      'Photos éparses site web/FE07china2006.jpg',
+      'Photos éparses site web/FE15china2006.jpg',
+      'Photos éparses site web/FE10china2006.jpg',
+      'Photos éparses site web/FE01kashmir2006.jpg',
+      'Photos éparses site web/FE10kashmir2006.jpg',
+      'Photos éparses site web/FE15kashmir2006.jpg',
+      'Photos éparses site web/FE16kashmir2006.jpg',
+      'Photos éparses site web/FE18kashmir2006.jpg',
+      'Photos éparses site web/FE11kashmir2006.jpg',
+      'Photos éparses site web/FE01afgha.jpg',
+      'Photos éparses site web/FE10afgha.jpg',
+      'Photos éparses site web/Tajik2006 (7).jpg',
+      'Photos éparses site web/Tajik2006 (12).jpg',
+      'Photos éparses site web/Tajik2006 (21).jpg',
+      'Photos éparses site web/Tajik2006 (28).jpg',
+      'Photos éparses site web/Tajik2006 (32).jpg',
+      'Photos éparses site web/Tajik2006 (36).jpg',
+      'Photos éparses site web/Tajik2006 (46).jpg',
+      'Photos éparses site web/Kulilal (01).jpg.jpg',
+      'Photos éparses site web/Kulilal (3).jpg',
+      'Photos éparses site web/FE05panjshir2006.jpg',
+      'Photos éparses site web/FE06panjshir2006.jpg',
+      'Photos éparses site web/FE29panjshir2006.jpg',
+      'Photos éparses site web/FE36panjshir2006.jpg',
+      'Photos éparses site web/FE39panjshir2006.jpg',
+      'Photos éparses site web/FE50panjshir2006.jpg',
+      'Photos éparses site web/Mada JB/DSC_0004.jpg',
+      'Photos éparses site web/Mada JB/DSC_0064.jpg',
+      'Photos éparses site web/Mada JB/DSC_0917.jpg'
+    ];
+
+    /* galleryPhotos → scènes, rencontres, Madagascar, 2 bijoux max */
+    var galleryPhotos = [
+      'Photos éparses site web/FE23panjshir2006.jpg',
+      'Photos éparses site web/FE32panjshir2006.jpg',
+      'Photos éparses site web/FE07panjshir2006.jpg',
+      'Photos éparses site web/FE21panjshir2006.jpg',
+      'Photos éparses site web/Kulilal (10).jpg',
+      'Photos éparses site web/FE08jagdalek2006.jpg',
+      'Photos éparses site web/FE09jagdalek2006.jpg',
+      'Photos éparses site web/FE10jagdalek2006.jpg',
+      'Photos éparses site web/FE12jagdalek2006.jpg',
+      'Photos éparses site web/Tajik2006 (35).jpg',
+      'Photos éparses site web/Mada JB/DSC_0016.jpg',
+      'Photos éparses site web/Mada JB/DSC_0026.jpg',
+      'Photos éparses site web/Mada JB/DSC_0067.jpg',
+      'Photos éparses site web/Mada JB/DSC_0144.jpg',
+      'Photos éparses site web/Mada JB/DSC_0166.jpg',
+      'Photos éparses site web/Mada JB/DSC_0188.jpg',
+      'Photos éparses site web/Mada JB/DSC_0236.jpg',
+      'Photos éparses site web/Mada Vince/DSC_2823.jpg',
+      'Photos éparses site web/Mada Vince/DSC_2927.jpg',
+      'Photos éparses site web/Mada Vince/DSC_2965.jpg',
+      'Photos éparses site web/Mada Vince/DSC_3091.jpg',
+      'Photos éparses site web/Mada Vince/DSC_3343.jpg',
+      'Photos éparses site web/Mada Vince/DSC_3353.jpg',
+      'Photos éparses site web/Mada Vince/DSC_3666.jpg',
+      'Photos éparses site web/Mada Vince/DSC_3762.jpg',
+      'Photos éparses site web/Mada Vince/DSC_3877.jpg',
+      'Photos éparses site web/Mada Vince/DSC_4728.jpg',
+      'Photos éparses site web/Mada Vince/DSC_4812.jpg',
+      'Photos éparses site web/Mada Vince/DSC_4869.jpg',
+      'Photos éparses site web/Mada Vince/DSC_4880.jpg',
+      'Photos éparses site web/Mada Vince/DSC_5112.jpg',
+      'Photos éparses site web/Mada Vince/DSC_5204.jpg',
+      'Photos éparses site web/IMG-20221012-WA0017.jpg',
+      'Photos éparses site web/IMG-20221012-WA0020.jpg'
+    ];
+
+    function shuffle(arr) {
+      for (var i = arr.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var t = arr[i]; arr[i] = arr[j]; arr[j] = t;
+      }
+      return arr;
+    }
+
+    function buildPatchwork() {
+      var wrap = document.getElementById('patchwork');
+      var W = wrap.offsetWidth;
+      var H = wrap.offsetHeight;
+      var cx = W / 2;
+      var cy = H / 2;
+      var COLS = 10;
+      var ROWS = Math.ceil(allPhotos.length / COLS) + 1;
+      var cellW = W / COLS;
+      var cellH = H / ROWS;
+      var PW = cellW * 1.18;
+      var PH = cellH * 1.18;
+      var photos = shuffle(heroPhotos.slice());
+      var placed = 0;
+
+      for (var row = 0; row < ROWS && placed < photos.length; row++) {
+        for (var col = 0; col < COLS && placed < photos.length; col++) {
+          var baseCx = col * cellW + cellW / 2;
+          var baseCy = row * cellH + cellH / 2;
+          var jx  = (Math.random() - 0.5) * cellW * 0.42;
+          var jy  = (Math.random() - 0.5) * cellH * 0.42;
+          var x   = baseCx - PW / 2 + jx;
+          var y   = baseCy - PH / 2 + jy;
+          var rot = (Math.random() - 0.5) * 16;
+          var img = document.createElement('img');
+          img.src = photos[placed];
+          img.className = 'p-photo';
+          img.style.width     = PW + 'px';
+          img.style.height    = PH + 'px';
+          img.style.left      = x + 'px';
+          img.style.top       = y + 'px';
+          img.style.transform = 'rotate(' + rot + 'deg)';
+          img.style.zIndex    = Math.floor(Math.random() * 8);
+          wrap.appendChild(img);
+          placed++;
+        }
+      }
+    }
+
+    /* hero patchwork removed — photos all in gallery section */
+
+    /* ── GALLERY PATCHWORK ── */
+    function buildGalleryPatchwork() {
+      var wrap = document.getElementById('galleryPatchwork');
+      if (!wrap) return;
+      var W = wrap.offsetWidth;
+      var H = wrap.offsetHeight;
+
+      var COLS = 10;
+      var photos = shuffle(heroPhotos.concat(galleryPhotos));
+      var cellW = W / COLS;
+      var cellH = H / Math.ceil(photos.length / COLS);
+      var PW = cellW * 1.15;
+      var PH = cellH * 1.15;
+      var placed = 0;
+      var ROWS = Math.ceil(photos.length / COLS);
+
+      for (var row = 0; row < ROWS && placed < photos.length; row++) {
+        for (var col = 0; col < COLS && placed < photos.length; col++) {
+          var baseCx = col * cellW + cellW / 2;
+          var baseCy = row * cellH + cellH / 2;
+          var jx = (Math.random() - 0.5) * cellW * 0.4;
+          var jy = (Math.random() - 0.5) * cellH * 0.4;
+          var x   = baseCx - PW / 2 + jx;
+          var y   = baseCy - PH / 2 + jy;
+          var rot = (Math.random() - 0.5) * 14;
+          var img = document.createElement('img');
+          img.src = photos[placed];
+          img.className = 'p-photo';
+          img.style.width     = PW + 'px';
+          img.style.height    = PH + 'px';
+          img.style.left      = x + 'px';
+          img.style.top       = y + 'px';
+          img.style.transform = 'rotate(' + rot + 'deg)';
+          img.style.zIndex    = Math.floor(Math.random() * 8);
+          wrap.appendChild(img);
+          placed++;
+        }
+      }
+    }
+
+    window.addEventListener('load', buildGalleryPatchwork);
+
+    /* ── SCROLL REVEAL ── */
+    (function () {
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+
+      document.querySelectorAll('.reveal').forEach(function (el) {
+        observer.observe(el);
+      });
+    })();
+
+    /* ── FORM ── */
+    function handleSubmit(e) {
+      e.preventDefault();
+      document.querySelectorAll('#contactForm input, #contactForm textarea, #contactForm button')
+        .forEach(function (el) { el.disabled = true; });
+      document.getElementById('successMsg').style.display = 'block';
+    }
+  </script>
+</body>
+</html>

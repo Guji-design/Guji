@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx skills *)",
+      "PowerShell(npx skills add https://github.com/Leonxlnx/taste-skill)",
+      "PowerShell(winget install OpenJS.NodeJS --silent; $env:PATH = [System.Environment]::GetEnvironmentVariable\\('PATH','Machine'\\) + ';' + [System.Environment]::GetEnvironmentVariable\\('PATH','User'\\); node --version)",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\Guillaume\\\\Desktop\\\\Mes sites web\" -Recurse -File | Where-Object { $_.Length -gt 50MB } | Select-Object Name, @{N='Mo';E={[math]::Round\\($_.Length/1MB,1\\)}})"
+    ]
+  }
+}
