@@ -32,6 +32,10 @@ python3 scripts/mesurer.py filets accueil   # compare la position des sections a
 - Polices Google Fonts : EB Garamond (texte) et Montserrat (menu, pied de page).
 - **Déploiement** : l'hébergement récupère le dépôt Git, dont la racine est la racine du site.
   Rien à compiler : pousser suffit. `.htaccess` bloque `inc/`, `data/`, `docs/`, `scripts/`…
+  Hébergeur : Hostinger (LiteSpeed). Le **staging** (branche `develop`) est protégé par mot de passe
+  (utilisateur `guillaumesoubira`, empreinte dans `.htpasswd`) ; la règle de `.htaccess` dépend du nom
+  d'hôte (libre sur guji.fr, www.guji.fr, local.guji.fr, localhost) et est identique dans `main`.
+  Le chemin absolu de `AuthUserFile` doit correspondre au compte Hostinger du staging.
 - **Formulaire de contact** : envoi SMTP par `inc/contact-form.php` + `inc/mailer.php`. Les
   identifiants ne sont jamais versionnés : `../guji-config.php` (au-dessus de la racine du site)
   ou `inc/config.local.php` (ignoré par Git), sur le modèle de `inc/config.local.example.php`.

@@ -1,15 +1,23 @@
 # Le dépôt est publié tel quel à la racine de l'hébergement.
 
 # Authentification (identifiant « guillaumesoubira ») sur le staging UNIQUEMENT.
-# Règle par nom d'hôte, donc identique dans toutes les branches (develop et main) :
-# aucune protection sur guji.fr, www.guji.fr, local.guji.fr ni localhost ; tout autre
-# nom d'hôte (ex. le sous-domaine de staging) demande le mot de passe.
-# Le mot de passe n'est pas stocké : seule son empreinte SHA-1 (identifiant:mot de passe) l'est.
-# Pour le changer : printf '%s' 'guillaumesoubira:NOUVEAU_MOT_DE_PASSE' | sha1sum
-<If "%{HTTP_HOST} !~ m#^((www|local)\.)?guji\.fr(:[0-9]+)?$|^(localhost|127\.0\.0\.1)(:[0-9]+)?$#i && !(%{HTTP:Authorization} =~ m#^Basic (.+)$# && sha1(unbase64($1)) == '736aeca864bca3dfc94475b4c975b5d200eee0e5')">
-  Header always set WWW-Authenticate 'Basic realm="Staging Label Guji", charset="UTF-8"'
-  Redirect 401 /
-</If>
+# Compatible Apache et LiteSpeed (Hostinger). La règle dépend du nom d'hôte, pas de la branche :
+# le fichier est donc identique dans develop et dans main, rien à retirer à la fusion.
+#   - guji.fr, www.guji.fr, local.guji.fr, localhost : accès libre (variable PUBLIC_SITE) ;
+#   - tout autre nom d'hôte (le sous-domaine de staging) : identifiant et mot de passe demandés.
+# AuthUserFile : chemin ABSOLU de .htpasswd sur le serveur de staging (à adapter si le compte change).
+# Sur la production, ce fichier n'est jamais lu (accès libre).
+# Nouveau mot de passe : htpasswd -m -c .htpasswd guillaumesoubira
+AuthType Basic
+AuthName "Staging Label Guji"
+AuthUserFile "/home/VOTRE_COMPTE/domains/staging.guji.fr/public_html/.htpasswd"
+SetEnvIfNoCase Host "^((www|local)\.)?guji\.fr(:[0-9]+)?$" PUBLIC_SITE
+SetEnvIfNoCase Host "^(localhost|127\.0\.0\.1)(:[0-9]+)?$" PUBLIC_SITE
+Order Deny,Allow
+Deny from all
+Allow from env=PUBLIC_SITE
+Require valid-user
+Satisfy Any
 
 DirectoryIndex index.php index.html
 ErrorDocument 404 /404.php
@@ -17,9 +25,7 @@ Options -Indexes
 
 # Sources, réglages et outils : jamais servis directement.
 RedirectMatch 404 ^/(inc|data|docs|scripts|node_modules|\.agents|\.claude|\.cursor|\.captures|\.git)(/|$)
-<FilesMatch "^(AGENTS\.md|CLAUDE\.md|package(-lock)?\.json|\.gitignore|\.htaccess)$">
-  Require all denied
-</FilesMatch>
+RedirectMatch 404 ^/(AGENTS\.md|CLAUDE\.md|package(-lock)?\.json|\.gitignore|\.ht[a-z]*)$
 
 # Taille maximale des envois du formulaire (pièces jointes : 10 Mo en tout, cf. inc/config.php).
 <IfModule mod_php.c>
