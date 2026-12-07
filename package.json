@@ -1,0 +1,14 @@
+{
+  "name": "label-guji-site",
+  "private": true,
+  "description": "Site guji.fr — Label Guji, gemmologue et négociant à Bangkok (PHP)",
+  "type": "module",
+  "scripts": {
+    "dev": "php -S localhost:8090 scripts/router.php",
+    "lint": "find . -name '*.php' -not -path './node_modules/*' -exec php -l {} \\; | grep -v 'No syntax errors'; true",
+    "capture": "node scripts/capture.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.2"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "jalons": [
+    { "date": "1996", "lead": "Madagascar.", "text": "I arrive as a high-school student." },
+    { "date": "2005", "lead": "", "text": "I meet Vincent Pardieu and Richard Hughes." },
+    { "date": "2006", "lead": "Gem-A, London", "text": ": FGA diploma (no. 713.349). AIGS, Bangkok: treatments and synthetics." },
+    { "date": "2007–2010", "lead": "Soagems, Tana.", "text": "I found and run a gem trading company." },
+    { "date": "2015–2019", "lead": "Colorline, Ilakaka.", "text": "Trading, cutting workshop, jewellery production, showroom." },
+    { "date": "2024", "lead": "", "text": "I settle in Thailand, in Bangkok." },
+    { "date": "2025–2026", "lead": "Idyl.", "text": "Coordinating production in Bangkok for a Europe-based brand." },
+    { "date": "2026", "lead": "Label Guji.", "text": "I set up my own business in Bangkok." }
+  ],
+  "etapes": [
+    { "date": "1996", "lead": "Madagascar.", "text": "I arrive as a high-school student. I return in 2002, 2004 and 2005 for internships with a sapphire cutting and mining company." },
+    { "date": "2005", "lead": "", "text": "I meet Vincent Pardieu and Richard Hughes, and tell them I want to explore new ground." },
+    { "date": "2005–2006", "lead": "Gem-A, London.", "text": "Studies and FGA diploma, awarded in 2006 (no. 713.349)." },
+    { "date": "2006", "lead": "AIGS, Bangkok.", "text": "Training in treatments and synthetics." },
+    { "date": "2006–2007", "lead": "Thailand and study trips.", "text": "One-month cutting internship at Expert Gems, Chanthaburi. Central Asia in 2006 (Pakistan, Afghanistan, Tajikistan, China); Kenya in 2007." },
+    { "date": "October 2006 – April 2007", "lead": "Emmanuel Piat Company, Bangkok and Chanthaburi.", "text": "Gem buyer: market study of calibrated sapphires, rubies and coloured stones for French high-jewellery houses." },
+    { "date": "2007–2010", "lead": "Soagems, Tana.", "text": "I found and run a gem trading company (rough, cut, lapidary) in Antsirabe and Ilakaka." },
+    { "date": "2008", "lead": "Madagascar.", "text": "I assist Vincent Pardieu on a field expedition." },
+    { "date": "2008–2009", "lead": "SMDA, Tana.", "text": "Operations manager: mining development (mica, jasper, feldspar, quartz), land acquisition, business trips to Sainte-Marie-aux-Mines, Bangkok and Hong Kong." },
+    { "date": "2010–2015", "lead": "Madagascar.", "text": "Discovering the south-west through work outside gems." },
+    { "date": "2015–2019", "lead": "Colorline, Ilakaka.", "text": "Precious stone trading, cutting workshop, jewellery production, showroom." },
+    { "date": "2020–2022", "lead": "Madagascar.", "text": "Covid, and with it a change of activity." },
+    { "date": "2022–2023", "lead": "Back to gems.", "text": "After covid, I resume work with Colorline from the capital, Tana." },
+    { "date": "2024", "lead": "", "text": "I settle in Thailand, in Bangkok." },
+    { "date": "May 2025 – September 2026", "lead": "Idyl.", "text": "Coordinating production in Bangkok for a Europe-based brand." },
+    { "date": "2026", "lead": "Label Guji.", "text": "I set up my own business in Bangkok." }
+  ],
+  "terrains": [11, 12, 13, 14],
+  "references": [
+    { "photo": 15, "name": "Richard Hughes" },
+    { "photo": 16, "name": "Vincent Pardieu" },
+    { "photo": 17, "name": "Emmanuel and Eric PIAT" },
+    { "photo": 18, "name": "Vlad Yavorskyy" }
+  ]
+}

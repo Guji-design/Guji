@@ -1,0 +1,7 @@
+node_modules/
+.captures/
+.DS_Store
+*.log
+
+# Identifiants SMTP du formulaire (voir inc/config.local.example.php)
+inc/config.local.php

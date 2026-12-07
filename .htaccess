@@ -1,0 +1,16 @@
+# Le dépôt est publié tel quel à la racine de l'hébergement.
+DirectoryIndex index.php index.html
+ErrorDocument 404 /404.php
+Options -Indexes
+
+# Sources, réglages et outils : jamais servis directement.
+RedirectMatch 404 ^/(inc|data|docs|scripts|node_modules|\.agents|\.claude|\.cursor|\.captures|\.git)(/|$)
+<FilesMatch "^(AGENTS\.md|CLAUDE\.md|package(-lock)?\.json|\.gitignore|\.htaccess)$">
+  Require all denied
+</FilesMatch>
+
+# Taille maximale des envois du formulaire (pièces jointes : 10 Mo en tout, cf. inc/config.php).
+<IfModule mod_php.c>
+  php_value upload_max_filesize 12M
+  php_value post_max_size 14M
+</IfModule>

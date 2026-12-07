@@ -1,0 +1,31 @@
+[
+  {
+    "theme": "Orders and lead times",
+    "items": [
+      { "q": "How do I place an order?", "a": "Through the contact form. Describe your request; I reply within 48 hours." },
+      { "q": "What are the lead times?", "a": "They depend on the stone or the piece. I give them once I have reviewed your request." },
+      { "q": "Do you work in small quantities?", "a": "Yes, from a single piece to a series." }
+    ]
+  },
+  {
+    "theme": "Gems and reports",
+    "items": [
+      { "q": "Who signs the report?", "a": "An independent laboratory: Lotus Gemology, GIA, AIGS or GIT, chosen with you. I do not sign it." },
+      { "q": "Why “report” rather than “certificate”?", "a": "Words matter: what a laboratory issues is a gemmological report." },
+      { "q": "Which laboratory?", "a": "Lotus Gemology, GIA, AIGS or GIT, depending on the stone, its use and the budget." },
+      { "q": "Are the stones treated?", "a": "" },
+      { "q": "Where do the stones come from?", "a": "" },
+      { "q": "Natural or synthetic?", "a": "" }
+    ]
+  },
+  {
+    "theme": "Shipping, payment, confidentiality",
+    "items": [
+      { "q": "How does the piece travel?", "a": "I arrange and handle shipping with the carriers known in the trade (Ferrari, Malca-Amit, DHL, FedEx)." },
+      { "q": "What about customs?", "a": "Assessed case by case, as it necessarily depends on each destination." },
+      { "q": "How can I reach you?", "a": "By email and WhatsApp. A first call is always welcome for an initial contact." },
+      { "q": "How do I pay?", "a": "" },
+      { "q": "Do my designs remain confidential?", "a": "" }
+    ]
+  }
+]

@@ -1,0 +1,31 @@
+[
+  {
+    "theme": "Commande et délais",
+    "items": [
+      { "q": "Comment passer commande ?", "a": "Par le formulaire de contact. Vous décrivez votre demande ; je réponds sous 48 heures." },
+      { "q": "Quels délais ?", "a": "Ils dépendent de la pierre ou de la pièce. Je les indique après examen de votre demande." },
+      { "q": "Travaillez-vous en petite quantité ?", "a": "Oui, de la pièce unique à la série." }
+    ]
+  },
+  {
+    "theme": "Gemmes et rapports",
+    "items": [
+      { "q": "Qui signe le rapport ?", "a": "Un laboratoire tiers : Lotus Gemology, GIA, AIGS ou GIT, choisi avec vous. Je ne le signe pas." },
+      { "q": "Pourquoi « rapport d'expertise » et non « certificat » ?", "a": "Les mots ont de l'importance, le rapport d'un laboratoire est un rapport d'expertise gemmologique." },
+      { "q": "Quel laboratoire ?", "a": "Lotus Gemology, GIA, AIGS ou GIT, selon la pierre, l'usage et le budget." },
+      { "q": "Les pierres sont-elles traitées ?", "a": "" },
+      { "q": "D'où viennent les pierres ?", "a": "" },
+      { "q": "Naturelles ou synthétiques ?", "a": "" }
+    ]
+  },
+  {
+    "theme": "Expédition, paiement, confidentialité",
+    "items": [
+      { "q": "Comment la pièce voyage-t-elle ?", "a": "J'organise et j'assure l'expédition avec les transporteurs connus sur la place (Ferrari, Malca-Amit, DHL, FedEx)." },
+      { "q": "Et la douane ?", "a": "À étudier au cas par cas, et forcément propre à chaque destination." },
+      { "q": "Comment vous contacter ?", "a": "Email et WhatsApp. Un premier appel est toujours apprécié pour un premier contact." },
+      { "q": "Comment payer ?", "a": "" },
+      { "q": "Mes conceptions restent-elles confidentielles ?", "a": "" }
+    ]
+  }
+]

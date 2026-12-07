@@ -1,0 +1,60 @@
+{
+  "articles": [
+    {
+      "photo": 30,
+      "title": "“Nothing will escape artificial intelligence!”",
+      "shortSource": "GEMMES, no. 8, autumn 2026 (in French)",
+      "source": "GEMMES, journal of the Association Gemmologie & Francophonie, no. 8, autumn 2026 (Market section), in French",
+      "summary": "Artificial intelligence accelerates an old ambition: to measure, classify and predict. The article looks at its effect on the gem and jewellery trade, and at ways to adopt it without giving up on trust.",
+      "links": { "origin": "", "publisher": "", "pdf": "" }
+    },
+    {
+      "photo": 31,
+      "title": "“Gonzague Zurstrassen, a creative obsession”",
+      "shortSource": "GEMMES, no. 7, spring 2026 (in French)",
+      "source": "GEMMES, no. 7, spring 2026 (Interviews section), in French",
+      "summary": "An interview with a jewellery designer based in Thailand: from discovering stones to opening his own shop, between trading and design.",
+      "links": { "origin": "", "publisher": "", "pdf": "" }
+    },
+    {
+      "photo": 32,
+      "title": "“Madagascar and the mining challenge: reading the 2025 assessment report”",
+      "shortSource": "GEMMES, no. 6, autumn 2025 (in French)",
+      "source": "GEMMES, no. 6, autumn 2025, in French",
+      "summary": "A reading of the 157-page report published in July 2025 by the African Minerals Development Centre: exceptional geological potential, widespread poverty, and the place of artisanal mining.",
+      "links": { "origin": "", "publisher": "", "pdf": "" }
+    },
+    {
+      "photo": 33,
+      "title": "“Between two facets of the gem world: Madagascar and Thailand”",
+      "shortSource": "AFG journal, no. 224, December 2024 (in French)",
+      "source": "Journal of the Association française de gemmologie, no. 224, December 2024, in French",
+      "summary": "The gem chain is segmented, from mine to jewel. The article follows two of its links: Thailand, capital of the coloured-stone trade and of treatments, and Madagascar, a treasure island explored late.",
+      "links": { "origin": "", "publisher": "", "pdf": "" }
+    },
+    {
+      "photo": 34,
+      "title": "“Madagascar, ever more recognition for its mineral wealth”",
+      "shortSource": "News section, June 2017 (in French)",
+      "source": "News section, June 2017, in French",
+      "summary": "A presentation of Gemstones, the third volume in Vlad Yavorskyy's book series, to which I contributed: a book of photographs and stories in which Ilakaka holds a significant place.",
+      "links": { "origin": "", "publisher": "", "pdf": "" }
+    },
+    {
+      "photo": 35,
+      "title": "“Travelling Burma”",
+      "shortSource": "SSEF Alumni, 2007",
+      "source": "SSEF Alumni, 2007 (alumni association of the Swiss Gemmological Institute SSEF)",
+      "summary": "My very first article: a travel account of Burma, in words and pictures.",
+      "links": { "origin": "", "publisher": "", "pdf": "" }
+    }
+  ],
+  "youtube": { "photo": 36, "url": "" },
+  "videos": [
+    { "photo": 37, "title": "BBC, documentary (2011)", "url": "" },
+    { "photo": 38, "title": "ProSieben, Galileo programme", "url": "" },
+    { "photo": 39, "title": "CNN, Marketplace Africa: “How sapphires are changing Madagascar's fortunes”", "url": "" },
+    { "photo": 40, "title": "Follow The Zebra, a film by Philippe Brunot", "url": "" },
+    { "photo": 41, "title": "ALO, documentary (Vimeo)", "url": "" }
+  ]
+}

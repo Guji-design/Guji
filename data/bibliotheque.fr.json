@@ -1,0 +1,60 @@
+{
+  "articles": [
+    {
+      "photo": 30,
+      "title": "« Rien n'échappera à l'intelligence artificielle ! »",
+      "shortSource": "GEMMES, n° 8, automne 2026",
+      "source": "GEMMES, revue de l'Association Gemmologie & Francophonie, n° 8, automne 2026 (rubrique Marché)",
+      "summary": "L'intelligence artificielle accélère une ambition ancienne : mesurer, classer, prévoir. L'article en examine l'effet sur le négoce des gemmes et des bijoux, et les moyens de l'adopter sans renoncer à la confiance.",
+      "links": { "origin": "", "publisher": "", "pdf": "" }
+    },
+    {
+      "photo": 31,
+      "title": "« Gonzague Zurstrassen, l'obsession créative »",
+      "shortSource": "GEMMES, n° 7, printemps 2026",
+      "source": "GEMMES, n° 7, printemps 2026 (rubrique Les entretiens)",
+      "summary": "Entretien avec un créateur de bijoux installé en Thaïlande : de la découverte des pierres à sa propre boutique, entre négoce et création.",
+      "links": { "origin": "", "publisher": "", "pdf": "" }
+    },
+    {
+      "photo": 32,
+      "title": "« Madagascar face au défi minier : décryptage du rapport d'évaluation 2025 »",
+      "shortSource": "GEMMES, n° 6, automne 2025",
+      "source": "GEMMES, n° 6, automne 2025",
+      "summary": "Lecture du rapport de 157 pages publié en juillet 2025 par le Centre africain pour le développement minier : un potentiel géologique exceptionnel, une pauvreté massive, la place des mines artisanales.",
+      "links": { "origin": "", "publisher": "", "pdf": "" }
+    },
+    {
+      "photo": 33,
+      "title": "« Immersion entre deux facettes du monde des gemmes : Madagascar et la Thaïlande »",
+      "shortSource": "Revue de l'AFG, n° 224, décembre 2024",
+      "source": "Revue de l'Association française de gemmologie, n° 224, décembre 2024",
+      "summary": "La chaîne des gemmes est segmentée, de la mine au bijou. L'article suit deux de ses maillons : la Thaïlande, capitale du négoce et du traitement des pierres de couleur, et Madagascar, île aux trésors tardivement explorée.",
+      "links": { "origin": "", "publisher": "", "pdf": "" }
+    },
+    {
+      "photo": 34,
+      "title": "« Madagascar, toujours plus de reconnaissance pour sa richesse minérale »",
+      "shortSource": "Rubrique Actus, juin 2017",
+      "source": "Rubrique Actus, juin 2017",
+      "summary": "Présentation de Gemstones, troisième volume de la collection de livres de Vlad Yavorskyy, auquel j'ai contribué : un livre de photos et d'histoires où Ilakaka occupe une place significative.",
+      "links": { "origin": "", "publisher": "", "pdf": "" }
+    },
+    {
+      "photo": 35,
+      "title": "« Travelling Burma »",
+      "shortSource": "SSEF Alumni, 2007",
+      "source": "SSEF Alumni, 2007 (association des anciens élèves de l'Institut gemmologique suisse SSEF)",
+      "summary": "Mon tout premier article : un récit de voyage en Birmanie, texte et photos.",
+      "links": { "origin": "", "publisher": "", "pdf": "" }
+    }
+  ],
+  "youtube": { "photo": 36, "url": "" },
+  "videos": [
+    { "photo": 37, "title": "BBC, documentaire (2011)", "url": "" },
+    { "photo": 38, "title": "ProSieben, émission Galileo", "url": "" },
+    { "photo": 39, "title": "CNN, Marketplace Africa : « How sapphires are changing Madagascar's fortunes »", "url": "" },
+    { "photo": 40, "title": "Follow The Zebra, un film de Philippe Brunot", "url": "" },
+    { "photo": 41, "title": "ALO, documentaire (Vimeo)", "url": "" }
+  ]
+}
