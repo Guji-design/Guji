@@ -1,4 +1,16 @@
 # Le dépôt est publié tel quel à la racine de l'hébergement.
+
+# Authentification (identifiant « guillaumesoubira ») sur le staging UNIQUEMENT.
+# Règle par nom d'hôte, donc identique dans toutes les branches (develop et main) :
+# aucune protection sur guji.fr, www.guji.fr, local.guji.fr ni localhost ; tout autre
+# nom d'hôte (ex. le sous-domaine de staging) demande le mot de passe.
+# Le mot de passe n'est pas stocké : seule son empreinte SHA-1 (identifiant:mot de passe) l'est.
+# Pour le changer : printf '%s' 'guillaumesoubira:NOUVEAU_MOT_DE_PASSE' | sha1sum
+<If "%{HTTP_HOST} !~ m#^((www|local)\.)?guji\.fr(:[0-9]+)?$|^(localhost|127\.0\.0\.1)(:[0-9]+)?$#i && !(%{HTTP:Authorization} =~ m#^Basic (.+)$# && sha1(unbase64($1)) == '736aeca864bca3dfc94475b4c975b5d200eee0e5')">
+  Header always set WWW-Authenticate 'Basic realm="Staging Label Guji", charset="UTF-8"'
+  Redirect 401 /
+</If>
+
 DirectoryIndex index.php index.html
 ErrorDocument 404 /404.php
 Options -Indexes
