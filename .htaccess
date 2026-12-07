@@ -10,7 +10,7 @@
 # Nouveau mot de passe : htpasswd -m -c .htpasswd guillaumesoubira
 AuthType Basic
 AuthName "Staging Label Guji"
-AuthUserFile "/home/VOTRE_COMPTE/domains/staging.guji.fr/public_html/.htpasswd"
+AuthUserFile "/home/u246975813/domains/staging.guji.fr/public_html/.htpasswd"
 SetEnvIfNoCase Host "^((www|local)\.)?guji\.fr(:[0-9]+)?$" PUBLIC_SITE
 SetEnvIfNoCase Host "^(localhost|127\.0\.0\.1)(:[0-9]+)?$" PUBLIC_SITE
 Order Deny,Allow
