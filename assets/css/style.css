@@ -209,6 +209,17 @@ a.lang-switch__other:hover { color: var(--marine); }
 .hero__text--lg { margin-top: 17px; font-size: 22px; }
 .hero__actions { margin-top: 34px; }
 
+/* Devise de l'Accueil */
+.motto {
+  padding: 20px 0 18px;
+  border-top: var(--filet);
+  border-bottom: var(--filet);
+}
+.motto__row { display: flex; align-items: baseline; justify-content: space-between; gap: 24px; }
+.motto__quote { font-size: 21px; font-style: italic; color: var(--marine); line-height: 1.4; }
+.motto__dates { display: flex; gap: 30px; font-size: 16px; letter-spacing: .08em; color: var(--anthracite); white-space: nowrap; }
+.motto__note { margin-top: 4px; font-size: 17px; font-style: italic; color: var(--gris-bleu); }
+
 /* ---------- 6. Sections ---------- */
 .section {
   display: grid;
@@ -218,18 +229,6 @@ a.lang-switch__other:hover { color: var(--marine); }
   border-top: var(--filet);
 }
 .section--aside { grid-template-columns: var(--col-title) minmax(0, 1fr) 260px; }
-.panel { counter-reset: answer; }
-.section--answer { counter-increment: answer; }
-.section--answer .section__title::before {
-  content: counter(answer, decimal-leading-zero);
-  display: block;
-  margin-bottom: 9px;
-  color: var(--gris-bleu);
-  font-family: var(--sans);
-  font-size: 12px;
-  line-height: 1;
-  letter-spacing: .12em;
-}
 
 .section__title { font-size: 28px; line-height: 1.2; }
 .section__sub { margin-top: 8px; font-size: 15px; line-height: 1.4; color: var(--gris-bleu); }
@@ -428,8 +427,6 @@ a.lang-switch__other:hover { color: var(--marine); }
 .photo-grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px 31px; }
 .photo-grid--opening { margin: 36px 0 56px; gap: 24px; }
 .photo-grid--opening .photo { --photo-h: 400px; }
-.photo-grid--service { margin-top: 34px; }
-.photo-grid--service .photo { --photo-h: 270px; }
 .photo-grid--small { margin-top: 19px; }
 .photo-grid--small .photo { --photo-h: 190px; }
 .photo-grid--terrain .photo { --photo-h: 170px; }
@@ -744,6 +741,7 @@ a.lang-switch__other:hover { color: var(--marine); }
   .hero__title, .hero--home .hero__title { font-size: 34px; }
   .hero--home .hero__lead { font-size: 21px; }
   .lead { font-size: 21px; }
+  .motto__row { flex-direction: column; gap: 8px; }
   .milestones { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .photo-grid--opening .photo { --photo-h: 300px; }
   .videos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -759,7 +757,6 @@ a.lang-switch__other:hover { color: var(--marine); }
   .hero__title, .hero--home .hero__title { font-size: 30px; }
   .photo-grid--2, .photo-grid--3, .cards--2, .form__row--3, .videos { grid-template-columns: minmax(0, 1fr); }
   .photo-grid--opening .photo { --photo-h: 260px; }
-  .photo-grid--service .photo { --photo-h: 220px; }
   .photo-grid--portrait .photo { --photo-h: 420px; }
   .milestones { grid-template-columns: minmax(0, 1fr); }
   .milestones__item { min-height: 0; }

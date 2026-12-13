@@ -171,11 +171,10 @@ function steps(array $items): string
     return $html . '</ol>';
 }
 
-/** Dernière section de page : invitation à décrire le besoin et lien vers Contact. */
+/** Dernière section de page : « Une demande ? » + bouton vers Contact. */
 function cta(): string
 {
     return '<section class="section section--cta"><div class="section__head"><h2 class="section__title">'
         . e(t('cta.title')) . '</h2></div><div class="section__body">'
-        . '<p>' . e(t('cta.text')) . '</p>'
         . btn(t('cta.button'), url('contact')) . '</div></section>';
 }

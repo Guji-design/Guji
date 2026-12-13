@@ -3,41 +3,43 @@ $page = [
     'key' => 'services',
     'lang' => 'en',
     'title' => 'Services',
-    'description' => 'Looking for a stone or a workshop for your project? Two services and one point of contact on site in Bangkok.',
+    'description' => 'Two activities, one point of contact: gemstones and project support, from Bangkok.',
 ];
 require __DIR__ . '/../../inc/header.php';
 ?>
-<header class="hero">
+<header class="hero hero--loose">
   <p class="eyebrow">Services</p>
-  <h1 class="hero__title">Looking for a stone or a workshop for your project?</h1>
-  <p class="hero__lead">I coordinate the search for stones and the choice of workshop from Bangkok.</p>
+  <h1 class="hero__title">Two activities, one point of contact.</h1>
+  <p class="hero__lead">I coordinate the sourcing of stones, the choice of workshop and the work of jewellery designers.</p>
 </header>
 
-<div class="photo-grid photo-grid--2 photo-grid--opening photo-grid--service">
-  <?= photo(19, 'is-eager') ?>
-  <?= photo(26, 'is-eager') ?>
-</div>
-
-<section class="section section--answer">
-  <div class="section__head"><h2 class="section__title">Stones for your request</h2></div>
+<section class="section">
+  <div class="section__head">
+    <h2 class="section__title">Two ways in</h2>
+    <p class="section__sub">One line each.</p>
+  </div>
   <div class="section__body">
-    <p>I search for and examine coloured stones that suit your project.</p>
-    <p><?= text_link('Explore gemstone sourcing →', url('gemmes')) ?></p>
+    <div class="cards cards--2 cards--services">
+      <article class="card card--service">
+        <?= photo(19) ?>
+        <p class="card__num">01</p>
+        <h3 class="card__title card__title--lg">Gemstones</h3>
+        <p class="card__text">Coloured stones, selected to match your expectations, recut if necessary, assessed by an independent laboratory.</p>
+        <?= btn('See gemstones', url('gemmes'), 'btn--block') ?>
+      </article>
+      <article class="card card--service">
+        <?= photo(20) ?>
+        <p class="card__num">02</p>
+        <h3 class="card__title card__title--lg">Project support</h3>
+        <p class="card__text">An idea becomes a project: I bring together the stone, the designer and the workshop that suit it, then see it through to completion.</p>
+        <?= btn('See project support', url('accompagnement'), 'btn--block') ?>
+      </article>
+    </div>
   </div>
 </section>
 
-<section class="section section--answer">
-  <div class="section__head"><h2 class="section__title">A workshop for your piece</h2></div>
-  <div class="section__body">
-    <p>I choose a workshop in Bangkok and follow the work on site.</p>
-    <p><?= text_link('Explore project support →', url('accompagnement')) ?></p>
-  </div>
+<section class="section">
+  <div class="section__head"><h2 class="section__title">Lead times and prices</h2></div>
+  <div class="section__body"><p>Set after reviewing your request.</p></div>
 </section>
-
-<section class="section section--answer">
-  <div class="section__head"><h2 class="section__title">Terms agreed with you</h2></div>
-  <div class="section__body"><p>Timescales and price are set after reviewing your request.</p></div>
-</section>
-
-<?= cta() ?>
 <?php require __DIR__ . '/../../inc/footer.php'; ?>

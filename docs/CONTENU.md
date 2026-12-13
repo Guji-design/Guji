@@ -1,21 +1,5 @@
 # Contenu du site — plan, sources, éléments à compléter
 
-## Décisions du 10–11.12.2026
-
-- L'accueil répond au besoin du visiteur et présente les deux services ; le Parcours reste séparé.
-- L'ouverture des pages éditoriales suit « question, réponse, photos en bande » ; les blocs de réponse
-  portent un numéro. Le menu principal met en avant Pierres, Ateliers, Parcours et Contact.
-- La devise retenue est « La confiance ne s’accorde pas. Elle se mérite. ». Elle ne figure qu'en
-  conclusion, dans le pied de page commun.
-- L'invitation est « Décrivez-moi votre besoin. Contactez-moi. » et mène au formulaire avec le bouton
-  « Écrire à Guji ».
-- Les références nominatives ont été retirées du Parcours tant que les autorisations écrites ne sont
-  pas confirmées. Leurs données restent dans `data/parcours.*.json` pour révision ultérieure.
-- Les promesses de réponse sous 48 heures et d'expédition assurée ont été retirées là où elles
-  figuraient, faute de confirmation dans les retours.
-- Les photos existantes s'ouvrent dans une galerie par page. Les vignettes de vidéo gardent leur lien
-  externe dans le titre, séparé de l'image.
-
 Les textes proviennent de la maquette du 27.11.2026 ; les points ouverts, du dossier de passation
 remis avec elle. Mettre ce fichier à jour quand un point est réglé.
 
@@ -25,28 +9,29 @@ Chaque page existe en français et en anglais ; les adresses sont déclarées da
 
 | Page | Adresse FR | Adresse EN | Menu actif |
 |---|---|---|---|
-| Accueil | `/` | `/en/` | Logo |
-| Présentation | `/presentation/` | `/en/about/` | — (pied de page) |
-| Services | `/services/` | `/en/services/` | — |
-| Pierres | `/services/gemmes/` | `/en/services/gemstones/` | Pierres |
-| Ateliers | `/services/accompagnement-de-projet/` | `/en/services/project-support/` | Ateliers |
+| Accueil | `/` | `/en/` | Accueil |
+| Présentation | `/presentation/` | `/en/about/` | Présentation |
+| Services | `/services/` | `/en/services/` | Services |
+| Gemmes | `/services/gemmes/` | `/en/services/gemstones/` | Services |
+| Accompagnement de projet | `/services/accompagnement-de-projet/` | `/en/services/project-support/` | Services |
 | Parcours | `/parcours/` (+ `data/parcours.*.json`) | `/en/background/` | Parcours |
-| Bibliothèque | `/bibliotheque/` (ancres `#articles`, `#youtube`, `#documentaires`, + `data/bibliotheque.*.json`) | `/en/library/` | — (pied de page) |
-| Questions | `/questions/` (+ `data/questions.*.json`) | `/en/questions/` | — (pied de page) |
+| Bibliothèque | `/bibliotheque/` (ancres `#articles`, `#youtube`, `#documentaires`, + `data/bibliotheque.*.json`) | `/en/library/` | Bibliothèque |
+| Questions | `/questions/` (+ `data/questions.*.json`) | `/en/questions/` | Questions |
 | Contact | `/contact/` | `/en/contact/` | Contact |
 | Mentions légales | `/mentions-legales/` | `/en/legal-notice/` | — |
 | Confidentialité | `/confidentialite/` | `/en/privacy/` | — |
 
 Le fichier d'une page est `<adresse>/index.php`. La rubrique active du menu découle de la clé
-`key` de `$page` (champ `nav` de `inc/routes.php` pour les exceptions).
+`key` de `$page` (champ `nav` de `inc/routes.php` pour les sous-pages de Services).
 
 ## Choix faits lors de l'intégration
 
 - « Parcours complet · 16 étapes » est replié par défaut (dossier de passation : « repliées sous
   Parcours complet ») ; la maquette le montre déplié pour mémoire. Les captures l'ouvrent.
 - Questions : toutes les réponses sont dépliées par défaut, comme dans la maquette (pastille « − »).
-- Les badges « Photo n° X » et « [liens à insérer] » sont des notes de maquette : classe
-  `note-maquette`, désormais masquées (`showMockupNotes` vaut `false` dans `inc/config.php`).
+- Les badges « Photo n° X », « [liens à insérer] » et la note « Quatre petites photos… » sont des
+  notes de maquette : classe `note-maquette`, masquées dès que `showMockupNotes` vaut `false`
+  (`inc/config.php`).
 - Les liens encore inconnus (articles, vidéos, CV) pointent vers `#` ; les renseigner dans les
   fichiers de données (`links`, `url`) et `cvUrl` (`inc/config.php`).
 - Formulaire de contact : envoi SMTP vers l'adresse `contact_to` du fichier d'identifiants
@@ -54,17 +39,18 @@ Le fichier d'une page est `<adresse>/index.php`. La rubrique active du menu déc
   n'est pas encore raccordé ». Protection anti-robots : champ piège + délai minimal de 3 secondes.
   Pièces jointes : 5 fichiers, 10 Mo en tout, formats listés dans `inc/config.php`.
 - Version anglaise : rédigée par l'IA à partir du français (décembre 2026), **à relire par Guji**.
+  « Expédition assurée » est rendu par « Shipping handled » en attendant la décision ci-dessous.
 
 ## À compléter avant la mise en ligne (dossier de passation, partie A)
 
 | Page | Élément | Qui |
 |---|---|---|
-| Accueil | Droits et crédits des photos d'ouverture ; courriel en @guji.fr | Guji |
+| Accueil | Photos d'ouverture (pierres taillées, CAO ou atelier) ; engagements 02 et 03 à valider ; courriel en @guji.fr | Guji |
 | Présentation | Nombre d'années dans les gemmes ; accord de l'atelier partenaire pour la photo ; mention de la société après immatriculation | Guji |
-| Pierres | Valider la formulation « le terrain depuis plus de vingt ans » ; droits et crédits des photos | Guji |
-| Ateliers | Types d'ateliers, suivi de production et contrôle qualité à documenter ; accord de confidentialité ; formalités d'export et d'expédition | Guji, juriste |
+| Gemmes | Descriptifs des quatre laboratoires (AIGS à valider) ; photo n° 21 : un rapport de laboratoire sans nom de client | Guji |
+| Accompagnement | Accord de confidentialité (modèle) ; protection des fichiers ; sens de « assurée » ; formalités d'export et de douane ; assurance du transport ; contrat ; formulation de la promesse | Guji, juriste |
 | Bibliothèque | Titre, année et lien de chaque vidéo ; vignettes CNN et ALO ; rôle dans chaque film ; lecteur de la chaîne YouTube ; liens des articles | Guji |
-| Parcours | Période du rôle de directeur de développement (2010–2015 ou 2020–2022) ; lien du CV ; autorisations écrites avant tout affichage des quatre références | Guji |
+| Parcours | Période du rôle de directeur de développement (2010–2015 ou 2020–2022) ; lien du CV ; témoignages et fonction des quatre références | Guji |
 | Questions | Réponses à rédiger : traitements, origine, naturelles ou synthétiques, paiement, confidentialité (`answer` vide dans `questions.json`) | Guji |
 | Contact | Formats et taille des pièces jointes (ou retrait) ; tranches de budget ; adresse @guji.fr ; identifiants SMTP de la boîte d'envoi | Guji, prestataire |
 | Version anglaise | Relire la traduction proposée (`en/`, `data/*.en.json`, `inc/i18n.php`) | Guji |
@@ -84,7 +70,7 @@ crédits photos. À faire valider par un juriste.
 | Promesse de l'Accompagnement | A. « Chaque étape est sous contrôle. » (en ligne) B. « … documentée. » C. « … vérifiable. » | B ou C |
 | « Expédition assurée » | Garantie ou assurance du transport ? | Préciser, sinon retirer le mot |
 | Pièces jointes du formulaire | Conservées ou retirées | Retirer |
-| Devise sur l'Accueil | Texte du 10.12.2026 retenu | Une seule fois, dans le pied de page |
+| Devise sur l'Accueil | Présente sous le bouton et dans le pied de page | Une seule fois, sous le bouton |
 | Laboratoires cités | Richard Hughes (référence) a cofondé Lotus Gemology | Le signaler, ou ne pas le citer en premier |
 | Rôle agro-industriel | 2010–2015 ou 2020–2022 | Réponse de Guji |
 

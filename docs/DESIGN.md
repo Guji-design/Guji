@@ -1,14 +1,5 @@
 # Système graphique — Label Guji
 
-## Mise à jour éditoriale du 11.12.2026
-
-Les retours du 10.12.2026 remplacent l'ordre de lecture des pages de la maquette initiale :
-question et réponse brève en ouverture, photos en bande, trois ou quatre blocs de réponse numérotés,
-invitation à écrire, puis devise dans le pied de page. L'accueil présente d'abord les deux services ;
-le parcours détaillé reste sur sa propre page. La palette, les polices, les filets et les composants
-de la maquette restent la référence visuelle. Les comparaisons pixel avec `docs/maquette/` ne peuvent
-plus servir à aligner les sections dont le contenu a changé.
-
 Source : maquette du 27.11.2026 (`docs/maquette/`), page « Gabarit du site — caractéristiques pour
 le webmestre » (`docs/maquette/10-gabarit-webmestre.webp`) et mesures pixel faites sur la maquette
 à 1280 px de large. Les valeurs ci-dessous sont celles appliquées dans `assets/css/style.css`.

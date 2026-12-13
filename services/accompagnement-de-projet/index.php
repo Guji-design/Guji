@@ -2,42 +2,59 @@
 $page = [
     'key' => 'accompagnement',
     'lang' => 'fr',
-    'title' => 'Ateliers',
+    'title' => 'Accompagnement de projet',
     'class' => 'accompagnement',
-    'description' => "Vous avez un projet de joaillerie et cherchez un atelier pour le réaliser ? Je vous accompagne depuis Bangkok.",
+    'description' => "Votre création prend forme : choix de l'atelier, production, contrôle et expédition de vos bijoux depuis Bangkok.",
 ];
 require __DIR__ . '/../../inc/header.php';
 ?>
 <header class="hero">
-  <p class="eyebrow">Ateliers</p>
-  <h1 class="hero__title">Vous avez un projet de joaillerie et il vous manque l'atelier pour le réaliser ?</h1>
-  <p class="hero__lead">J'ai des contacts. Je peux vous aider.</p>
+  <p class="eyebrow">Accompagnement de projet</p>
+  <h1 class="hero__title">Votre création prend forme.</h1>
+  <p class="hero__lead">Chaque étape est sous contrôle.</p>
 </header>
 
-<div class="photo-grid photo-grid--2 photo-grid--opening photo-grid--service">
-  <?= photo(25, 'is-eager') ?>
-  <?= photo(26, 'is-eager') ?>
-</div>
-
-<section class="section section--answer">
-  <div class="section__head"><h2 class="section__title">Le choix de l'atelier</h2></div>
+<section class="section">
+  <div class="section__head"><h2 class="section__title">Le cadre de l'engagement</h2></div>
   <div class="section__body">
-    <p>Vous pouvez me fournir vos conceptions assistées par ordinateur (CAO), ou confier la conception à un atelier à Bangkok. Je prends connaissance de la pièce et de ses contraintes avant de choisir l'atelier adapté.</p>
+    <p>La conception peut être sous-traitée à Bangkok ou vous pouvez me fournir vos conceptions assistées par ordinateur (CAO). Je choisis l'atelier, je lance la production, je contrôle la ou les pièces, je l'expédie.</p>
+    <p>Votre conception reste la vôtre. Je choisis l'atelier après lecture de votre CAO. Aucune protection n'est sûre à 100 % ; je réduis le risque :.</p>
+    <div class="photo-grid photo-grid--2 photo-grid--terrain">
+      <?= photo(25) ?>
+      <?= photo(26) ?>
+    </div>
   </div>
 </section>
 
-<section class="section section--answer">
-  <div class="section__head"><h2 class="section__title">Un suivi sur place</h2></div>
+<section class="section">
+  <div class="section__head"><h2 class="section__title">Les étapes</h2></div>
   <div class="section__body">
-    <p>Je lance la production et suis le travail dans l'atelier. Ma présence me permet de voir les difficultés et d'en discuter avec vous.</p>
+    <?= steps([
+        'Lecture de la CAO et des contraintes de fabrication.',
+        "Choix de l'atelier adapté à la pièce.",
+        'Production, avec contrôle qualité à chaque étape.',
+        'Les gemmes : un rapport de laboratoire est remis pour chaque pièce de centre, un seul pour un lot calibré.',
+        'Expédition assurée. La Thaïlande offre toutes les facilités nécessaires à son bon déroulement.',
+    ]) ?>
+    <div class="photo-grid photo-grid--3 photo-grid--portrait">
+      <?= photo(27) ?>
+      <?= photo(28) ?>
+      <?= photo(29) ?>
+    </div>
   </div>
 </section>
 
-<section class="section section--answer">
-  <div class="section__head"><h2 class="section__title">Un cadre écrit</h2></div>
+<section class="section">
+  <div class="section__head"><h2 class="section__title">Pourquoi me confier la production ?</h2></div>
   <div class="section__body">
-    <p>Chaque pièce est différente. Le prix, les délais et les responsabilités sont définis par écrit avant le début du travail.</p>
+    <p>Cela tient en un constat : ma présence sur place.</p>
+    <p>Des problèmes, il y en a toujours. La question est de savoir qui les voit le premier. Moi, parce que je suis dans l'atelier.</p>
   </div>
+</section>
+
+<section class="section">
+  <div class="section__head"><h2 class="section__title">Délais, prix, responsabilité</h2></div>
+  <div class="section__body"><p>Pas de prix affiché : chaque pièce est différente. En revanche, tout engagement est écrit avant le début.</p></div>
 </section>
 
 <?= cta() ?>

@@ -3,44 +3,55 @@ $page = [
     'key' => 'parcours',
     'lang' => 'en',
     'title' => 'Background',
-    'description' => 'What is my knowledge of the field based on? Gemmology training, work in Madagascar and a presence in Bangkok and Chanthaburi.',
+    'description' => 'Madagascar (Tana and Ilakaka), then Thailand (Bangkok and Chanthaburi): the background of Label Guji in eight milestones.',
 ];
 require __DIR__ . '/../../inc/header.php';
 $parcours = data('parcours');
 ?>
-<header class="hero">
+<header class="hero hero--loose">
   <p class="eyebrow">Background</p>
-  <h1 class="hero__title">What is my knowledge of the field based on?</h1>
-  <p class="hero__lead">Gemmology training and years of work, from Madagascar to Thailand.</p>
+  <h1 class="hero__title hero__title--wide">Madagascar (Tana and Ilakaka), then Thailand (Bangkok and Chanthaburi).</h1>
 </header>
 
-<div class="photo-grid photo-grid--2 photo-grid--opening photo-grid--service">
-  <?= photo(11, 'is-eager') ?>
-  <?= photo(26, 'is-eager') ?>
-</div>
-
-<section class="section section--answer">
-  <div class="section__head"><h2 class="section__title">Documented training</h2></div>
-  <div class="section__body">
-    <p>FGA diploma from Gem-A, awarded in London in 2006 (no. 713.349). Training in treatments and synthetics at AIGS in Bangkok that same year.</p>
+<section class="section">
+  <div class="section__head">
+    <h2 class="section__title">Eight milestones</h2>
+    <p class="section__sub">From earliest to latest.</p>
   </div>
-</section>
-
-<section class="section section--answer">
-  <div class="section__head"><h2 class="section__title">Years in the field</h2></div>
   <div class="section__body">
     <?php include __DIR__ . '/../../inc/partials/parcours-jalons.php'; ?>
-    <?php if (config('cvUrl')): ?><p class="timeline__cv"><?= btn_outline('Download the CV (PDF)', config('cvUrl'), 'down') ?></p><?php endif; ?>
+    <p class="timeline__cv"><?= btn_outline('Download the CV (PDF)', config('cvUrl') ?: '#', 'down') ?></p>
   </div>
 </section>
 
-<section class="section section--answer">
-  <div class="section__head"><h2 class="section__title">Published articles</h2></div>
+<section class="section">
+  <div class="section__head">
+    <h2 class="section__title">In the field</h2>
+    <p class="section__sub">Four places.</p>
+  </div>
   <div class="section__body">
-    <p>My articles are gathered in the Library.</p>
-    <p><?= text_link('Read the articles →', url('bibliotheque', null, 'articles')) ?></p>
+    <div class="photo-grid photo-grid--2 photo-grid--terrain">
+      <?php foreach ($parcours['terrains'] as $n): ?><?= photo($n) ?><?php endforeach; ?>
+    </div>
   </div>
 </section>
 
-<?= cta() ?>
+<section class="section">
+  <div class="section__head">
+    <h2 class="section__title">My references</h2>
+    <p class="section__sub">Four figures.</p>
+  </div>
+  <div class="section__body">
+    <p class="intro">This life of exploration led me to cross paths with these four figures of the gem world.</p>
+    <?php include __DIR__ . '/../../inc/partials/parcours-references.php'; ?>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section__head"><h2 class="section__title">My articles</h2></div>
+  <div class="section__body">
+    <p>They are gathered in the Library.</p>
+    <p class="more-link"><?= text_link('Go to the Library →', url('bibliotheque')) ?></p>
+  </div>
+</section>
 <?php require __DIR__ . '/../../inc/footer.php'; ?>

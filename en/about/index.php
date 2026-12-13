@@ -9,23 +9,21 @@ require __DIR__ . '/../../inc/header.php';
 ?>
 <header class="hero hero--loose">
   <p class="eyebrow">About</p>
-  <h1 class="hero__title">Who can help you on site, from stone to workshop?</h1>
+  <h1 class="hero__title">I coordinate your projects.</h1>
   <p class="hero__lead hero__lead--lg">I find the stones, choose the workshop and oversee production.</p>
+  <p class="hero__accent">From the mines of Madagascar to the workshops of Bangkok. A single point of contact.</p>
+  <p class="hero__text hero__text--lg">The label and its method.</p>
 </header>
 
-<div class="photo-grid photo-grid--2 photo-grid--opening photo-grid--service">
-  <?= photo(7, 'is-eager') ?>
-  <?= photo(8, 'is-eager') ?>
-</div>
-
-<section class="section section--answer">
+<section class="section section--aside">
   <div class="section__head"><h2 class="section__title">What Label Guji is</h2></div>
   <div class="section__body">
     <p>Label Guji is my business as a gem dealer and gemmologist, based in Bangkok. It sources coloured stones, has them assessed by a laboratory and oversees their transformation into jewellery in trustworthy workshops.</p>
   </div>
+  <div class="section__aside"><?= photo(7) ?></div>
 </section>
 
-<section class="section section--answer">
+<section class="section section--aside">
   <div class="section__head">
     <h2 class="section__title">The profession</h2>
     <p class="section__sub">Dealer and gemmologist.</p>
@@ -33,9 +31,10 @@ require __DIR__ . '/../../inc/header.php';
   <div class="section__body">
     <p>As a dealer, I find and offer stones. As a gemmologist (FGA, Gem-A London; AIGS Bangkok), I examine them myself and make sure of their nature and value, with a laboratory when needed.</p>
   </div>
+  <div class="section__aside"><?= photo(8, 'photo--short') ?></div>
 </section>
 
-<section class="section section--answer">
+<section class="section">
   <div class="section__head">
     <h2 class="section__title">The method</h2>
     <p class="section__sub">In five steps.</p>
@@ -51,7 +50,7 @@ require __DIR__ . '/../../inc/header.php';
   </div>
 </section>
 
-<section class="section section--answer">
+<section class="section">
   <div class="section__head">
     <h2 class="section__title">Two strengths</h2>
     <p class="section__sub">In this order.</p>
@@ -71,6 +70,14 @@ require __DIR__ . '/../../inc/header.php';
         <div class="card__media"><?= photo(10) ?></div>
       </article>
     </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section__head"><h2 class="section__title">Trust is proven</h2></div>
+  <div class="section__body">
+    <p class="quote">There is no trust, only proofs of trust.</p>
+    <p>Every step is transparent: it comes with a tangible report, in a form we will have agreed on beforehand.</p>
   </div>
 </section>
 
