@@ -2,6 +2,10 @@
 
 Toutes les photos sont dans `assets/photos/` (WebP) et décrites dans `data/photos.json`,
 indexées par leur numéro de maquette. Une page les insère avec `<?= photo(N) ?>`.
+Les photos présentes sur une même page se parcourent dans l'ordre d'affichage dans la galerie.
+Un emplacement sans fichier n'ouvre pas la galerie.
+La table ci-dessous conserve les numéros de la maquette initiale ; certaines photos sont réutilisées
+sur d'autres pages depuis la refonte éditoriale du 11.12.2026. Le code des pages indique leur emploi actuel.
 
 ## Remplacer une photo
 

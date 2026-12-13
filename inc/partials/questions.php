@@ -1,8 +1,8 @@
 <?php
 /* Questions par thème (data/questions.<langue>.json). Une réponse vide n'affiche que la question. */
 $groups = data('questions');
-foreach ($groups as $index => $group): ?>
-<section class="section">
+foreach ($groups as $group): ?>
+<section class="section section--answer">
   <div class="section__head"><h2 class="section__title"><?= e($group['theme']) ?></h2></div>
   <div class="section__body">
     <div class="faq">
@@ -18,9 +18,6 @@ foreach ($groups as $index => $group): ?>
       </details>
 <?php endforeach; ?>
     </div>
-<?php if ($index === array_key_last($groups)): ?>
-    <p class="faq-cta"><?= btn(t('cta.button'), url('contact')) ?></p>
-<?php endif; ?>
   </div>
 </section>
 <?php endforeach; ?>

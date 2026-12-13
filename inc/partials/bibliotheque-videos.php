@@ -1,22 +1,22 @@
 <?php
-/*
- * Vidéos de la Bibliothèque. $videoSection : 'youtube' (vignette de la chaîne) ou 'documentaires'.
- * Une vignette sans adresse (« url » vide) s'affiche sans lien.
- */
+/* Vignettes agrandissables ; liens vers les vidéos affichés séparément si une adresse est fournie. */
 $library = data('bibliotheque');
-$linked = function (string $url, string $inner): string {
-    return $url
-        ? '<a class="video-link" href="' . e($url) . '" target="_blank" rel="noopener">' . $inner . '</a>'
-        : $inner;
-};
 ?>
 <?php if ($videoSection === 'youtube'): ?>
-<?= $linked($library['youtube']['url'], photo($library['youtube']['photo'], 'photo--youtube')) ?>
+<?= photo($library['youtube']['photo'], 'photo--youtube') ?>
+<?php if ($library['youtube']['url']): ?>
+<p class="more-link"><a class="text-link" href="<?= e($library['youtube']['url']) ?>" target="_blank" rel="noopener"><?= e(t('library.youtube.visit')) ?></a></p>
+<?php endif; ?>
 <?php else: ?>
 <ul class="videos">
 <?php foreach ($library['videos'] as $video): ?>
   <li class="video">
-    <?= $linked($video['url'], photo($video['photo'], 'photo--video') . '<p class="video__title">' . e($video['title']) . '</p>') ?>
+    <?= photo($video['photo'], 'photo--video') ?>
+    <?php if ($video['url']): ?>
+    <p class="video__title"><a class="text-link" href="<?= e($video['url']) ?>" target="_blank" rel="noopener"><?= e($video['title']) ?></a></p>
+    <?php else: ?>
+    <p class="video__title"><?= e($video['title']) ?></p>
+    <?php endif; ?>
   </li>
 <?php endforeach; ?>
 </ul>

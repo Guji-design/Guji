@@ -14,19 +14,19 @@ return [
     'cvUrl' => '',
 
     // Badges « Photo n° X », « [liens à insérer] »… de la maquette. Passer à false avant la mise en ligne.
-    'showMockupNotes' => true,
+    'showMockupNotes' => false,
 
     'langs' => ['fr', 'en'],
 
     // Menu principal : clés de inc/routes.php. Libellés dans inc/i18n.php.
     'nav' => [
-        'left' => ['accueil', 'presentation', 'services'],
-        'right' => ['parcours', 'bibliotheque', 'questions', 'contact'],
+        'left' => ['gemmes', 'accompagnement'],
+        'right' => ['parcours', 'contact'],
     ],
 
     // Colonnes du pied de page : [clé du titre dans i18n, [[route, ancre], …]]
     'footer' => [
-        ['footer.site', [['accueil'], ['presentation'], ['parcours'], ['questions'], ['contact']]],
+        ['footer.site', [['accueil'], ['presentation'], ['services'], ['parcours'], ['questions'], ['contact']]],
         ['footer.services', [['gemmes'], ['accompagnement']]],
         ['footer.library', [['bibliotheque', 'articles', 'footer.articles'], ['bibliotheque', 'youtube', 'footer.youtube']]],
     ],

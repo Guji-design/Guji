@@ -75,7 +75,7 @@ function contact_form_handle(): array
         'Nom : ' . $values['nom'],
         'Courriel : ' . $values['courriel'],
         'Nature de la demande : ' . ($values['nature'] ?: '—'),
-        'Pays de livraison : ' . ($values['pays'] ?: '—'),
+        'Pays : ' . ($values['pays'] ?: '—'),
         'Budget indicatif : ' . ($values['budget'] ?: '—'),
         'Langue du site : ' . lang(),
         'Pièces jointes : ' . (count($attachments) ?: '—'),

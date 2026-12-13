@@ -110,12 +110,16 @@ function photo(int $number, string $classes = ''): string
     $caption = localized($photo, 'caption');
     $caption = $caption !== '' ? '<span class="photo__caption">' . e($caption) . '</span>' : '';
 
+    $hasImage = !empty($photo['file']);
+    $frame = $hasImage
+        ? '<button class="photo__frame photo__trigger" type="button" aria-label="' . e(t('photo.open', $number)) . '"' . $frameStyle . '>' . $media . '</button>'
+        : '<div class="photo__frame"' . $frameStyle . '>' . $media . '</div>';
+
     return sprintf(
-        '<figure class="photo%s %s"><div class="photo__frame"%s>%s</div><figcaption class="photo__legend"><span class="photo__num note-maquette">%s</span>%s</figcaption></figure>',
+        '<figure class="photo%s %s">%s<figcaption class="photo__legend"><span class="photo__num note-maquette">%s</span>%s</figcaption></figure>',
         $fitClass,
         e($classes),
-        $frameStyle,
-        $media,
+        $frame,
         e(t('photo.num', $number)),
         $caption
     );
@@ -167,10 +171,11 @@ function steps(array $items): string
     return $html . '</ol>';
 }
 
-/** Dernière section de page : « Une demande ? » + bouton vers Contact. */
+/** Dernière section de page : invitation à décrire le besoin et lien vers Contact. */
 function cta(): string
 {
     return '<section class="section section--cta"><div class="section__head"><h2 class="section__title">'
         . e(t('cta.title')) . '</h2></div><div class="section__body">'
+        . '<p>' . e(t('cta.text')) . '</p>'
         . btn(t('cta.button'), url('contact')) . '</div></section>';
 }

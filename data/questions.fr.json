@@ -2,7 +2,7 @@
   {
     "theme": "Commande et délais",
     "items": [
-      { "q": "Comment passer commande ?", "a": "Par le formulaire de contact. Vous décrivez votre demande ; je réponds sous 48 heures." },
+      { "q": "Comment passer commande ?", "a": "Par le formulaire de contact. Vous décrivez votre demande ; je vous réponds après en avoir pris connaissance." },
       { "q": "Quels délais ?", "a": "Ils dépendent de la pierre ou de la pièce. Je les indique après examen de votre demande." },
       { "q": "Travaillez-vous en petite quantité ?", "a": "Oui, de la pièce unique à la série." }
     ]
@@ -21,9 +21,9 @@
   {
     "theme": "Expédition, paiement, confidentialité",
     "items": [
-      { "q": "Comment la pièce voyage-t-elle ?", "a": "J'organise et j'assure l'expédition avec les transporteurs connus sur la place (Ferrari, Malca-Amit, DHL, FedEx)." },
+      { "q": "Comment la pièce voyage-t-elle ?", "a": "J'organise l'expédition selon la pièce et sa destination. Les modalités sont définies avec vous." },
       { "q": "Et la douane ?", "a": "À étudier au cas par cas, et forcément propre à chaque destination." },
-      { "q": "Comment vous contacter ?", "a": "Email et WhatsApp. Un premier appel est toujours apprécié pour un premier contact." },
+      { "q": "Comment vous contacter ?", "a": "Décrivez-moi votre besoin à l'aide du formulaire de contact." },
       { "q": "Comment payer ?", "a": "" },
       { "q": "Mes conceptions restent-elles confidentielles ?", "a": "" }
     ]

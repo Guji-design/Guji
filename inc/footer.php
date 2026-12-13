@@ -39,5 +39,14 @@
       </div>
     </div>
   </footer>
+  <dialog class="gallery" aria-label="<?= e(t('gallery.label')) ?>" data-gallery>
+    <button class="gallery__close" type="button" aria-label="<?= e(t('gallery.close')) ?>" data-gallery-close><svg class="gallery__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 5l14 14M19 5L5 19" /></svg></button>
+    <button class="gallery__nav gallery__nav--previous" type="button" aria-label="<?= e(t('gallery.previous')) ?>" data-gallery-previous><svg class="gallery__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" /></svg></button>
+    <figure class="gallery__figure">
+      <img class="gallery__image" alt="" data-gallery-image>
+      <figcaption class="gallery__caption"><span data-gallery-caption></span><span class="gallery__count" data-gallery-count></span></figcaption>
+    </figure>
+    <button class="gallery__nav gallery__nav--next" type="button" aria-label="<?= e(t('gallery.next')) ?>" data-gallery-next><svg class="gallery__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" /></svg></button>
+  </dialog>
 </body>
 </html>

@@ -9,21 +9,23 @@ require __DIR__ . '/../inc/header.php';
 ?>
 <header class="hero hero--loose">
   <p class="eyebrow">Présentation</p>
-  <h1 class="hero__title">J'assure la coordination de vos projets.</h1>
+  <h1 class="hero__title">Qui peut vous aider sur place, de la pierre à l'atelier ?</h1>
   <p class="hero__lead hero__lead--lg">Je trouve les pierres, je choisis l'atelier, je suis la production.</p>
-  <p class="hero__accent">Des mines de Madagascar aux ateliers de Bangkok. Un seul interlocuteur.</p>
-  <p class="hero__text hero__text--lg">Le label et sa méthode.</p>
 </header>
 
-<section class="section section--aside">
+<div class="photo-grid photo-grid--2 photo-grid--opening photo-grid--service">
+  <?= photo(7, 'is-eager') ?>
+  <?= photo(8, 'is-eager') ?>
+</div>
+
+<section class="section section--answer">
   <div class="section__head"><h2 class="section__title">Ce qu'est Label Guji</h2></div>
   <div class="section__body">
     <p>Label Guji est mon activité de négociant en gemmes et de gemmologue, basée à Bangkok. Il recherche des pierres de couleur, fait établir leur rapport d'expertise et conduit leur transformation en bijoux dans des ateliers dignes de confiance.</p>
   </div>
-  <div class="section__aside"><?= photo(7) ?></div>
 </section>
 
-<section class="section section--aside">
+<section class="section section--answer">
   <div class="section__head">
     <h2 class="section__title">Le métier</h2>
     <p class="section__sub">Négociant et gemmologue.</p>
@@ -31,10 +33,9 @@ require __DIR__ . '/../inc/header.php';
   <div class="section__body">
     <p>Négociant, je trouve et je propose des pierres. Gemmologue (FGA, Gem-A Londres ; AIGS Bangkok), je les examine moi-même et m'assure de leur nature et de leur valeur, avec un laboratoire si besoin.</p>
   </div>
-  <div class="section__aside"><?= photo(8, 'photo--short') ?></div>
 </section>
 
-<section class="section">
+<section class="section section--answer">
   <div class="section__head">
     <h2 class="section__title">La méthode</h2>
     <p class="section__sub">En cinq étapes.</p>
@@ -50,7 +51,7 @@ require __DIR__ . '/../inc/header.php';
   </div>
 </section>
 
-<section class="section">
+<section class="section section--answer">
   <div class="section__head">
     <h2 class="section__title">Deux atouts</h2>
     <p class="section__sub">Dans cet ordre.</p>
@@ -70,14 +71,6 @@ require __DIR__ . '/../inc/header.php';
         <div class="card__media"><?= photo(10) ?></div>
       </article>
     </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="section__head"><h2 class="section__title">La confiance se prouve</h2></div>
-  <div class="section__body">
-    <p class="quote">Il n'y a pas de confiance, il n'y a que des preuves de confiance.</p>
-    <p>Chaque étape est transparente : elle s'accompagne d'un rapport tangible dont nous aurons convenu de la forme préalablement.</p>
   </div>
 </section>
 

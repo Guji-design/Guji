@@ -2,7 +2,7 @@
   {
     "theme": "Orders and lead times",
     "items": [
-      { "q": "How do I place an order?", "a": "Through the contact form. Describe your request; I reply within 48 hours." },
+      { "q": "How do I place an order?", "a": "Use the contact form to describe your request. I will reply after reviewing it." },
       { "q": "What are the lead times?", "a": "They depend on the stone or the piece. I give them once I have reviewed your request." },
       { "q": "Do you work in small quantities?", "a": "Yes, from a single piece to a series." }
     ]
@@ -21,9 +21,9 @@
   {
     "theme": "Shipping, payment, confidentiality",
     "items": [
-      { "q": "How does the piece travel?", "a": "I arrange and handle shipping with the carriers known in the trade (Ferrari, Malca-Amit, DHL, FedEx)." },
+      { "q": "How does the piece travel?", "a": "I arrange shipping according to the piece and its destination. We agree the details together." },
       { "q": "What about customs?", "a": "Assessed case by case, as it necessarily depends on each destination." },
-      { "q": "How can I reach you?", "a": "By email and WhatsApp. A first call is always welcome for an initial contact." },
+      { "q": "How can I reach you?", "a": "Tell me what you need through the contact form." },
       { "q": "How do I pay?", "a": "" },
       { "q": "Do my designs remain confidential?", "a": "" }
     ]
