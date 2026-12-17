@@ -14,7 +14,7 @@ return [
     'cvUrl' => '',
 
     // Badges « Photo n° X », « [liens à insérer] »… de la maquette. Passer à false avant la mise en ligne.
-    'showMockupNotes' => true,
+    'showMockupNotes' => false,
 
     'langs' => ['fr', 'en'],
 

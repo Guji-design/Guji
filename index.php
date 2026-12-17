@@ -7,37 +7,41 @@ $page = [
 ];
 require __DIR__ . '/inc/header.php';
 ?>
-<header class="hero hero--home">
-  <p class="eyebrow">Label Guji</p>
-  <h1 class="hero__title">Une information fiable. Un engagement écrit.</h1>
-  <p class="hero__lead hero__lead--lg">Pierres de couleur et bijoux, depuis Bangkok. Examinés par un gemmologue, expertisés par un laboratoire indépendant.</p>
-  <div class="hero__actions"><?= btn('Prendre contact', url('contact')) ?></div>
-</header>
-
-<div class="motto">
-  <div class="motto__row">
-    <p class="motto__quote"><?= e(t('motto')) ?></p>
-    <p class="motto__dates"><span>26.6.2006 →</span><span>26.6.2026 →</span></p>
+<header class="journey">
+  <?= photo(3, 'is-eager') ?>
+  <div class="journey-copy">
+    <h1>Des mines de Madagascar<br> aux ateliers de Bangkok.</h1>
+    <p>Pierres de couleur et joaillerie sur mesure</p>
+    <a href="<?= url('parcours') ?>">Découvrir mon parcours →</a>
   </div>
-  <p class="motto__note">Les symboles guident les Hommes.</p>
-</div>
-
-<div class="photo-grid photo-grid--2 photo-grid--opening">
-  <?= photo(1, 'is-eager') ?>
-  <?= photo(2, 'is-eager') ?>
-</div>
-
+</header>
+<section class="choices">
+  <div><?= photo(1) ?><h2>Gemmes</h2><?= text_link('Rechercher une pierre →', url('gemmes')) ?></div>
+  <div><?= photo(10) ?><h2>Joaillerie</h2><?= text_link('Confier un projet →', url('accompagnement')) ?></div>
+</section>
+<section class="profile">
+  <?= photo(7) ?>
+  <div><h2>Guillaume Soubiraa</h2>
+  <p>Gemmologue FGA et négociant, je sélectionne vos pierres à Bangkok et à Chanthaburi. Pour un bijou sur mesure, je choisis l’atelier et suis la fabrication jusqu’au contrôle final.</p>
+  <?= text_link('Ma méthode →', url('presentation')) ?></div>
+</section>
 <section class="section">
-  <div class="section__head"><h2 class="section__title">Qui, quoi, où</h2></div>
+  <div class="section__head">
+    <h2 class="section__title">Sur le terrain</h2>
+  </div>
   <div class="section__body">
-    <p class="lead">Je suis gemmologue et négociant. Basé à Bangkok, au cœur de la capitale mondiale du négoce de pierres de couleur.</p>
+    <div class="photo-grid photo-grid--2 photo-grid--small">
+      <?= photo(8) ?>
+      <?= photo(4) ?>
+      <?= photo(5) ?>
+      <?= photo(6) ?>
+    </div>
   </div>
 </section>
 
 <section class="section">
   <div class="section__head">
     <h2 class="section__title">Mes engagements</h2>
-    <p class="section__sub">Trois, par écrit.</p>
   </div>
   <div class="section__body">
     <?= steps([
@@ -45,16 +49,6 @@ require __DIR__ . '/inc/header.php';
         'Le rapport du laboratoire avant tout paiement.',
         'La confidentialité de vos conceptions, par écrit.',
     ]) ?>
-  </div>
-</section>
-
-<section class="section">
-  <div class="section__head"><h2 class="section__title">Deux axes</h2></div>
-  <div class="section__body">
-    <ul class="link-list">
-      <li><a class="link-list__item" href="<?= url('gemmes') ?>"><span>Gemmes</span><span class="round-icon"><?= arrow() ?></span></a></li>
-      <li><a class="link-list__item" href="<?= url('accompagnement') ?>"><span>Accompagnement de projet</span><span class="round-icon"><?= arrow() ?></span></a></li>
-    </ul>
   </div>
 </section>
 
@@ -73,21 +67,13 @@ require __DIR__ . '/inc/header.php';
   </div>
 </section>
 
-<section class="section">
-  <div class="section__head">
-    <h2 class="section__title">Sur le terrain</h2>
-    <p class="section__sub">Photos déjà publiées.</p>
+<div class="motto">
+  <div class="motto__row">
+    <p class="motto__quote"><?= e(t('motto')) ?></p>
+    <p class="motto__dates"><span>26.6.2006 →</span><span>26.6.2026 →</span></p>
   </div>
-  <div class="section__body">
-    <div class="photo-grid photo-grid--2 photo-grid--small">
-      <?= photo(3) ?>
-      <?= photo(4) ?>
-      <?= photo(5) ?>
-      <?= photo(6) ?>
-    </div>
-    <p class="mockup-note note-maquette">Quatre petites photos ; le portrait n’ouvre plus la page.</p>
-  </div>
-</section>
+  <p class="motto__note">Les symboles guident les Hommes.</p>
+</div>
 
 <?= cta() ?>
 <?php require __DIR__ . '/inc/footer.php'; ?>

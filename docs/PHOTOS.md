@@ -20,15 +20,15 @@ Légendes ci-dessous en français ; les versions anglaises sont dans `data/photo
 | N° | Fichier | Légende | Page |
 |---|---|---|---|
 | 1 | pierres-de-couleur-taillees | Pierres de couleur taillées | Accueil |
-| 2 | cao-dessin-montre | — | Accueil |
+| 2 | cao-dessin-montre | — | Photothèque |
 | 3 | ilakaka-madagascar | Ilakaka, Madagascar. | Accueil |
 | 4 | birmanie-2006 | Birmanie, 2006 | Accueil |
 | 5 | cristal-rubis-birman-rangoon-2006 | Cristal de rubis birman (enchères Emporium), Rangoon, 2006 | Accueil |
 | 6 | saphirs-bruts-madagascar-2008 | Saphirs bruts, Madagascar, 2008 | Accueil |
-| 7 | portrait-ilakaka-2018 | Ilakaka, 2018 | Présentation |
-| 8 | pierres-brutes-et-taillees-madagascar-2008 | Pierres brutes et pierres taillées, Madagascar, 2008 | Présentation |
+| 7 | portrait-ilakaka-2018 | Ilakaka, 2018 | Accueil, Présentation |
+| 8 | pierres-brutes-et-taillees-madagascar-2008 | Pierres brutes et pierres taillées, Madagascar, 2008 | Accueil, Présentation |
 | 9 | pierres-brutes | Pierres brutes | Présentation |
-| 10 | atelier-de-taille | Atelier de taille | Présentation |
+| 10 | atelier-de-taille | Atelier de taille | Accueil, Présentation |
 | 11 | terrain-madagascar | Madagascar | Parcours |
 | 12 | terrain-asie-centrale-panjshir-2006 | Asie centrale, 2006 (Afghanistan, Panjshir) | Parcours |
 | 13 | terrain-tanzanie-tunduru | Tanzanie, district de Tunduru | Parcours |

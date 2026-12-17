@@ -771,3 +771,39 @@ a.lang-switch__other:hover { color: var(--marine); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+/* Label Guji — carnet de terrain */
+.panel { border:0; outline:0; }
+.main:has(.journey) { padding:0; }
+.panel:has(.journey) { max-width:none; padding:0; }
+.panel:has(.journey)>:not(.journey,.motto) { width:min(88%,1140px); margin-inline:auto; }
+.journey { position:relative; isolation:isolate; background:#071426; color:#fff; }
+.journey .photo { position:absolute; inset:0; margin:0; }
+.journey :is(.photo__frame,.photo__trigger) { height:100%; width:100%; }
+.journey .photo__legend { display:none; }
+.journey:has(.photo__trigger:focus-visible)::after {
+  content: "";
+  position: absolute;
+  inset: 4px;
+  border: 2px solid white;
+  box-shadow: 0 0 0 2px var(--marine);
+  pointer-events: none;
+}
+.journey-copy { position:relative; pointer-events:none; padding:clamp(80px,10vw,170px) 6%; background:linear-gradient(90deg,#061426ed, #071426ad 48%,transparent); }
+.journey-copy h1 { color:inherit; font-size:clamp(36px,4.6vw,82px); line-height:1.06; font-weight:400; }
+.journey-copy p { margin:24px 0 36px; font-size:clamp(19px,2vw,30px); color:inherit; }
+.journey-copy a { pointer-events:auto; color:white; border-bottom:1px solid; }
+.choices,.profile { display:grid; grid-template-columns:1fr 1fr; gap:5vw; align-items:center; padding-block:5vw; }
+.choices h2,.profile h2 { font-size:clamp(32px,3.5vw,56px); font-weight:400; margin:18px 0; }
+.profile p { margin-bottom:24px; }
+.profile .photo__frame { height:clamp(320px,38vw,570px); }
+.panel:has(.journey) .motto { background:#071426; padding:7vw 6%; margin:50px 0; }
+.panel:has(.journey) .motto p { color:#dce1eb; }
+.panel:has(.journey) .motto__quote { font-size:clamp(24px,2.5vw,45px); }
+@media(max-width:720px){
+  .choices,.profile { grid-template-columns:1fr; gap:32px; padding-block:32px; }
+  .journey-copy { padding:170px 6% 48px; background:linear-gradient(transparent,#071426e8 54%); }
+  .journey-copy h1 { font-size:clamp(31px,8vw,44px); }
+  .journey-copy h1 br { display: none; }
+  .panel { padding-inline:6px; }
+}

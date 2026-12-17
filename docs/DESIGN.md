@@ -4,6 +4,15 @@ Source : maquette du 27.11.2026 (`docs/maquette/`), page « Gabarit du site — 
 le webmestre » (`docs/maquette/10-gabarit-webmestre.webp`) et mesures pixel faites sur la maquette
 à 1280 px de large. Les valeurs ci-dessous sont celles appliquées dans `assets/css/style.css`.
 
+## Refonte du 17 décembre 2026
+
+La direction artistique associe 45 % de carnet d’un négociant, 35 % de maison
+d’expertise et 20 % de luxe poétique. L’accueil s’ouvre sur Ilakaka en pleine largeur,
+puis présente les deux services, le portrait, le terrain, les engagements et les
+publications avant la devise sur fond sombre. Les panneaux perdent leurs filets
+d’encadrement et les annotations de maquette sont masquées sur le site. Les mesures
+ci-dessous documentent la maquette historique.
+
 ## Esprit
 
 Éditorial, sobre, « papier » : fond ivoire, un panneau central encadré d'un double filet argent,
