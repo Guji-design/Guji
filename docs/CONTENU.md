@@ -16,6 +16,7 @@ Chaque page existe en français et en anglais ; les adresses sont déclarées da
 | Accompagnement de projet | `/services/accompagnement-de-projet/` | `/en/services/project-support/` | Services |
 | Parcours | `/parcours/` (+ `data/parcours.*.json`) | `/en/background/` | Parcours |
 | Bibliothèque | `/bibliotheque/` (ancres `#articles`, `#youtube`, `#documentaires`, + `data/bibliotheque.*.json`) | `/en/library/` | Bibliothèque |
+| Civisme | `/bibliotheque/civisme/` (+ `data/civisme.json`) | `/en/library/civic-engagement/` | Bibliothèque |
 | Questions | `/questions/` (+ `data/questions.*.json`) | `/en/questions/` | Questions |
 | Contact | `/contact/` | `/en/contact/` | Contact |
 | Mentions légales | `/mentions-legales/` | `/en/legal-notice/` | — |
@@ -25,6 +26,10 @@ Le fichier d'une page est `<adresse>/index.php`. La rubrique active du menu déc
 `key` de `$page` (champ `nav` de `inc/routes.php` pour les sous-pages de Services).
 
 ## Choix faits lors de l'intégration
+
+- Le bouton Civisme sous l’introduction de la Bibliothèque mène aux quatre dossiers sur les
+  actions associatives à Madagascar. Les PDF en français
+  se trouvent dans `documents/civisme/`. Les affiches et panneaux s’ouvrent dans la galerie du site.
 
 - « Parcours complet · 16 étapes » est replié par défaut (dossier de passation : « repliées sous
   Parcours complet ») ; la maquette le montre déplié pour mémoire. Les captures l'ouvrent.
@@ -50,6 +55,7 @@ Le fichier d'une page est `<adresse>/index.php`. La rubrique active du menu déc
 | Gemmes | Descriptifs des quatre laboratoires (AIGS à valider) ; photo n° 21 : un rapport de laboratoire sans nom de client | Guji |
 | Accompagnement | Accord de confidentialité (modèle) ; protection des fichiers ; sens de « assurée » ; formalités d'export et de douane ; assurance du transport ; contrat ; formulation de la promesse | Guji, juriste |
 | Bibliothèque | Titre, année et lien de chaque vidéo ; vignettes CNN et ALO ; rôle dans chaque film ; lecteur de la chaîne YouTube ; liens des articles | Guji |
+| Civisme | Détail des actions civiques réalisées à Madagascar | Guji |
 | Parcours | Période du rôle de directeur de développement (2010–2015 ou 2020–2022) ; lien du CV ; témoignages et fonction des quatre références | Guji |
 | Questions | Réponses à rédiger : traitements, origine, naturelles ou synthétiques, paiement, confidentialité (`answer` vide dans `questions.json`) | Guji |
 | Contact | Formats et taille des pièces jointes (ou retrait) ; tranches de budget ; adresse @guji.fr ; identifiants SMTP de la boîte d'envoi | Guji, prestataire |

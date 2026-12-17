@@ -60,7 +60,16 @@ $bodyClass = $page['class'] ?? nav_key();
       <div class="site-header__side site-header__side--right">
         <nav class="nav nav--right" aria-label="<?= e(t('nav.right')) ?>">
 <?php foreach (config('nav')['right'] as $key): ?>
-          <a class="nav__link<?= nav_key() === $key ? ' is-active' : '' ?>" href="<?= e(url($key)) ?>"<?= nav_key() === $key ? ' aria-current="page"' : '' ?>><?= e(t("page.$key")) ?></a>
+<?php if ($key === 'bibliotheque'): ?>
+          <div class="nav__group">
+<?php endif; ?>
+          <a class="nav__link<?= nav_key() === $key ? ' is-active' : '' ?>" href="<?= e(url($key)) ?>"<?= $path === url($key) ? ' aria-current="page"' : '' ?>><?= e(t("page.$key")) ?></a>
+<?php if ($key === 'bibliotheque'): ?>
+            <div class="nav__submenu">
+              <a class="nav__link<?= $path === url('civisme') ? ' is-active' : '' ?>" href="<?= e(url('civisme')) ?>"<?= $path === url('civisme') ? ' aria-current="page"' : '' ?>><?= e(t('page.civisme')) ?></a>
+            </div>
+          </div>
+<?php endif; ?>
 <?php endforeach; ?>
         </nav>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-mobile">
@@ -73,6 +82,9 @@ $bodyClass = $page['class'] ?? nav_key();
     <nav id="menu-mobile" class="menu-mobile" aria-label="<?= e(t('nav.mobile')) ?>" hidden>
 <?php foreach (array_merge(config('nav')['left'], config('nav')['right']) as $key): ?>
       <a class="menu-mobile__link<?= nav_key() === $key ? ' is-active' : '' ?>" href="<?= e(url($key)) ?>"><?= e(t("page.$key")) ?></a>
+<?php if ($key === 'bibliotheque'): ?>
+      <a class="menu-mobile__link menu-mobile__link--child<?= $path === url('civisme') ? ' is-active' : '' ?>" href="<?= e(url('civisme')) ?>"<?= $path === url('civisme') ? ' aria-current="page"' : '' ?>><?= e(t('page.civisme')) ?></a>
+<?php endif; ?>
 <?php endforeach; ?>
     </nav>
   </header>

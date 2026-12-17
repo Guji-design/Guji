@@ -140,6 +140,21 @@ h1, h2, h3 { font-weight: 400; color: var(--marine); }
 .nav__link:hover { border-bottom-color: var(--argent); }
 .nav__link.is-active { font-weight: 500; border-bottom-color: var(--gris-bleu); }
 
+.nav__group { position: relative; }
+.nav__group > .nav__link { display: block; }
+.nav__submenu {
+  display: none;
+  position: absolute;
+  inset: 100% auto auto 0;
+  padding: 8px 14px;
+  background: var(--ivoire);
+  border: var(--filet);
+}
+.nav__group:hover .nav__submenu,
+.nav__group:focus-within .nav__submenu { display: block; }
+.nav__submenu .nav__link { display: block; }
+.menu-mobile__link--child { margin-inline-start: 16px; }
+
 .lang-switch { display: flex; align-items: center; gap: 6px; font-size: 11px; }
 .lang-switch__current { font-weight: 500; }
 .lang-switch__sep { color: var(--argent); }
@@ -528,6 +543,15 @@ a.lang-switch__other:hover { color: var(--marine); }
 .article__links .text-link { color: var(--marine); }
 .article__sep { margin: 0 6px; color: var(--gris-bleu); }
 .article__todo { margin-left: 6px; font-size: 13px; color: var(--gris-bleu); }
+
+.civic-archive__heading { margin: 22px 0 8px; }
+.civic-archive__documents li { padding: 8px 0; border-top: var(--filet); }
+.civic-archive__documents .article__source { margin-inline-start: 8px; white-space: nowrap; }
+.civic-archive__gallery { margin-top: 24px; border-top: var(--filet); border-bottom: var(--filet); }
+.civic-archive__gallery summary { padding: 10px 0; color: var(--marine); cursor: pointer; }
+.civic-archive__gallery .photo-grid { margin: 8px 0 18px; }
+.civic-archive__gallery .photo { --photo-h: 220px; }
+.maquette .civic-archive__gallery .photo__num { display: none !important; }
 
 .photo--youtube { --photo-h: 300px; }
 .photo--youtube .photo__frame { border: var(--filet); }

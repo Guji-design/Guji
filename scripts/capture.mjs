@@ -18,6 +18,7 @@ const PAGES = {
   gemmes: { url: "/services/gemmes/", maquette: "05-gemmes" },
   accompagnement: { url: "/services/accompagnement-de-projet/", maquette: "06-accompagnement-de-projet" },
   bibliotheque: { url: "/bibliotheque/", maquette: "07-bibliotheque" },
+  civisme: { url: "/bibliotheque/civisme/" },
   questions: { url: "/questions/", maquette: "08-questions" },
   contact: { url: "/contact/", maquette: "09-contact" },
   // Version anglaise : comparée à la maquette française (même gabarit, textes différents).
@@ -28,6 +29,7 @@ const PAGES = {
   "en-gemmes": { url: "/en/services/gemstones/", maquette: "05-gemmes" },
   "en-accompagnement": { url: "/en/services/project-support/", maquette: "06-accompagnement-de-projet" },
   "en-bibliotheque": { url: "/en/library/", maquette: "07-bibliotheque" },
+  "en-civisme": { url: "/en/library/civic-engagement/" },
   "en-questions": { url: "/en/questions/", maquette: "08-questions" },
   "en-contact": { url: "/en/contact/", maquette: "09-contact" },
 };
@@ -53,7 +55,7 @@ for (const [key, { url, maquette }] of targets) {
       await new Promise((r) => setTimeout(r, 40));
     }
     window.scrollTo(0, 0);
-    await Promise.all(images.map((img) => (img.complete ? null : img.decode().catch(() => null))));
+    await Promise.all(images.map((img) => img.decode().catch(() => null)));
   });
   await page.waitForLoadState("networkidle");
   // L'en-tête fixe doit apparaître une seule fois en haut de la capture.
@@ -61,7 +63,7 @@ for (const [key, { url, maquette }] of targets) {
   const shot = `.captures/${key}.png`;
   await page.screenshot({ path: shot, fullPage: true });
 
-  if (WIDTH === 1280) {
+  if (WIDTH === 1280 && maquette) {
     const ref = readFileSync(`docs/maquette/${maquette}.webp`).toString("base64");
     const site = readFileSync(shot).toString("base64");
     const compare = await browser.newPage({ viewport: { width: 2580, height: 900 } });
