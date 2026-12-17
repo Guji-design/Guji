@@ -11,6 +11,7 @@ require __DIR__ . '/../inc/header.php';
   <p class="eyebrow">Bibliothèque</p>
   <h1 class="hero__title">Mes publications et les films auxquels j'ai participé.</h1>
   <p class="hero__lead">Mes articles, ma chaîne, et les documentaires de mon parcours.</p>
+  <p class="hero__actions"><?= btn_outline(t('page.civisme'), url('civisme'), 'right') ?></p>
 </header>
 
 <section class="section" id="articles">

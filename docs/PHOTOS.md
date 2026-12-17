@@ -51,6 +51,9 @@ Légendes ci-dessous en français ; les versions anglaises sont dans `data/photo
 | 30–35 | article-* | (couvertures d'articles) | Bibliothèque |
 | 36 | youtube-different-rules | (chaîne YouTube) | Bibliothèque |
 | 37–41 | video-* | (titre de la vidéo) | Bibliothèque |
+| 42–43 | civisme-affiche-* | Deux versions de l’affiche sur la protection de l’enfance | Civisme |
+| 44–46 | civisme-sud-ouest-* | Panneaux du Sud-Ouest malgache | Civisme |
+| 47–50 | civisme-tulear-* | Kakémonos de Tuléar | Civisme |
 
 Plusieurs numéros partagent le même fichier (1 et 24, 2 et 25, 6 et 22, 9 et 19) : remplacer
 le fichier change toutes les pages qui l'utilisent ; pour n'en changer qu'une, créer un nouveau fichier.

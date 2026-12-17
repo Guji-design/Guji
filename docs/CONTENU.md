@@ -16,6 +16,7 @@ Chaque page existe en français et en anglais ; les adresses sont déclarées da
 | Accompagnement de projet | `/services/accompagnement-de-projet/` | `/en/services/project-support/` | Services |
 | Parcours | `/parcours/` (+ `data/parcours.*.json`) | `/en/background/` | Parcours |
 | Bibliothèque | `/bibliotheque/` (ancres `#articles`, `#youtube`, `#documentaires`, + `data/bibliotheque.*.json`) | `/en/library/` | Bibliothèque |
+| Civisme | `/bibliotheque/civisme/` (+ `data/civisme.json`) | `/en/library/civic-engagement/` | Bibliothèque |
 | Questions | `/questions/` (+ `data/questions.*.json`) | `/en/questions/` | Questions |
 | Contact | `/contact/` | `/en/contact/` | Contact |
 | Mentions légales | `/mentions-legales/` | `/en/legal-notice/` | — |
@@ -25,6 +26,10 @@ Le fichier d'une page est `<adresse>/index.php`. La rubrique active du menu déc
 `key` de `$page` (champ `nav` de `inc/routes.php` pour les sous-pages de Services).
 
 ## Choix faits lors de l'intégration
+
+- Le bouton Civisme sous l’introduction de la Bibliothèque mène aux quatre dossiers sur les
+  actions associatives à Madagascar. Les fichiers sont présentés par projet et les PDF en français
+  se trouvent dans `documents/civisme/`. Les affiches et panneaux s’ouvrent dans la galerie du site.
 
 - « Parcours complet · 16 étapes » est replié par défaut (dossier de passation : « repliées sous
   Parcours complet ») ; la maquette le montre déplié pour mémoire. Les captures l'ouvrent.
@@ -76,6 +81,6 @@ crédits photos. À faire valider par un juriste.
 
 ## Référencement
 
-Chaque page a un `title` et une `description` dans son en-tête YAML ; un seul `h1` ; texte
+Chaque page a un `title` et une `description` dans son tableau PHP `$page` ; un seul `h1` ; texte
 alternatif dans `data/photos.json` (FR et EN) ; balises `hreflang` entre les deux langues ;
 `sitemap.php` (généré depuis `inc/routes.php`) déclaré dans `robots.txt`.

@@ -7,16 +7,17 @@
       <h3 class="article__title"><?= e($article['title']) ?></h3>
       <p class="article__source"><?= e($article['source']) ?></p>
       <p class="article__summary"><?= e($article['summary']) ?></p>
+<?php $available = array_filter($links); ?>
+<?php if ($available || config('showMockupNotes')): ?>
       <p class="article__links">
-        <a class="text-link" href="<?= e($links['origin'] ?: '#') ?>"><?= e(t('library.origin')) ?></a>
-        <span class="article__sep" aria-hidden="true">·</span>
-        <a class="text-link" href="<?= e($links['publisher'] ?: '#') ?>"><?= e(t('library.publisher')) ?></a>
-        <span class="article__sep" aria-hidden="true">·</span>
-        <a class="text-link" href="<?= e($links['pdf'] ?: '#') ?>"><?= e(t('library.pdf')) ?></a>
-<?php if (!$links['origin'] || !$links['publisher'] || !$links['pdf']): ?>
+<?php foreach ($available as $kind => $href): ?>
+        <?= text_link(t('library.' . $kind), $href) ?>
+<?php endforeach; ?>
+<?php if (count($available) < count($links)): ?>
         <span class="article__todo note-maquette"><?= e(t('library.todo')) ?></span>
 <?php endif; ?>
       </p>
+<?php endif; ?>
     </div>
   </li>
 <?php endforeach; ?>
