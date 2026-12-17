@@ -3,7 +3,7 @@ $page = [
     'key' => 'accueil',
     'lang' => 'fr',
     'title' => 'Label Guji',
-    'description' => 'Pierres de couleur et bijoux, depuis Bangkok. Examinés par un gemmologue, expertisés par un laboratoire indépendant.',
+    'description' => 'Pierres de couleur et bijoux, depuis Bangkok. Examinés par un gemmologue, expertisés si nécessaire par un laboratoire indépendant.',
 ];
 require __DIR__ . '/inc/header.php';
 ?>
@@ -46,7 +46,7 @@ require __DIR__ . '/inc/header.php';
   <div class="section__body">
     <?= steps([
         'Une réponse sous 48 heures.',
-        'Le rapport du laboratoire avant tout paiement.',
+        'Lorsqu’un rapport de laboratoire est prévu, vous le recevez avant tout paiement.',
         'La confidentialité de vos conceptions, par écrit.',
     ]) ?>
   </div>
@@ -70,7 +70,6 @@ require __DIR__ . '/inc/header.php';
 <div class="motto">
   <div class="motto__row">
     <p class="motto__quote"><?= e(t('motto')) ?></p>
-    <p class="motto__dates"><span>26.6.2006 →</span><span>26.6.2026 →</span></p>
   </div>
   <p class="motto__note">Les symboles guident les Hommes.</p>
 </div>

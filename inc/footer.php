@@ -20,6 +20,7 @@
           <p class="site-footer__heading"><?= e(t($heading)) ?></p>
           <ul class="site-footer__links">
 <?php foreach ($links as $link): ?>
+<?php if (($link[1] ?? '') === 'youtube' && !data('bibliotheque')['youtube']['url']) continue; ?>
             <li><a href="<?= e(url($link[0], null, $link[1] ?? '')) ?>"><?= e(t($link[2] ?? 'page.' . $link[0])) ?></a></li>
 <?php endforeach; ?>
           </ul>

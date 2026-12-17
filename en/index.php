@@ -3,7 +3,7 @@ $page = [
     'key' => 'accueil',
     'lang' => 'en',
     'title' => 'Label Guji',
-    'description' => 'Coloured stones and jewellery, from Bangkok. Examined by a gemmologist, assessed by an independent laboratory.',
+    'description' => 'Coloured stones and jewellery, from Bangkok. Examined by a gemmologist, assessed by an independent laboratory when useful.',
 ];
 require __DIR__ . '/../inc/header.php';
 ?>
@@ -46,7 +46,7 @@ require __DIR__ . '/../inc/header.php';
   <div class="section__body">
     <?= steps([
         'A reply within 48 hours.',
-        'The laboratory report before any payment.',
+        'When a laboratory report is agreed, you receive it before making any payment.',
         'Confidentiality for your designs, in writing.',
     ]) ?>
   </div>
@@ -70,7 +70,6 @@ require __DIR__ . '/../inc/header.php';
 <div class="motto">
   <div class="motto__row">
     <p class="motto__quote"><?= e(t('motto')) ?></p>
-    <p class="motto__dates"><span>26.6.2006 →</span><span>26.6.2026 →</span></p>
   </div>
   <p class="motto__note">Symbols guide humankind.</p>
 </div>

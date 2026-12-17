@@ -10,17 +10,16 @@ require __DIR__ . '/../../../inc/header.php';
 ?>
 <header class="hero">
   <p class="eyebrow">Project support</p>
-  <h1 class="hero__title">Your creation takes shape.</h1>
-  <p class="hero__lead">Every step is under control.</p>
+  <h1 class="hero__title">Have a jewellery project but need a workshop to make it?</h1>
+  <p class="hero__lead">I know workshops and can help you find the right one.</p>
 </header>
 
 <section class="section">
   <div class="section__head"><h2 class="section__title">The terms of engagement</h2></div>
   <div class="section__body">
     <p>Design can be subcontracted in Bangkok, or you can provide your own computer-aided designs (CAD). I choose the workshop, launch production, inspect the piece or pieces, and ship them.</p>
-    <p>Your design remains yours. I choose the workshop after reviewing your CAD. No protection is 100% secure; I reduce the risk.</p>
+    <p>We agree the confidentiality terms in writing before I share your design with the workshop.</p>
     <div class="photo-grid photo-grid--2 photo-grid--terrain">
-      <?= photo(25) ?>
       <?= photo(26) ?>
     </div>
   </div>
@@ -33,19 +32,14 @@ require __DIR__ . '/../../../inc/header.php';
         'Review of the CAD and the manufacturing constraints.',
         'Choice of a workshop suited to the piece.',
         'Production, with quality control at every stage.',
-        'The gems: a laboratory report is provided for each centre stone, a single one for a calibrated lot.',
-        'Shipping handled. Thailand offers every facility needed for it to run smoothly.',
+        'We agree on gemmological checks and, where useful, laboratory reports.',
+        'I arrange shipping according to the terms we agree.',
     ]) ?>
-    <div class="photo-grid photo-grid--3 photo-grid--portrait">
-      <?= photo(27) ?>
-      <?= photo(28) ?>
-      <?= photo(29) ?>
-    </div>
   </div>
 </section>
 
 <section class="section">
-  <div class="section__head"><h2 class="section__title">Why entrust me with production?</h2></div>
+  <div class="section__head"><h2 class="section__title">How do I follow production in the workshop?</h2></div>
   <div class="section__body">
     <p>It comes down to one thing: I am on site.</p>
     <p>There are always problems. The question is who sees them first. I do, because I am in the workshop.</p>

@@ -11,7 +11,7 @@ require __DIR__ . '/../../inc/header.php';
 ?>
 <header class="hero hero--loose">
   <p class="eyebrow">Contact</p>
-  <h1 class="hero__title">Tell me about your request.</h1>
+  <h1 class="hero__title">What do you need?</h1>
   <p class="hero__lead hero__lead--narrow">The stone, the piece, its use. If you can, specify the species, colour, size, preferred timeframe and delivery country.</p>
   <p class="hero__text">I reply within 48 hours, in French or English.</p>
 </header>
@@ -32,8 +32,8 @@ require __DIR__ . '/../../inc/header.php';
     <p class="section__sub">Bangkok.</p>
   </div>
   <div class="section__body">
-    <p class="contact-line">Label Guji · Bangkok ·<?php if (config('email')): ?> <a class="text-link" href="mailto:<?= e(config('email')) ?>"><?= e(config('email')) ?></a><?php endif; ?></p>
-    <p class="small-note">Bangkok is on UTC+7. Worth knowing, to avoid misplaced expectations.</p>
+    <p class="contact-line">Label Guji · Bangkok<?php if (config('email')): ?> · <a class="text-link" href="mailto:<?= e(config('email')) ?>"><?= e(config('email')) ?></a><?php endif; ?></p>
+    <p class="small-note">Bangkok is on UTC+7.</p>
   </div>
 </section>
 <?php require __DIR__ . '/../../inc/footer.php'; ?>

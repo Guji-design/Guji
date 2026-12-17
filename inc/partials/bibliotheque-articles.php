@@ -1,8 +1,10 @@
 <?php /* Liste des articles (data/bibliotheque.<langue>.json). */ ?>
 <ol class="articles">
 <?php foreach (data('bibliotheque')['articles'] as $i => $article): $links = $article['links']; ?>
-  <li class="article" id="article-<?= $i + 1 ?>">
+  <li class="article<?= isset($article['photo']) ? '' : ' article--text' ?>" id="article-<?= $i + 1 ?>">
+<?php if (isset($article['photo'])): ?>
     <div class="article__cover"><?= photo($article['photo'], 'photo--cover') ?></div>
+<?php endif; ?>
     <div class="article__body">
       <h3 class="article__title"><?= e($article['title']) ?></h3>
       <p class="article__source"><?= e($article['source']) ?></p>

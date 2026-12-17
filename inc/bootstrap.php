@@ -176,5 +176,5 @@ function cta(): string
 {
     return '<section class="section section--cta"><div class="section__head"><h2 class="section__title">'
         . e(t('cta.title')) . '</h2></div><div class="section__body">'
-        . btn(t('cta.button'), url('contact')) . '</div></section>';
+        . '<p>' . e(t('cta.prompt')) . '</p>' . btn(t('cta.button'), url('contact')) . '</div></section>';
 }

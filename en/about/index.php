@@ -9,8 +9,8 @@ require __DIR__ . '/../../inc/header.php';
 ?>
 <header class="hero hero--loose">
   <p class="eyebrow">About</p>
-  <h1 class="hero__title">I coordinate your projects.</h1>
-  <p class="hero__lead hero__lead--lg">I find the stones, choose the workshop and oversee production.</p>
+  <h1 class="hero__title">Why work with someone on the ground?</h1>
+  <p class="hero__lead hero__lead--lg">I coordinate your project. I find the stones, choose the workshop and oversee production.</p>
   <p class="hero__accent">From the mines of Madagascar to the workshops of Bangkok. A single point of contact.</p>
   <p class="hero__text hero__text--lg">The label and its method.</p>
 </header>
@@ -18,7 +18,7 @@ require __DIR__ . '/../../inc/header.php';
 <section class="section section--aside">
   <div class="section__head"><h2 class="section__title">What Label Guji is</h2></div>
   <div class="section__body">
-    <p>Label Guji is my business as a gem dealer and gemmologist, based in Bangkok. It sources coloured stones, has them assessed by a laboratory and oversees their transformation into jewellery in trustworthy workshops.</p>
+    <p>Label Guji is my business as a gem dealer and gemmologist, based in Bangkok. It sources coloured stones, has them assessed by a laboratory when useful and oversees their transformation into jewellery in trustworthy workshops.</p>
   </div>
   <div class="section__aside"><?= photo(7) ?></div>
 </section>
@@ -44,7 +44,7 @@ require __DIR__ . '/../../inc/header.php';
         'You set out your request.',
         'I search, examine and select.',
         'You approve the gems.',
-        'An independent laboratory signs the gemmological report.',
+        'Where useful, I work with a recognised laboratory in Bangkok.',
         'If the piece is to be made, a partner workshop produces it and I follow production through to shipping.',
     ]) ?>
   </div>
@@ -77,7 +77,7 @@ require __DIR__ . '/../../inc/header.php';
   <div class="section__head"><h2 class="section__title">Trust is proven</h2></div>
   <div class="section__body">
     <p class="quote">There is no trust, only proofs of trust.</p>
-    <p>Every step is transparent: it comes with a tangible report, in a form we will have agreed on beforehand.</p>
+    <p>I am on the ground. I know where to find the stone and the workshop, and I report back to you in writing at every step.</p>
   </div>
 </section>
 

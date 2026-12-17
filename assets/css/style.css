@@ -232,7 +232,6 @@ a.lang-switch__other:hover { color: var(--marine); }
 }
 .motto__row { display: flex; align-items: baseline; justify-content: space-between; gap: 24px; }
 .motto__quote { font-size: 21px; font-style: italic; color: var(--marine); line-height: 1.4; }
-.motto__dates { display: flex; gap: 30px; font-size: 16px; letter-spacing: .08em; color: var(--anthracite); white-space: nowrap; }
 .motto__note { margin-top: 4px; font-size: 17px; font-style: italic; color: var(--gris-bleu); }
 
 /* ---------- 6. Sections ---------- */
@@ -537,6 +536,7 @@ a.lang-switch__other:hover { color: var(--marine); }
   padding: 24px 0 25px;
   border-top: var(--filet);
 }
+.article--text { grid-template-columns: minmax(0, 1fr); }
 .photo--cover { --photo-h: 120px; }
 .photo--cover .photo__frame { border: var(--filet); background: #fff; }
 .photo--cover .photo__num { margin-top: 7px; }
@@ -710,7 +710,8 @@ a.lang-switch__other:hover { color: var(--marine); }
 
 .site-footer__top {
   display: grid;
-  grid-template-columns: 366px 294px 294px minmax(0, 1fr);
+  grid-template-columns: 1.25fr repeat(3, minmax(0, 1fr));
+  column-gap: 24px;
 }
 .site-footer__logo { height: 84px; color: var(--ivoire); display: inline-block; }
 .site-footer__address { margin-top: 10px; font-size: 18px; line-height: 1.6; color: var(--ivoire); }
@@ -726,6 +727,7 @@ a.lang-switch__other:hover { color: var(--marine); }
 .site-footer__links li + li { margin-top: 13px; }
 .site-footer__links a { font-size: 11px; line-height: 1.45; letter-spacing: .14em; color: var(--ivoire); transition: color .2s ease; }
 .site-footer__links a:hover { color: var(--argent); }
+.section--cta .section__body > p { margin-bottom: 12px; }
 
 .site-footer__motto {
   margin-top: 65px;

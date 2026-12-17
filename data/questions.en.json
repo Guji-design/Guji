@@ -10,9 +10,9 @@
   {
     "theme": "Gems and reports",
     "items": [
-      { "q": "Who signs the report?", "a": "An independent laboratory: Lotus Gemology, GIA, AIGS or GIT, chosen with you. I do not sign it." },
+      { "q": "Who signs the report?", "a": "The independent laboratory that issues the report signs it." },
       { "q": "Why “report” rather than “certificate”?", "a": "Words matter: what a laboratory issues is a gemmological report." },
-      { "q": "Which laboratory?", "a": "Lotus Gemology, GIA, AIGS or GIT, depending on the stone, its use and the budget." },
+      { "q": "Which laboratory?", "a": "Where useful, I work with recognised laboratories in Bangkok. We choose one together based on the stone and your request." },
       { "q": "Are the stones treated?", "a": "" },
       { "q": "Where do the stones come from?", "a": "" },
       { "q": "Natural or synthetic?", "a": "" }
@@ -21,9 +21,9 @@
   {
     "theme": "Shipping, payment, confidentiality",
     "items": [
-      { "q": "How does the piece travel?", "a": "I arrange and handle shipping with the carriers known in the trade (Ferrari, Malca-Amit, DHL, FedEx)." },
+      { "q": "How does the piece travel?", "a": "I arrange shipping. We agree the arrangements in writing based on the piece and its destination." },
       { "q": "What about customs?", "a": "Assessed case by case, as it necessarily depends on each destination." },
-      { "q": "How can I reach you?", "a": "By email and WhatsApp. A first call is always welcome for an initial contact." },
+      { "q": "How can I reach you?", "a": "Write to me through the contact form. I will reply by email." },
       { "q": "How do I pay?", "a": "" },
       { "q": "Do my designs remain confidential?", "a": "" }
     ]

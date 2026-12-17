@@ -9,8 +9,8 @@ require __DIR__ . '/../inc/header.php';
 ?>
 <header class="hero hero--loose">
   <p class="eyebrow">Présentation</p>
-  <h1 class="hero__title">J'assure la coordination de vos projets.</h1>
-  <p class="hero__lead hero__lead--lg">Je trouve les pierres, je choisis l'atelier, je suis la production.</p>
+  <h1 class="hero__title">Pourquoi passer par un interlocuteur sur place&nbsp;?</h1>
+  <p class="hero__lead hero__lead--lg">J'assure la coordination de vos projets. Je trouve les pierres, je choisis l'atelier et je suis la production.</p>
   <p class="hero__accent">Des mines de Madagascar aux ateliers de Bangkok. Un seul interlocuteur.</p>
   <p class="hero__text hero__text--lg">Le label et sa méthode.</p>
 </header>
@@ -18,7 +18,7 @@ require __DIR__ . '/../inc/header.php';
 <section class="section section--aside">
   <div class="section__head"><h2 class="section__title">Ce qu'est Label Guji</h2></div>
   <div class="section__body">
-    <p>Label Guji est mon activité de négociant en gemmes et de gemmologue, basée à Bangkok. Il recherche des pierres de couleur, fait établir leur rapport d'expertise et conduit leur transformation en bijoux dans des ateliers dignes de confiance.</p>
+    <p>Label Guji est mon activité de négociant en gemmes et de gemmologue, basée à Bangkok. Il recherche des pierres de couleur, fait établir un rapport d'expertise lorsque c'est utile et conduit leur transformation en bijoux dans des ateliers dignes de confiance.</p>
   </div>
   <div class="section__aside"><?= photo(7) ?></div>
 </section>
@@ -44,7 +44,7 @@ require __DIR__ . '/../inc/header.php';
         'Vous exposez votre demande.',
         "Je cherche, j'examine, je sélectionne.",
         'Vous validez les gemmes.',
-        "Un laboratoire tiers signe le rapport d'expertise gemmologique.",
+        "Lorsque c'est utile, je m'appuie sur un laboratoire reconnu de Bangkok.",
         "Si la pièce doit être réalisée, un atelier partenaire la fabrique et je suis la production jusqu'à l'expédition.",
     ]) ?>
   </div>
@@ -77,7 +77,7 @@ require __DIR__ . '/../inc/header.php';
   <div class="section__head"><h2 class="section__title">La confiance se prouve</h2></div>
   <div class="section__body">
     <p class="quote">Il n'y a pas de confiance, il n'y a que des preuves de confiance.</p>
-    <p>Chaque étape est transparente : elle s'accompagne d'un rapport tangible dont nous aurons convenu de la forme préalablement.</p>
+    <p>Je suis sur place. Je sais où trouver la pierre et l’atelier. Et je vous rends compte de chaque étape, par écrit.</p>
   </div>
 </section>
 

@@ -79,6 +79,14 @@ crédits photos. À faire valider par un juriste.
 | Laboratoires cités | Richard Hughes (référence) a cofondé Lotus Gemology | Le signaler, ou ne pas le citer en premier |
 | Rôle agro-industriel | 2010–2015 ou 2020–2022 | Réponse de Guji |
 
+## Suivi du PDF annoté du 14 décembre 2026
+
+- Le staging conserve l’ouverture de la refonte et la devise en fin d’accueil. Les dates ont été retirées en attendant un récit associé.
+- Le texte suit la décision éditoriale du 14 décembre sur les laboratoires de Bangkok. Lorsqu’un rapport est prévu, il précède le paiement. La règle commerciale définitive reste à confirmer.
+- Restent à fournir ou à valider : le CV, les liens des articles et vidéos, les réponses manquantes de la FAQ, le déroulé en onze étapes, les modalités de travail à distance, les cas clients, les photos de remplacement et leurs crédits.
+- Civisme : choisir l’extrait du bilan Vez’tival, les bulletins et les parutions à retenir, et vérifier les autorisations liées aux images et logos avant la mise en ligne publique.
+- Le formulaire pourra renvoyer vers une politique de confidentialité finalisée après validation. Les mentions légales restent à compléter après constitution de la société.
+
 ## Référencement
 
 Chaque page a un `title` et une `description` dans son tableau PHP `$page` ; un seul `h1` ; texte

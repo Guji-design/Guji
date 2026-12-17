@@ -10,9 +10,9 @@
   {
     "theme": "Gemmes et rapports",
     "items": [
-      { "q": "Qui signe le rapport ?", "a": "Un laboratoire tiers : Lotus Gemology, GIA, AIGS ou GIT, choisi avec vous. Je ne le signe pas." },
+      { "q": "Qui signe le rapport ?", "a": "Le laboratoire indépendant qui établit le rapport le signe." },
       { "q": "Pourquoi « rapport d'expertise » et non « certificat » ?", "a": "Les mots ont de l'importance, le rapport d'un laboratoire est un rapport d'expertise gemmologique." },
-      { "q": "Quel laboratoire ?", "a": "Lotus Gemology, GIA, AIGS ou GIT, selon la pierre, l'usage et le budget." },
+      { "q": "Quel laboratoire ?", "a": "Je m’appuie sur les laboratoires reconnus de Bangkok lorsque c’est utile. Le choix se fait avec vous selon la pierre et votre demande." },
       { "q": "Les pierres sont-elles traitées ?", "a": "" },
       { "q": "D'où viennent les pierres ?", "a": "" },
       { "q": "Naturelles ou synthétiques ?", "a": "" }
@@ -21,9 +21,9 @@
   {
     "theme": "Expédition, paiement, confidentialité",
     "items": [
-      { "q": "Comment la pièce voyage-t-elle ?", "a": "J'organise et j'assure l'expédition avec les transporteurs connus sur la place (Ferrari, Malca-Amit, DHL, FedEx)." },
+      { "q": "Comment la pièce voyage-t-elle ?", "a": "J’organise l’expédition. Nous convenons des modalités par écrit selon la pièce et sa destination." },
       { "q": "Et la douane ?", "a": "À étudier au cas par cas, et forcément propre à chaque destination." },
-      { "q": "Comment vous contacter ?", "a": "Email et WhatsApp. Un premier appel est toujours apprécié pour un premier contact." },
+      { "q": "Comment vous contacter ?", "a": "Écrivez-moi via le formulaire de contact. Je vous réponds par courriel." },
       { "q": "Comment payer ?", "a": "" },
       { "q": "Mes conceptions restent-elles confidentielles ?", "a": "" }
     ]
