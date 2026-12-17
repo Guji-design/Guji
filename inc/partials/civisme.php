@@ -12,11 +12,11 @@
       <ul class="civic-archive__documents">
         <?php foreach ($project['documents'] as $document): ?>
           <li>
-            <a class="civic-archive__document" href="<?= e('/documents/civisme/' . $document['file']) ?>">
+            <a class="civic-archive__document" href="<?= e('/documents/civisme/' . $document['file']) ?>" download>
               <span><?= e(localized($document, 'title')) ?></span>
               <span class="civic-archive__format"><?= e(localized($archive, 'pdfLabel')) ?>
                 <?php if (isset($document['size'])): ?> · <?= e(localized($document, 'size')) ?><?php endif; ?>
-                <?= arrow('ne') ?>
+                <?= arrow('down') ?>
               </span>
             </a>
           </li>
