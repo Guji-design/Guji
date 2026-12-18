@@ -60,7 +60,7 @@ require __DIR__ . '/../../inc/header.php';
       <article class="card">
         <p class="card__num">01</p>
         <h3 class="card__title">The first</h3>
-        <p class="card__text">Access to stones: in Madagascar, where I spent fifteen years of my working life; in Bangkok, where I have lived since 2024; and in Chanthaburi, where I started in 2006.</p>
+        <p class="card__text">Since 2006, my work has taken me from mining regions to gem cutting and jewellery workshops. I spent fifteen years of my working life in Madagascar. I have been based in Bangkok since 2024.</p>
         <div class="card__media"><?= photo(9) ?></div>
       </article>
       <article class="card">

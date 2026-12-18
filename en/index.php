@@ -22,6 +22,7 @@ require __DIR__ . '/../inc/header.php';
 <section class="profile">
   <?= photo(51) ?>
   <div><h2>Guillaume Soubiraa</h2>
+  <p>Twenty years in the field, from the mines of Madagascar to the workshops of Bangkok.</p>
   <p>I am an FGA gemmologist and dealer based in Bangkok. I source gemstones in Bangkok and Chanthaburi, select the workshop and oversee production through final inspection.</p>
   <?= text_link('How I work →', url('presentation')) ?></div>
 </section>

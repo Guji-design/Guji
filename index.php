@@ -22,6 +22,7 @@ require __DIR__ . '/inc/header.php';
 <section class="profile">
   <?= photo(51) ?>
   <div><h2>Guillaume Soubiraa</h2>
+  <p>Vingt ans de terrain, des mines de Madagascar aux ateliers de Bangkok.</p>
   <p>Gemmologue FGA et négociant, je sélectionne vos pierres à Bangkok et à Chanthaburi. Pour un bijou sur mesure, je choisis l’atelier et suis la fabrication jusqu’au contrôle final.</p>
   <?= text_link('Ma méthode →', url('presentation')) ?></div>
 </section>
