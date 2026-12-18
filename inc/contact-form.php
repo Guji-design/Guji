@@ -28,6 +28,7 @@ function contact_form_handle(): array
 
     $field = fn (string $name, int $max = 200) => mb_substr(trim((string) ($_POST[$name] ?? '')), 0, $max);
     $values = [
+        'consent' => ($_POST['consent'] ?? '') === '1' ? '1' : '',
         'prenom' => $field('prenom'),
         'nom' => $field('nom'),
         'courriel' => $field('courriel'),
@@ -45,6 +46,10 @@ function contact_form_handle(): array
 
     if (in_array('', [$values['prenom'], $values['nom'], $values['courriel'], $values['message']], true)) {
         $form['error'] = t('form.error.required');
+        return $form;
+    }
+    if ($values['consent'] !== '1') {
+        $form['error'] = t('form.error.consent');
         return $form;
     }
     if (!filter_var($values['courriel'], FILTER_VALIDATE_EMAIL)) {
@@ -227,6 +232,14 @@ function contact_form_render(array $form): void
         <input id="site_web" name="site_web" type="text" tabindex="-1" autocomplete="off">
       </div>
       <input type="hidden" name="t" value="<?= time() ?>">
+
+      <div class="form__consent">
+        <input id="consent" name="consent" type="checkbox" value="1" required<?= $checked('consent', '1') ?>>
+        <div>
+          <label for="consent"><?= e(t('form.consent')) ?></label>
+          <a href="<?= e(url('confidentialite')) ?>" target="_blank" rel="noopener"><?= e(t('form.privacy')) ?></a>
+        </div>
+      </div>
 
       <div class="form__submit">
         <?= btn(t('form.submit'), '', '', 'submit') ?>

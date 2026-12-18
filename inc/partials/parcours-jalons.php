@@ -1,7 +1,13 @@
 <?php
 /* Parcours : huit jalons puis « Parcours complet » repliable (data/parcours.<langue>.json). */
 $parcours = data('parcours');
-$leadIn = fn (array $item) => ($item['lead'] ? '<span class="lead-in">' . e($item['lead']) . '</span> ' : '') . e($item['text']);
+$leadIn = static function (array $item): string {
+    $lead = e($item['lead']);
+    if (!empty($item['url'])) {
+        $lead = '<a href="' . e($item['url']) . '">' . $lead . '</a>';
+    }
+    return ($lead ? '<span class="lead-in">' . $lead . '</span> ' : '') . e($item['text']);
+};
 ?>
 <ol class="milestones">
 <?php foreach ($parcours['jalons'] as $j): ?>
