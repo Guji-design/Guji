@@ -83,7 +83,8 @@ crédits photos. À faire valider par un juriste.
 
 - Le staging conserve l’ouverture de la refonte et la devise en fin d’accueil. Les dates ont été retirées en attendant un récit associé.
 - Le texte suit la décision éditoriale du 14 décembre sur les laboratoires de Bangkok. Lorsqu’un rapport est prévu, il précède le paiement. La règle commerciale définitive reste à confirmer.
-- Restent à fournir ou à valider : le CV, les liens des articles et vidéos, les réponses manquantes de la FAQ, le déroulé en onze étapes, les modalités de travail à distance, les cas clients, les photos de remplacement et leurs crédits.
+- Lien rétabli vers la page officielle de Follow the Zebra. Le CV et les autres liens manquants ne sont pas affichés. Le visuel n° 23 (750 px) a été retiré de la page Gemmes en attendant un original ou un remplacement documenté. La FAQ sur la confidentialité des conceptions reprend les conditions écrites annoncées sur la page Accompagnement.
+- À fournir ou à valider : la version publique du CV, les liens éditeurs et vidéos restants, les réponses de la FAQ sur le traitement, l’origine, les pierres naturelles ou synthétiques et le paiement, la procédure en onze étapes et le volet Développement, les modalités du suivi à distance, les cas clients et les lieux, dates et crédits photo manquants. Le lien Idyl et le libellé de la mission restent à valider avec Guji.
 - Civisme : l’extrait du bilan Vez’tival reprend les pages originales 1, 4, 7, 17 et 99. Il est proposé en téléchargement en français. Restent à choisir les bulletins et parutions et à vérifier les autorisations liées aux images et logos.
 - Le formulaire pourra renvoyer vers une politique de confidentialité finalisée après validation. Les mentions légales restent à compléter après constitution de la société.
 

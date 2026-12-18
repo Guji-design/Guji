@@ -16,7 +16,7 @@ $linked = function (string $url, string $inner): string {
 <ul class="videos">
 <?php foreach (array_filter($library['videos'], fn ($video) => $video['url']) as $video): ?>
   <li class="video">
-    <?= $linked($video['url'], photo($video['photo'], 'photo--video') . '<p class="video__title">' . e($video['title']) . '</p>') ?>
+    <?= $linked($video['url'], '<p class="video__title">' . e($video['title']) . '</p>') ?>
   </li>
 <?php endforeach; ?>
 </ul>

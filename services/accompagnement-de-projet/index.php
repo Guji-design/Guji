@@ -43,7 +43,7 @@ require __DIR__ . '/../../inc/header.php';
 </section>
 
 <section class="section">
-  <div class="section__head"><h2 class="section__title">Comment suis-je la production à l’atelier&nbsp;?</h2></div>
+  <div class="section__head"><h2 class="section__title">Ma présence dans l’atelier</h2></div>
   <div class="section__body">
     <p>Cela tient en un constat : ma présence sur place.</p>
     <p>Des problèmes, il y en a toujours. La question est de savoir qui les voit le premier. Moi, parce que je suis dans l'atelier.</p>

@@ -43,7 +43,7 @@ require __DIR__ . '/../../../inc/header.php';
 </section>
 
 <section class="section">
-  <div class="section__head"><h2 class="section__title">How do I follow production in the workshop?</h2></div>
+  <div class="section__head"><h2 class="section__title">My presence in the workshop</h2></div>
   <div class="section__body">
     <p>It comes down to one thing: I am on site.</p>
     <p>There are always problems. The question is who sees them first. I do, because I am in the workshop.</p>
