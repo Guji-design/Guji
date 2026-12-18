@@ -24,12 +24,12 @@ Légendes ci-dessous en français ; les versions anglaises sont dans `data/photo
 | 3 | ilakaka-madagascar | Ilakaka, Madagascar. | Accueil |
 | 4 | birmanie-2006 | Birmanie, 2006 | Accueil |
 | 5 | cristal-rubis-birman-rangoon-2006-hd | Cristal de rubis birman (enchères Emporium), Rangoon, 2006 | Accueil |
-| 6 | saphirs-bruts-madagascar-2008 | Saphirs bruts, Madagascar, 4 août 2008. Photo : VP. (Mada August 2008 by VP / 04 aug 2008 / DSC_3314.JPG) | Accueil |
+| 6 | saphirs-bruts-madagascar-2008 | Saphirs bruts, Madagascar, 4 août 2008. Photo : Vincent Pardieu. (Mada August 2008 by VP / 04 aug 2008 / DSC_3314.JPG) | Accueil |
 | 7 | portrait-ilakaka-2018 | Ilakaka, 2018 | Archives du site |
-| 8 | pierres-brutes-et-taillees-madagascar-2008 | Pierres brutes et pierres taillées, Madagascar, 4 août 2008. Photo : VP. (Mada August 2008 by VP / 04 aug 2008 / DSC_3343.JPG) | Accueil, Présentation |
+| 8 | pierres-brutes-et-taillees-madagascar-2008 | Pierres brutes et pierres taillées, Madagascar, 4 août 2008. Photo : Vincent Pardieu. (Mada August 2008 by VP / 04 aug 2008 / DSC_3343.JPG) | Accueil, Présentation |
 | 9 | pierres-brutes | Pierres brutes | Présentation |
 | 10 | atelier-de-taille | Atelier de taille | Accueil, Présentation |
-| 11 | terrain-madagascar | Mineurs dans une exploitation de saphirs, Madagascar, 4 août 2008. Photo : VP. (Mada August 2008 by VP / 04 aug 2008 / DSC_3353.JPG) | Parcours |
+| 11 | terrain-madagascar | Mineurs dans une exploitation de saphirs, Madagascar, 4 août 2008. Photo : Vincent Pardieu. (Mada August 2008 by VP / 04 aug 2008 / DSC_3353.JPG, attribution des photos 6, 8 et 11 par recoupement entre « Best Of Vince », « Mada August 2008 by VP » et la mission de Vincent Pardieu mentionnée dans Parcours en 2008) | Parcours |
 | 12 | terrain-asie-centrale-panjshir-2006 | Asie centrale, 2006 (Afghanistan, Panjshir) | Parcours |
 | 13 | terrain-tanzanie-tunduru | Tanzanie, district de Tunduru | Parcours |
 | 14 | terrain-thailande | Lapidaires à Chanthaburi, Thaïlande, 31 mai 2006. (Photos taille Chantha 2006 / PICT0945.JPG) | Parcours |
