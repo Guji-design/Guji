@@ -21,8 +21,8 @@ $parcours = data('parcours');
   </div>
   <div class="section__body">
     <?php include __DIR__ . '/../../inc/partials/parcours-jalons.php'; ?>
-    <?php if (config('cvUrl')): ?>
-    <p class="timeline__cv"><?= btn_outline('Download the CV (PDF)', config('cvUrl'), 'down') ?></p>
+    <?php if (config('cvUrlEn')): ?>
+    <p class="timeline__cv"><?= btn_outline('Download the CV (PDF)', config('cvUrlEn'), 'down') ?></p>
     <?php endif; ?>
   </div>
 </section>

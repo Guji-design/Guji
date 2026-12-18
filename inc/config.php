@@ -11,7 +11,8 @@ return [
     'email' => '',
 
     // Lien du CV au format PDF (ex. /documents/cv-label-guji.pdf). Vide = lien inactif.
-    'cvUrl' => '',
+    'cvUrl' => '/documents/cv-guillaume-soubiraa-fr.pdf',
+    'cvUrlEn' => '/documents/cv-guillaume-soubiraa-en.pdf',
 
     // Badges « Photo n° X », « [liens à insérer] »… de la maquette. Passer à false avant la mise en ligne.
     'showMockupNotes' => false,
