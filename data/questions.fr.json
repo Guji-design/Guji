@@ -13,9 +13,9 @@
       { "q": "Qui signe le rapport ?", "a": "Le laboratoire indépendant qui établit le rapport le signe." },
       { "q": "Pourquoi « rapport d'expertise » et non « certificat » ?", "a": "Les mots ont de l'importance, le rapport d'un laboratoire est un rapport d'expertise gemmologique." },
       { "q": "Quel laboratoire ?", "a": "Je m’appuie sur les laboratoires reconnus de Bangkok lorsque c’est utile. Le choix se fait avec vous selon la pierre et votre demande." },
-      { "q": "Les pierres sont-elles traitées ?", "a": "" },
-      { "q": "D'où viennent les pierres ?", "a": "" },
-      { "q": "Naturelles ou synthétiques ?", "a": "" }
+      { "q": "Les pierres sont-elles traitées ?", "a": "Certaines pierres sont traitées, par exemple par chauffage. Je vous indique les traitements signalés et ce que j’observe à l’examen. Si un doute subsiste, nous pouvons demander l’avis d’un laboratoire indépendant." },
+      { "q": "D'où viennent les pierres ?", "a": "Je recherche les pierres à Bangkok et à Chanthaburi. Leur pays d’extraction varie. Si vous recherchez une origine précise, indiquez-la dès votre demande. Nous verrons si un laboratoire peut se prononcer sur l’origine de la pierre." },
+      { "q": "Naturelles ou synthétiques ?", "a": "Une pierre naturelle se forme dans la nature, une pierre synthétique est créée en laboratoire. Le chauffage d’une pierre naturelle ne la rend pas synthétique. En cas de doute, je propose de faire vérifier la pierre par un laboratoire indépendant." }
     ]
   },
   {
@@ -24,7 +24,7 @@
       { "q": "Comment la pièce voyage-t-elle ?", "a": "J’organise l’expédition. Nous convenons des modalités par écrit selon la pièce et sa destination." },
       { "q": "Et la douane ?", "a": "À étudier au cas par cas, et forcément propre à chaque destination." },
       { "q": "Comment vous contacter ?", "a": "Écrivez-moi via le formulaire de contact. Je vous réponds par courriel." },
-      { "q": "Comment payer ?", "a": "" },
+      { "q": "Comment payer ?", "a": "Nous convenons par écrit du moyen de paiement et de la date de règlement. Si un rapport de laboratoire est prévu, vous le recevez avant tout paiement." },
       { "q": "Mes conceptions restent-elles confidentielles ?", "a": "Nous convenons par écrit des conditions de confidentialité avant de transmettre votre conception à l’atelier." }
     ]
   }

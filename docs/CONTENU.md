@@ -56,7 +56,7 @@ Le fichier d'une page est `<adresse>/index.php`. La rubrique active du menu déc
 | Accompagnement | Accord de confidentialité (modèle) ; protection des fichiers ; sens de « assurée » ; formalités d'export et de douane ; assurance du transport ; contrat ; formulation de la promesse | Guji, juriste |
 | Bibliothèque | Titre, année et lien de chaque vidéo ; vignettes CNN et ALO ; rôle dans chaque film ; lecteur de la chaîne YouTube ; liens des articles | Guji |
 | Parcours | Période du rôle de directeur de développement (2010–2015 ou 2020–2022) ; lien du CV ; témoignages et fonction des quatre références | Guji |
-| Questions | Réponses à rédiger : traitements, origine, naturelles ou synthétiques, paiement, confidentialité (`answer` vide dans `questions.json`) | Guji |
+| Questions | Les 14 réponses sont rédigées en français et en anglais. Les quatre propositions sur les traitements, la provenance, les synthèses et le paiement sont à relire sur le staging. | Guji |
 | Contact | Formats et taille des pièces jointes (ou retrait) ; tranches de budget ; adresse @guji.fr ; identifiants SMTP de la boîte d'envoi | Guji, prestataire |
 | Version anglaise | Relire la traduction proposée (`en/`, `data/*.en.json`, `inc/i18n.php`) | Guji |
 

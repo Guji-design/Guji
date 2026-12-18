@@ -13,9 +13,9 @@
       { "q": "Who signs the report?", "a": "The independent laboratory that issues the report signs it." },
       { "q": "Why “report” rather than “certificate”?", "a": "Words matter: what a laboratory issues is a gemmological report." },
       { "q": "Which laboratory?", "a": "Where useful, I work with recognised laboratories in Bangkok. We choose one together based on the stone and your request." },
-      { "q": "Are the stones treated?", "a": "" },
-      { "q": "Where do the stones come from?", "a": "" },
-      { "q": "Natural or synthetic?", "a": "" }
+      { "q": "Are the stones treated?", "a": "Some stones are treated, for example by heating. I explain which treatments have been disclosed and what I observe when examining the stone. If any doubt remains, we can ask an independent laboratory to investigate." },
+      { "q": "Where do the stones come from?", "a": "I source stones in Bangkok and Chanthaburi. They are mined in various countries. If you have a particular origin in mind, tell me when you first get in touch. We can then check whether a laboratory can give an opinion on the stone’s origin." },
+      { "q": "Natural or synthetic?", "a": "Natural gemstones form in nature. Synthetic gemstones are grown in a laboratory. Heating a natural stone does not make it synthetic. If there is any doubt, I suggest having the stone checked by an independent laboratory." }
     ]
   },
   {
@@ -24,7 +24,7 @@
       { "q": "How does the piece travel?", "a": "I arrange shipping. We agree the arrangements in writing based on the piece and its destination." },
       { "q": "What about customs?", "a": "Assessed case by case, as it necessarily depends on each destination." },
       { "q": "How can I reach you?", "a": "Write to me through the contact form. I will reply by email." },
-      { "q": "How do I pay?", "a": "" },
+      { "q": "How do I pay?", "a": "We agree in writing how and when you will pay. If we agree to obtain a laboratory report, you receive it before making any payment." },
       { "q": "Do my designs remain confidential?", "a": "We agree the confidentiality terms in writing before sharing your design with the workshop." }
     ]
   }
