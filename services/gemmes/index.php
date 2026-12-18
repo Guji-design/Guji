@@ -60,7 +60,7 @@ require __DIR__ . '/../../inc/header.php';
 
 <section class="section">
   <div class="section__head"><h2 class="section__title">Travailler ensemble à distance</h2></div>
-  <div class="section__body"><p>Décrivez la pierre que vous cherchez dans le formulaire de contact. Je vous transmets mes observations sur les pierres sélectionnées, puis nous convenons par écrit de la suite et des modalités d’expédition.</p></div>
+  <div class="section__body"><p>Décrivez la pierre recherchée dans le formulaire de contact. Je vous transmets mes observations sur la sélection. Nous convenons des photos ou des échanges vidéo utiles pour comparer les pierres, puis des modalités de paiement et d’expédition par écrit. Si un rapport est prévu, vous le recevez avant tout paiement.</p></div>
 </section>
 
 <?= cta() ?>

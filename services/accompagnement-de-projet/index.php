@@ -30,12 +30,20 @@ require __DIR__ . '/../../inc/header.php';
   <div class="section__head"><h2 class="section__title">Les étapes</h2></div>
   <div class="section__body">
     <?= steps([
-        'Lecture de la CAO et des contraintes de fabrication.',
-        "Choix de l'atelier adapté à la pièce.",
-        'Production, avec contrôle qualité à chaque étape.',
-        'Nous convenons des vérifications gemmologiques et, lorsque c’est utile, des rapports de laboratoire.',
+        'Vous décrivez la pièce, les matières envisagées et la quantité souhaitée.',
+        'Nous précisons ce que vous fournissez, du croquis aux pierres.',
+        'Nous convenons par écrit des conditions de confidentialité.',
+        'Vous fournissez la CAO ou nous organisons sa réalisation à Bangkok.',
+        'J’examine les contraintes de fabrication à partir du dessin.',
+        'Je sélectionne un atelier adapté à la pièce.',
+        'Nous validons les pierres et précisons les contrôles gemmologiques utiles.',
+        'Nous fixons par écrit les délais, le prix et les étapes de validation.',
+        'Je lance la fabrication et vous rends compte de son avancement.',
+        'Je contrôle la pièce terminée en la comparant au dessin validé.',
         'J’organise l’expédition selon les modalités convenues avec vous.',
     ]) ?>
+    <h3>Le développement de la pièce</h3>
+    <p>Avant de lancer une série, nous précisons si une pièce témoin est nécessaire, quelles caractéristiques consigner dans la fiche technique et quels rapports joindre au dossier.</p>
     <div class="photo-grid">
       <?= photo(52, 'photo--banner') ?>
     </div>
