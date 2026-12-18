@@ -36,6 +36,9 @@ require __DIR__ . '/../../../inc/header.php';
         'We agree on gemmological checks and, where useful, laboratory reports.',
         'I arrange shipping according to the terms we agree.',
     ]) ?>
+    <div class="photo-grid">
+      <?= photo(52, 'photo--banner') ?>
+    </div>
   </div>
 </section>
 
