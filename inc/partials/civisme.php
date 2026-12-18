@@ -14,7 +14,9 @@
           <li>
             <a class="civic-archive__document" href="<?= e('/documents/civisme/' . $document['file']) ?>" download>
               <?= photo($document['cover'], 'civic-archive__cover') ?>
-              <span class="civic-archive__title"><?= e(localized($document, 'title')) ?></span>
+              <span class="civic-archive__title"><?= e(localized($document, 'title')) ?>
+                <span class="civic-archive__pages"><?= (int) $document['pages'] ?> <?= $document['pages'] === 1 ? 'page' : 'pages' ?></span>
+              </span>
               <span class="civic-archive__format"><?= e(localized(isset($document['pdfLabel']) ? $document : $archive, 'pdfLabel')) ?>
                 <?php if (isset($document['size'])): ?> · <?= e(localized($document, 'size')) ?><?php endif; ?>
                 <?= arrow('down') ?>

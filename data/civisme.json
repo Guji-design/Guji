@@ -6,28 +6,28 @@
       "title": "École de Rugby, École de la Vie",
       "title_en": "École de Rugby, École de la Vie",
       "period": "2011–2012 · Madagascar",
-      "summary": "Bénévole à Madagascar, j’ai assuré la coordination et le suivi des projets portés par l’association. Les bilans retracent les entraînements, la formation des éducateurs et le tournoi des vingt ans de l’association.",
-      "summary_en": "As a volunteer based in Madagascar, I coordinated and followed up on the association’s projects. The reports cover training sessions, coach development and the association’s twentieth-anniversary tournament.",
+      "summary": "Bénévole à Madagascar, j’ai coordonné et suivi les projets de l’association. En 2012, elle réunissait près de 1 700 enfants dans 30 écoles de rugby, avec 90 éducateurs bénévoles.",
+      "summary_en": "As a volunteer in Madagascar, I coordinated and monitored the association’s projects. In 2012, nearly 1,700 children attended its 30 rugby schools, supported by 90 volunteer coaches.",
       "documentTitle": "Bilans d’activité",
       "documentTitle_en": "Annual reports",
       "documents": [
-        { "file": "ecole-de-rugby-bilan-2011.pdf", "cover": 53, "title": "Bilan d’activité 2011", "title_en": "2011 activity report" },
-        { "file": "ecole-de-rugby-bilan-2012.pdf", "cover": 54, "title": "Bilan d’activité 2012", "title_en": "2012 activity report" }
+        { "file": "ecole-de-rugby-bilan-2011.pdf", "cover": 53, "pages": 12, "title": "Bilan d’activité 2011", "title_en": "2011 activity report" },
+        { "file": "ecole-de-rugby-bilan-2012.pdf", "cover": 54, "pages": 21, "title": "Bilan d’activité 2012", "title_en": "2012 activity report" }
       ]
     },
     {
       "title": "ASIRSO et Vez’tival",
       "title_en": "ASIRSO and Vez’tival",
       "period": "2015–2016 · Tuléar",
-      "summary": "J’ai cofondé et coordonné le Vez’tival, un festival consacré aux cultures du Sud-Ouest malgache. Le bilan de 2015 retrace la première édition. L’extrait du bilan de 2016 présente les objectifs du festival, le programme de la journée officielle et le mot de clôture.",
-      "summary_en": "I co-founded and coordinated Vez’tival, a festival celebrating the cultures of south-west Madagascar. The 2015 report covers the first edition. The excerpt from the 2016 report presents the festival’s objectives, the official opening day programme and the closing remarks.",
+      "summary": "J’ai cofondé et coordonné le Vez’tival, un festival consacré aux cultures du Sud-Ouest malgache. Le bilan de l’ASIRSO retrace les trois jours de la première édition en 2015. L’extrait de 2016 présente les objectifs du festival, le programme de la journée officielle et le mot de clôture.",
+      "summary_en": "I co-founded and coordinated Vez’tival, a festival celebrating the cultures of south-west Madagascar. ASIRSO’s report covers the three days of the first festival in 2015. The 2016 extract includes the festival’s aims, the programme for the official opening day and the closing remarks.",
       "documentTitle": "Bilans",
       "documentTitle_en": "Reports",
       "documents": [
-        { "file": "asirso-bilan-2015.pdf", "cover": 55, "title": "Bilan d’activité de l’ASIRSO (2015)", "title_en": "ASIRSO activity report (2015)" },
-        { "file": "veztival-bilan-2016-extrait.pdf", "cover": 56, "title": "Vez’tival 2016 — extrait du bilan public", "title_en": "Vez’tival 2016 — excerpt from the public report", "size": "5 pages · 1,5 Mo", "size_en": "5 pages · 1.5 MB" },
-        { "file": "veztival-2016-lancement-fr.pdf", "cover": 57, "title": "Vez’tival 2016 — lancement officiel (français)", "title_en": "Vez’tival 2016 — official launch (French)", "size": "1 page · 470 Ko", "size_en": "1 page · 470 KB" },
-        { "file": "veztival-2016-lancement-mg.pdf", "cover": 58, "title": "Vez’tival 2016 — lancement officiel (malgache)", "title_en": "Vez’tival 2016 — official launch (Malagasy)", "size": "1 page · 500 Ko", "size_en": "1 page · 500 KB", "pdfLabel": "Télécharger le PDF (malgache)", "pdfLabel_en": "Download PDF (Malagasy)" }
+        { "file": "asirso-bilan-2015.pdf", "cover": 55, "pages": 12, "title": "Bilan d’activité de l’ASIRSO (2015)", "title_en": "ASIRSO activity report (2015)" },
+        { "file": "veztival-bilan-2016-extrait.pdf", "cover": 56, "pages": 5, "title": "Vez’tival 2016 — extrait du bilan public", "title_en": "Vez’tival 2016 — excerpt from the public report", "size": "5 pages · 1,5 Mo", "size_en": "5 pages · 1.5 MB" },
+        { "file": "veztival-2016-lancement-fr.pdf", "cover": 57, "pages": 1, "title": "Vez’tival 2016 — lancement officiel (français)", "title_en": "Vez’tival 2016 — official launch (French)", "size": "1 page · 470 Ko", "size_en": "1 page · 470 KB" },
+        { "file": "veztival-2016-lancement-mg.pdf", "cover": 58, "pages": 1, "title": "Vez’tival 2016 — lancement officiel (malgache)", "title_en": "Vez’tival 2016 — official launch (Malagasy)", "size": "1 page · 500 Ko", "size_en": "1 page · 500 KB", "pdfLabel": "Télécharger le PDF (malgache)", "pdfLabel_en": "Download PDF (Malagasy)" }
       ],
       "galleryTitle": "Voir les affiches",
       "galleryTitle_en": "View the posters",
@@ -38,14 +38,14 @@
       "title_en": "South-west Madagascar",
       "period": "Tuléar et sa région",
       "period_en": "Tuléar and the surrounding region",
-      "summary": "J’ai contribué par mes photographies au livret de recettes et de voyages réalisé avec l’ASIRSO et l’Office régional du tourisme de Tuléar. Les panneaux et kakémonos présentent le littoral, la faune et les activités de la région.",
-      "summary_en": "I contributed photographs to the recipe and travel booklet produced with ASIRSO and the Tuléar regional tourism office. The display panels and roll-up banners show the region’s coastline, wildlife and activities.",
+      "summary": "J’ai contribué par mes photographies au livret de 32 pages réalisé avec l’ASIRSO et l’Office régional du tourisme de Tuléar. Il associe recettes et récits de voyage. Du premier Bulletin du Sud-Ouest, paru en février 2016, vous pouvez lire l’éditorial et le mot de fin.",
+      "summary_en": "I contributed photographs to a 32-page booklet of recipes and travel stories produced with ASIRSO and the Tuléar regional tourism office. The extract from the first issue of the Bulletin du Sud-Ouest, published in February 2016, includes the editorial and closing remarks.",
       "documentTitle": "Publications",
       "documentTitle_en": "Publications",
       "documents": [
-        { "file": "livret.pdf", "cover": 59, "title": "Livret de recettes et de voyages dans le Sud-Ouest de Madagascar", "title_en": "Recipe and travel booklet for south-west Madagascar" },
-        { "file": "gastronomie.pdf", "cover": 60, "title": "Gastronomie — couverture du livret", "title_en": "Local cuisine — booklet cover" },
-        { "file": "bulletin-sud-ouest-2016-02-extrait.pdf", "cover": 61, "title": "Bulletin du Sud-Ouest n° 1, février 2016 — éditorial et mot de fin", "title_en": "South-west Madagascar Bulletin no. 1, February 2016 — editorial and closing note", "size": "2 pages · 390 Ko", "size_en": "2 pages · 390 KB" }
+        { "file": "livret.pdf", "cover": 59, "pages": 32, "title": "Livret de recettes et de voyages dans le Sud-Ouest de Madagascar", "title_en": "Recipe and travel booklet for south-west Madagascar" },
+        { "file": "gastronomie.pdf", "cover": 60, "pages": 1, "title": "Gastronomie — couverture du livret", "title_en": "Local cuisine — booklet cover" },
+        { "file": "bulletin-sud-ouest-2016-02-extrait.pdf", "cover": 61, "pages": 2, "title": "Bulletin du Sud-Ouest n° 1, février 2016 — éditorial et mot de fin", "title_en": "South-west Madagascar Bulletin no. 1, February 2016 — editorial and closing note", "size": "2 pages · 390 Ko", "size_en": "2 pages · 390 KB" }
       ],
       "galleryTitle": "Voir les panneaux et kakémonos",
       "galleryTitle_en": "View the panels and roll-up banners",
@@ -55,14 +55,14 @@
       "title": "Rugby à Tuléar et à Ilakaka",
       "title_en": "Rugby in Tuléar and Ilakaka",
       "period": "2018–2019 · Madagascar",
-      "summary": "Les comptes rendus suivent les premières séances et la recherche d’éducateurs à Ilakaka en septembre 2018, les tournois de Tuléar et d’Ilakaka en octobre, puis les activités de Rugby Saphir Madagascar en avril et mai 2019.",
-      "summary_en": "The reports follow the first sessions and the search for coaches in Ilakaka in September 2018, tournaments in Tuléar and Ilakaka in October, and Rugby Saphir Madagascar’s activities in April and May 2019.",
+      "summary": "À Tuléar, les entraînements avaient lieu deux fois par semaine, le mercredi et le samedi, selon le compte rendu d’octobre 2018. À Ilakaka, les documents retracent les premières séances de septembre 2018, le tournoi d’octobre et les activités de Rugby Saphir Madagascar en avril et mai 2019.",
+      "summary_en": "The October 2018 report records twice-weekly training sessions in Tuléar, on Wednesdays and Saturdays. In Ilakaka, the reports cover the first sessions in September 2018, the October tournament and Rugby Saphir Madagascar’s activities in April and May 2019.",
       "documentTitle": "Comptes rendus",
       "documentTitle_en": "Field reports",
       "documents": [
-        { "file": "rugby-septembre-2018.pdf", "cover": 62, "title": "Activités de rugby (septembre 2018)", "title_en": "Rugby activities (September 2018)" },
-        { "file": "rugby-tulear-ilakaka-octobre-2018.pdf", "cover": 63, "title": "Tournois de Tuléar et d’Ilakaka (octobre 2018)", "title_en": "Tuléar and Ilakaka tournaments (October 2018)" },
-        { "file": "rugby-saphir-ilakaka-avril-mai-2019.pdf", "cover": 64, "title": "Rugby Saphir Madagascar, Ilakaka (avril et mai 2019)", "title_en": "Rugby Saphir Madagascar, Ilakaka (April and May 2019)" }
+        { "file": "rugby-septembre-2018.pdf", "cover": 62, "pages": 4, "title": "Activités de rugby (septembre 2018)", "title_en": "Rugby activities (September 2018)" },
+        { "file": "rugby-tulear-ilakaka-octobre-2018.pdf", "cover": 63, "pages": 12, "title": "Tournois de Tuléar et d’Ilakaka (octobre 2018)", "title_en": "Tuléar and Ilakaka tournaments (October 2018)" },
+        { "file": "rugby-saphir-ilakaka-avril-mai-2019.pdf", "cover": 64, "pages": 10, "title": "Rugby Saphir Madagascar, Ilakaka (avril et mai 2019)", "title_en": "Rugby Saphir Madagascar, Ilakaka (April and May 2019)" }
       ]
     }
   ]
