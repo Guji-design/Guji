@@ -25,7 +25,9 @@
       "documentTitle_en": "Reports",
       "documents": [
         { "file": "asirso-bilan-2015.pdf", "title": "Bilan d’activité de l’ASIRSO (2015)", "title_en": "ASIRSO activity report (2015)" },
-        { "file": "veztival-bilan-2016-extrait.pdf", "title": "Vez’tival 2016 — extrait du bilan public", "title_en": "Vez’tival 2016 — excerpt from the public report", "size": "5 pages · 1,5 Mo", "size_en": "5 pages · 1.5 MB" }
+        { "file": "veztival-bilan-2016-extrait.pdf", "title": "Vez’tival 2016 — extrait du bilan public", "title_en": "Vez’tival 2016 — excerpt from the public report", "size": "5 pages · 1,5 Mo", "size_en": "5 pages · 1.5 MB" },
+        { "file": "veztival-2016-lancement-fr.pdf", "title": "Vez’tival 2016 — lancement officiel (français)", "title_en": "Vez’tival 2016 — official launch (French)", "size": "1 page · 470 Ko", "size_en": "1 page · 470 KB" },
+        { "file": "veztival-2016-lancement-mg.pdf", "title": "Vez’tival 2016 — lancement officiel (malgache)", "title_en": "Vez’tival 2016 — official launch (Malagasy)", "size": "1 page · 500 Ko", "size_en": "1 page · 500 KB", "pdfLabel": "Télécharger le PDF (malgache)", "pdfLabel_en": "Download PDF (Malagasy)" }
       ],
       "galleryTitle": "Voir les affiches",
       "galleryTitle_en": "View the posters",
@@ -42,7 +44,8 @@
       "documentTitle_en": "Publications",
       "documents": [
         { "file": "livret.pdf", "title": "Livret de recettes et de voyages dans le Sud-Ouest de Madagascar", "title_en": "Recipe and travel booklet for south-west Madagascar" },
-        { "file": "gastronomie.pdf", "title": "Gastronomie — couverture du livret", "title_en": "Local cuisine — booklet cover" }
+        { "file": "gastronomie.pdf", "title": "Gastronomie — couverture du livret", "title_en": "Local cuisine — booklet cover" },
+        { "file": "bulletin-sud-ouest-2016-02-extrait.pdf", "title": "Bulletin du Sud-Ouest n° 1, février 2016 — éditorial et mot de fin", "title_en": "South-west Madagascar Bulletin no. 1, February 2016 — editorial and closing note", "size": "2 pages · 390 Ko", "size_en": "2 pages · 390 KB" }
       ],
       "galleryTitle": "Voir les panneaux et kakémonos",
       "galleryTitle_en": "View the panels and roll-up banners",
