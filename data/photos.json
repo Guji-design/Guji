@@ -50,5 +50,17 @@
   "49": {"file": "civisme-tulear-culture.webp", "width": 227, "height": 567, "alt": "Tuléar — Nature et musique", "alt_en": "Tuléar — Nature and music", "caption": "Tuléar — Nature et musique", "caption_en": "Tuléar — Nature and music", "fit": "contain"},
   "50": {"file": "civisme-tulear-lagon.webp", "width": 228, "height": 567, "alt": "Tuléar — Récif et navigation", "alt_en": "Tuléar — Reef and sailing", "caption": "Tuléar — Récif et navigation", "caption_en": "Tuléar — Reef and sailing", "fit": "contain"},
   "51": {"file": "portrait-guillaume-bangkok-2026.webp", "width": 570, "height": 600, "alt": "Guillaume Soubiraa assis à Bangkok pendant le tournage de Gem Adventurer", "alt_en": "Guillaume Soubiraa seated in Bangkok during filming for Gem Adventurer", "caption": "Bangkok, 2026. Photogramme de Gem Adventurer.", "caption_en": "Bangkok, 2026. Still from Gem Adventurer.", "position": "center top"},
-  "52": {"file":"sertissage-bague-alo.webp","width":1600,"height":900,"alt":"Les mains du sertisseur placent un outil contre la monture d’une pierre rose","alt_en":"The setter holds a tool against the metal surrounding a pink gemstone","caption":"Sertissage d’une pierre dans une bague. Photogramme du documentaire ALO.","caption_en":"Setting a gemstone in a ring. Still from the documentary ALO.","fit":"contain"}
+  "52": {"file":"sertissage-bague-alo.webp","width":1600,"height":900,"alt":"Les mains du sertisseur placent un outil contre la monture d’une pierre rose","alt_en":"The setter holds a tool against the metal surrounding a pink gemstone","caption":"Sertissage d’une pierre dans une bague. Photogramme du documentaire ALO.","caption_en":"Setting a gemstone in a ring. Still from the documentary ALO.","fit":"contain"},
+  "53": {"file":"civisme-ecole-de-rugby-bilan-2011.webp","width":340,"height":480,"alt":"","alt_en":"","caption":""},
+  "54": {"file":"civisme-ecole-de-rugby-bilan-2012.webp","width":340,"height":481,"alt":"","alt_en":"","caption":""},
+  "55": {"file":"civisme-asirso-bilan-2015.webp","width":340,"height":481,"alt":"","alt_en":"","caption":""},
+  "56": {"file":"civisme-veztival-bilan-2016-extrait.webp","width":340,"height":480,"alt":"","alt_en":"","caption":""},
+  "57": {"file":"civisme-veztival-2016-lancement-fr.webp","width":480,"height":260,"alt":"","alt_en":"","caption":""},
+  "58": {"file":"civisme-veztival-2016-lancement-mg.webp","width":480,"height":260,"alt":"","alt_en":"","caption":""},
+  "59": {"file":"civisme-livret.webp","width":339,"height":480,"alt":"","alt_en":"","caption":""},
+  "60": {"file":"civisme-gastronomie.webp","width":339,"height":480,"alt":"","alt_en":"","caption":""},
+  "61": {"file":"civisme-bulletin-sud-ouest-2016-02-extrait.webp","width":371,"height":480,"alt":"","alt_en":"","caption":""},
+  "62": {"file":"civisme-rugby-septembre-2018.webp","width":340,"height":481,"alt":"","alt_en":"","caption":""},
+  "63": {"file":"civisme-rugby-tulear-ilakaka-octobre-2018.webp","width":340,"height":480,"alt":"","alt_en":"","caption":""},
+  "64": {"file":"civisme-rugby-saphir-ilakaka-avril-mai-2019.webp","width":340,"height":480,"alt":"","alt_en":"","caption":""}
 }

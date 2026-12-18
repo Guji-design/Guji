@@ -56,6 +56,7 @@ Légendes ci-dessous en français ; les versions anglaises sont dans `data/photo
 | 47–50 | civisme-tulear-* | Kakémonos de Tuléar | Civisme |
 | 51 | portrait-guillaume-bangkok-2026 | Bangkok, 2026. Photogramme de Gem Adventurer. | Accueil, Présentation |
 | 52 | sertissage-bague-alo | Sertissage d’une pierre dans une bague. Photogramme du documentaire ALO (21 min 54 s). | Accompagnement de projet |
+| 53 à 64 | civisme-* | Premières pages des PDF, dans l’ordre des documents de l’archive. Le titre du lien décrit chaque couverture. | Civisme |
 
 La photo n° 5 provient du fichier original DSCN0496.JPG, classé dans les archives Myanmar (MCC).
 

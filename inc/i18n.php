@@ -49,6 +49,7 @@ return [
         'parcours.full' => 'Parcours complet · %d étapes',
         'library.origin' => "Publication d'origine",
         'library.publisher' => "Site de l'éditeur",
+        'library.issue' => 'Numéro complet (PDF, 121 Mo)',
         'library.pdf' => 'PDF',
         'library.todo' => '[liens à insérer]',
 
@@ -120,6 +121,7 @@ return [
         'gallery.count' => '%d / %d',
         'parcours.full' => 'Full background · %d stages',
         'library.origin' => 'Original publication',
+        'library.issue' => 'Full issue (PDF, 121 MB)',
         'library.publisher' => "Publisher's website",
         'library.pdf' => 'PDF',
         'library.todo' => '[links to be added]',
