@@ -17,7 +17,8 @@ require __DIR__ . '/../../../inc/header.php';
 <section class="section">
   <div class="section__head"><h2 class="section__title">Why an independent laboratory</h2></div>
   <div class="section__body">
-<p>My examination informs your choice. Where useful, I work with recognised laboratories in Bangkok to have the stone checked.</p>
+    <p>My examination informs your choice. Where useful, I work with recognised laboratories in Bangkok to have the stone checked.</p>
+    <div class="photo-grid"><?= photo(21, 'photo--banner') ?></div>
   </div>
 </section>
 

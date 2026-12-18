@@ -17,7 +17,8 @@ require __DIR__ . '/../../inc/header.php';
 <section class="section">
   <div class="section__head"><h2 class="section__title">Pourquoi un laboratoire tiers</h2></div>
   <div class="section__body">
-<p>Mon examen éclaire votre choix. Lorsque c’est utile, je m’appuie sur les laboratoires reconnus de Bangkok pour faire vérifier la pierre.</p>
+    <p>Mon examen éclaire votre choix. Lorsque c’est utile, je m’appuie sur les laboratoires reconnus de Bangkok pour faire vérifier la pierre.</p>
+    <div class="photo-grid"><?= photo(21, 'photo--banner') ?></div>
   </div>
 </section>
 

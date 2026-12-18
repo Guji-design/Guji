@@ -23,7 +23,7 @@ Légendes ci-dessous en français ; les versions anglaises sont dans `data/photo
 | 2 | cao-dessin-montre | — | Photothèque |
 | 3 | ilakaka-madagascar | Ilakaka, Madagascar. | Accueil |
 | 4 | birmanie-2006 | Birmanie, 2006 | Accueil |
-| 5 | cristal-rubis-birman-rangoon-2006 | Cristal de rubis birman (enchères Emporium), Rangoon, 2006 | Accueil |
+| 5 | cristal-rubis-birman-rangoon-2006-hd | Cristal de rubis birman (enchères Emporium), Rangoon, 2006 | Accueil |
 | 6 | saphirs-bruts-madagascar-2008 | Saphirs bruts, Madagascar, 2008 | Accueil |
 | 7 | portrait-ilakaka-2018 | Ilakaka, 2018 | Accueil, Présentation |
 | 8 | pierres-brutes-et-taillees-madagascar-2008 | Pierres brutes et pierres taillées, Madagascar, 2008 | Accueil, Présentation |
@@ -39,7 +39,7 @@ Légendes ci-dessous en français ; les versions anglaises sont dans `data/photo
 | 18 | reference-vlad-yavorskyy | (nom sur la carte) | Parcours |
 | 19 | calibres-alignes | Lot de pierres calibrées | Services |
 | 20 | etabli-lapidaire-pierres | Établi de lapidaire | Services |
-| 21 | *(à fournir)* | Un rapport signé par un laboratoire tiers. | Gemmes |
+| 21 | rapport-gemmologique-specimen-anonymise | Détail d’un rapport spécimen. Champs et identifiants masqués. | Gemmes |
 | 22 | mine-artisanale-ilakaka-g-soubiraa | Mine artisanale d’Ilakaka, Madagascar. Photo : G. Soubiraa (GEMMES n° 6, p. 74). | Gemmes |
 | 23 | pierres-brutes-ilakaka | Pierres brutes, Ilakaka | Gemmes |
 | 24 | pierres-tri-etabli | Pierres sur un établi de taille | Gemmes |
@@ -54,5 +54,7 @@ Légendes ci-dessous en français ; les versions anglaises sont dans `data/photo
 | 42–43 | civisme-affiche-* | Deux versions de l’affiche sur la protection de l’enfance | Civisme |
 | 44–46 | civisme-sud-ouest-* | Panneaux du Sud-Ouest malgache | Civisme |
 | 47–50 | civisme-tulear-* | Kakémonos de Tuléar | Civisme |
+
+La photo n° 5 provient du fichier original DSCN0496.JPG, classé dans les archives Myanmar (MCC).
 
 Les photos 2 et 25 partagent le même fichier. Les nouvelles photos d’atelier et de pierres proviennent des archives du projet de site. Leurs légendes ne précisent ni date ni lieu lorsque ces informations restent à confirmer.

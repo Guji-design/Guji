@@ -52,7 +52,7 @@ Le fichier d'une page est `<adresse>/index.php`. La rubrique active du menu déc
 |---|---|---|
 | Accueil | Photos d'ouverture (pierres taillées, CAO ou atelier) ; engagements 02 et 03 à valider ; courriel en @guji.fr | Guji |
 | Présentation | Nombre d'années dans les gemmes ; accord de l'atelier partenaire pour la photo ; mention de la société après immatriculation | Guji |
-| Gemmes | Descriptifs des quatre laboratoires (AIGS à valider) ; photo n° 21 : un rapport de laboratoire sans nom de client | Guji |
+| Gemmes | Confirmer la règle commerciale sur les rapports de laboratoire. La photo n° 21 présente un spécimen anonymisé. | Guji |
 | Accompagnement | Accord de confidentialité (modèle) ; protection des fichiers ; sens de « assurée » ; formalités d'export et de douane ; assurance du transport ; contrat ; formulation de la promesse | Guji, juriste |
 | Bibliothèque | Titre, année et lien de chaque vidéo ; vignettes CNN et ALO ; rôle dans chaque film ; lecteur de la chaîne YouTube ; liens des articles | Guji |
 | Parcours | Période du rôle de directeur de développement (2010–2015 ou 2020–2022) ; lien du CV ; témoignages et fonction des quatre références | Guji |
@@ -60,7 +60,7 @@ Le fichier d'une page est `<adresse>/index.php`. La rubrique active du menu déc
 | Contact | Formats et taille des pièces jointes (ou retrait) ; tranches de budget ; adresse @guji.fr ; identifiants SMTP de la boîte d'envoi | Guji, prestataire |
 | Version anglaise | Relire la traduction proposée (`en/`, `data/*.en.json`, `inc/i18n.php`) | Guji |
 
-La photo de test n° 29 est retirée de l’affichage. Restent à fournir un portrait récent pris sur place, une photo de rapport anonymisée, une photo de sertissage et l’original haute définition de la photo n° 5.
+La photo de test n° 29 est retirée de l’affichage. Restent à fournir un portrait récent pris sur place et une photo de sertissage. L’original haute définition de la photo n° 5 a été retrouvé dans les archives du voyage en Birmanie.
 
 ## Mentions légales (partie B) — aucune n'est rédigée
 
