@@ -60,7 +60,7 @@ Le fichier d'une page est `<adresse>/index.php`. La rubrique active du menu déc
 | Contact | Formats et taille des pièces jointes (ou retrait) ; tranches de budget ; adresse @guji.fr ; identifiants SMTP de la boîte d'envoi | Guji, prestataire |
 | Version anglaise | Relire la traduction proposée (`en/`, `data/*.en.json`, `inc/i18n.php`) | Guji |
 
-La photo de test n° 29 est retirée de l’affichage. Restent à fournir un portrait récent pris sur place et une photo de sertissage. L’original haute définition de la photo n° 5 a été retrouvé dans les archives du voyage en Birmanie.
+La photo de test n° 29 est retirée de l’affichage. Le portrait de Bangkok est un photogramme de Gem Adventurer (2026). La photo du geste de sertissage reste à fournir. L’original haute définition de la photo n° 5 a été retrouvé dans les archives du voyage en Birmanie.
 
 ## Mentions légales (partie B) — aucune n'est rédigée
 

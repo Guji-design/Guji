@@ -25,7 +25,7 @@ Légendes ci-dessous en français ; les versions anglaises sont dans `data/photo
 | 4 | birmanie-2006 | Birmanie, 2006 | Accueil |
 | 5 | cristal-rubis-birman-rangoon-2006-hd | Cristal de rubis birman (enchères Emporium), Rangoon, 2006 | Accueil |
 | 6 | saphirs-bruts-madagascar-2008 | Saphirs bruts, Madagascar, 2008 | Accueil |
-| 7 | portrait-ilakaka-2018 | Ilakaka, 2018 | Accueil, Présentation |
+| 7 | portrait-ilakaka-2018 | Ilakaka, 2018 | Archives du site |
 | 8 | pierres-brutes-et-taillees-madagascar-2008 | Pierres brutes et pierres taillées, Madagascar, 2008 | Accueil, Présentation |
 | 9 | pierres-brutes | Pierres brutes | Présentation |
 | 10 | atelier-de-taille | Atelier de taille | Accueil, Présentation |
@@ -54,6 +54,7 @@ Légendes ci-dessous en français ; les versions anglaises sont dans `data/photo
 | 42–43 | civisme-affiche-* | Deux versions de l’affiche sur la protection de l’enfance | Civisme |
 | 44–46 | civisme-sud-ouest-* | Panneaux du Sud-Ouest malgache | Civisme |
 | 47–50 | civisme-tulear-* | Kakémonos de Tuléar | Civisme |
+| 51 | portrait-guillaume-bangkok-2026 | Bangkok, 2026. Photogramme de Gem Adventurer. | Accueil, Présentation |
 
 La photo n° 5 provient du fichier original DSCN0496.JPG, classé dans les archives Myanmar (MCC).
 

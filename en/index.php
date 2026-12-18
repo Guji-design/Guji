@@ -20,7 +20,7 @@ require __DIR__ . '/../inc/header.php';
   <div><?= photo(10) ?><h2>Jewellery</h2><?= text_link('Discuss a project →', url('accompagnement')) ?></div>
 </section>
 <section class="profile">
-  <?= photo(7) ?>
+  <?= photo(51) ?>
   <div><h2>Guillaume Soubiraa</h2>
   <p>I am an FGA gemmologist and dealer based in Bangkok. I source gemstones in Bangkok and Chanthaburi, select the workshop and oversee production through final inspection.</p>
   <?= text_link('How I work →', url('presentation')) ?></div>

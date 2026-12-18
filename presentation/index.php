@@ -20,7 +20,7 @@ require __DIR__ . '/../inc/header.php';
   <div class="section__body">
     <p>Label Guji est mon activité de négociant en gemmes et de gemmologue, basée à Bangkok. Il recherche des pierres de couleur, fait établir un rapport d'expertise lorsque c'est utile et conduit leur transformation en bijoux dans des ateliers dignes de confiance.</p>
   </div>
-  <div class="section__aside"><?= photo(7) ?></div>
+  <div class="section__aside"><?= photo(51) ?></div>
 </section>
 
 <section class="section section--aside">

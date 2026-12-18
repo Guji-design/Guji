@@ -20,7 +20,7 @@ require __DIR__ . '/../../inc/header.php';
   <div class="section__body">
     <p>Label Guji is my business as a gem dealer and gemmologist, based in Bangkok. It sources coloured stones, has them assessed by a laboratory when useful and oversees their transformation into jewellery in trustworthy workshops.</p>
   </div>
-  <div class="section__aside"><?= photo(7) ?></div>
+  <div class="section__aside"><?= photo(51) ?></div>
 </section>
 
 <section class="section section--aside">
