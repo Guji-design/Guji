@@ -60,7 +60,7 @@ Le fichier d'une page est `<adresse>/index.php`. La rubrique active du menu déc
 | Contact | Formats et taille des pièces jointes (ou retrait) ; tranches de budget ; adresse @guji.fr ; identifiants SMTP de la boîte d'envoi | Guji, prestataire |
 | Version anglaise | Relire la traduction proposée (`en/`, `data/*.en.json`, `inc/i18n.php`) | Guji |
 
-Photos marquées « Image de test générée par IA, à remplacer » : n° 20, 27, 29.
+La photo de test n° 29 est retirée de l’affichage. Restent à fournir un portrait récent pris sur place, une photo de rapport anonymisée, une photo de sertissage et l’original haute définition de la photo n° 5.
 
 ## Mentions légales (partie B) — aucune n'est rédigée
 
@@ -84,7 +84,7 @@ crédits photos. À faire valider par un juriste.
 - Le staging conserve l’ouverture de la refonte et la devise en fin d’accueil. Les dates ont été retirées en attendant un récit associé.
 - Le texte suit la décision éditoriale du 14 décembre sur les laboratoires de Bangkok. Lorsqu’un rapport est prévu, il précède le paiement. La règle commerciale définitive reste à confirmer.
 - Restent à fournir ou à valider : le CV, les liens des articles et vidéos, les réponses manquantes de la FAQ, le déroulé en onze étapes, les modalités de travail à distance, les cas clients, les photos de remplacement et leurs crédits.
-- Civisme : choisir l’extrait du bilan Vez’tival, les bulletins et les parutions à retenir, et vérifier les autorisations liées aux images et logos avant la mise en ligne publique.
+- Civisme : l’extrait du bilan Vez’tival reprend les pages originales 1, 4, 7, 17 et 99. Il est proposé en téléchargement en français. Restent à choisir les bulletins et parutions et à vérifier les autorisations liées aux images et logos.
 - Le formulaire pourra renvoyer vers une politique de confidentialité finalisée après validation. Les mentions légales restent à compléter après constitution de la société.
 
 ## Référencement

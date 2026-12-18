@@ -37,15 +37,15 @@ Légendes ci-dessous en français ; les versions anglaises sont dans `data/photo
 | 16 | reference-vincent-pardieu | (nom sur la carte) | Parcours |
 | 17 | reference-piat | (nom sur la carte) | Parcours |
 | 18 | reference-vlad-yavorskyy | (nom sur la carte) | Parcours |
-| 19 | pierres-brutes | Pierres brutes | Services |
-| 20 | montre-test-ia | Image de test générée par IA, à remplacer | Services |
+| 19 | calibres-alignes | Lot de pierres calibrées | Services |
+| 20 | etabli-lapidaire-pierres | Établi de lapidaire | Services |
 | 21 | *(à fournir)* | Un rapport signé par un laboratoire tiers. | Gemmes |
-| 22 | saphirs-bruts-madagascar-2008 | Pierres brutes, Madagascar, 2008 | Gemmes |
+| 22 | mine-artisanale-ilakaka-g-soubiraa | Mine artisanale d’Ilakaka, Madagascar. Photo : G. Soubiraa (GEMMES n° 6, p. 74). | Gemmes |
 | 23 | pierres-brutes-ilakaka | Pierres brutes, Ilakaka | Gemmes |
-| 24 | pierres-de-couleur-taillees | Pierres de couleur taillées | Gemmes |
+| 24 | pierres-tri-etabli | Pierres sur un établi de taille | Gemmes |
 | 25 | cao-dessin-montre | — | Accompagnement |
 | 26 | atelier-de-taille-meule | Atelier de taille | Accompagnement |
-| 27 | bague-saphir-test-ia | Image de test générée par IA, à remplacer | Accompagnement |
+| 27 | controle-outil-atelier | Contrôle à l’atelier de taille | Accompagnement |
 | 28 | bague-piece-achevee | Une pièce achevée | Accompagnement |
 | 29 | montre-portee-test-ia | Image de test générée par IA, à remplacer | Accompagnement |
 | 30–35 | article-* | (couvertures d'articles) | Bibliothèque |
@@ -55,5 +55,4 @@ Légendes ci-dessous en français ; les versions anglaises sont dans `data/photo
 | 44–46 | civisme-sud-ouest-* | Panneaux du Sud-Ouest malgache | Civisme |
 | 47–50 | civisme-tulear-* | Kakémonos de Tuléar | Civisme |
 
-Plusieurs numéros partagent le même fichier (1 et 24, 2 et 25, 6 et 22, 9 et 19) : remplacer
-le fichier change toutes les pages qui l'utilisent ; pour n'en changer qu'une, créer un nouveau fichier.
+Les photos 2 et 25 partagent le même fichier. Les nouvelles photos d’atelier et de pierres proviennent des archives du projet de site. Leurs légendes ne précisent ni date ni lieu lorsque ces informations restent à confirmer.

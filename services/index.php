@@ -21,14 +21,14 @@ require __DIR__ . '/../inc/header.php';
   <div class="section__body">
     <div class="cards cards--2 cards--services">
       <article class="card card--service">
-        <?= photo(1) ?>
+        <?= photo(19) ?>
         <p class="card__num">01</p>
         <h3 class="card__title card__title--lg">Gemmes</h3>
         <p class="card__text">Des pierres de couleur, sélectionnées selon vos attentes, retaillées si nécessaire, expertisées par un laboratoire tiers lorsque c’est utile.</p>
         <?= btn('Voir les gemmes', url('gemmes'), 'btn--block') ?>
       </article>
       <article class="card card--service">
-        <?= photo(26) ?>
+        <?= photo(20) ?>
         <p class="card__num">02</p>
         <h3 class="card__title card__title--lg">Accompagnement de projet</h3>
         <p class="card__text">Une idée devient un projet : je réunis la pierre, le créateur et l'atelier qui lui conviennent, puis je veille à sa réalisation.</p>

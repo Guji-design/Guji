@@ -21,6 +21,7 @@ require __DIR__ . '/../../../inc/header.php';
     <p>We agree the confidentiality terms in writing before I share your design with the workshop.</p>
     <div class="photo-grid photo-grid--2 photo-grid--terrain">
       <?= photo(26) ?>
+      <?= photo(27) ?>
     </div>
   </div>
 </section>

@@ -21,6 +21,7 @@ require __DIR__ . '/../../inc/header.php';
     <p>Nous convenons par écrit des conditions de confidentialité avant tout envoi de votre conception à l’atelier.</p>
     <div class="photo-grid photo-grid--2 photo-grid--terrain">
       <?= photo(26) ?>
+      <?= photo(27) ?>
     </div>
   </div>
 </section>
