@@ -25,7 +25,7 @@ require __DIR__ . '/../../inc/header.php';
 <section class="section">
   <div class="section__head"><h2 class="section__title">Ce que je propose</h2></div>
   <div class="section__body">
-    <p class="intro">Je recherche les pierres de couleur dont vous avez besoin, entre Bangkok et Chanthaburi.</p>
+    <p class="intro">Depuis Bangkok, je recherche les pierres de couleur qui répondent à vos critères.</p>
     <div class="photo-grid photo-grid--2">
       <?= photo(22) ?>
       <?= photo(24) ?>
