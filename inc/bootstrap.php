@@ -107,9 +107,9 @@ function photo(int $number, string $classes = ''): string
         $media = '<span class="photo__placeholder">' . e(localized($photo, 'placeholder')) . '</span>';
     }
 
-    // La couverture fait partie du lien de téléchargement, sans bouton de galerie.
-    if ($classes === 'civic-archive__cover') {
-        return '<span class="civic-archive__cover">' . $media . '</span>';
+    // Vignettes sans bouton de galerie, utilisables dans un lien.
+    if (in_array($classes, ['civic-archive__cover', 'video__cover'], true)) {
+        return '<span class="' . e($classes) . '">' . $media . '</span>';
     }
 
     $caption = localized($photo, 'caption');

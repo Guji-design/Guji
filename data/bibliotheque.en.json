@@ -33,6 +33,7 @@
       "links": { "publisher": "https://www.afgemmologie.fr/product-page-1/revue-de-gemmologie-afg-n-224-d%C3%A9cembre-2024" }
     },
     {
+      "photo": 34,
       "title": "“Madagascar, ever more recognition for its mineral wealth”",
       "shortSource": "News section, June 2017 (in French)",
       "source": "News section, June 2017, in French",
@@ -48,12 +49,12 @@
       "links": { "origin": "", "publisher": "", "pdf": "" }
     }
   ],
-  "youtube": { "photo": 36, "url": "" },
+  "youtube": { "photo": 36, "title": "YouTube — “Different Rules”", "url": "" },
   "videos": [
     { "photo": 37, "title": "BBC, documentary (2011)", "url": "" },
     { "photo": 38, "title": "ProSieben, Galileo programme", "url": "" },
     { "photo": 39, "title": "CNN, Marketplace Africa: “How sapphires are changing Madagascar's fortunes”", "url": "" },
-    { "title": "Follow the Zebra, a film by Philippe Brunot (2014)", "url": "https://treeoffilm.com/follow-the-zebra/" },
-    { "title": "ALO (2020) — Filmzie", "url": "https://filmzie.com/content/alo-2020" }
+    { "photo": 40, "title": "Follow the Zebra, a film by Philippe Brunot (2014)", "url": "https://treeoffilm.com/follow-the-zebra/" },
+    { "photo": 41, "title": "ALO (2020) — Filmzie", "url": "https://filmzie.com/content/alo-2020" }
   ]
 }

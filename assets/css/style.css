@@ -604,12 +604,12 @@ a.lang-switch__other:hover { color: var(--marine); }
 .photo--youtube .photo__frame { border: var(--filet); }
 
 .videos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 28px; }
-.photo--video { --photo-h: 190px; }
-.photo--video .photo__frame { border: var(--filet); }
-.video__title { margin-top: 10px; font-size: 19px; line-height: 1.4; color: var(--marine); }
-.video-link { display: block; text-decoration: underline; text-underline-offset: 4px; }
-#documentaires { padding-bottom: 71px; }
-.video-link:hover .video__title { text-decoration: underline; text-decoration-color: var(--argent); text-underline-offset: 4px; }
+.video__cover { display: block; aspect-ratio: 16 / 9; background: var(--marine); }
+.video__cover img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.video__title { display: block; margin-top: 10px; font-size: 19px; line-height: 1.4; color: var(--marine); }
+.video-link { display: block; text-decoration: none; }
+.video-link .video__title::after { content: " ↗"; font-size: .8em; }
+.video-link:is(:hover, :focus-visible) .video__title { text-decoration: underline; text-underline-offset: 4px; }
 
 /* ---------- 14. Questions (accordéon) ---------- */
 .faq { border-bottom: var(--filet); }
