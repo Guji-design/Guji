@@ -59,16 +59,19 @@ require __DIR__ . '/../inc/header.php';
     <ul class="pub-list">
 <?php foreach (array_slice(data('bibliotheque')['articles'], 0, 3) as $i => $article): ?>
       <li class="pub-list__item">
-        <a class="pub-list__title" href="<?= url('bibliotheque', null, 'article-' . ($i + 1)) ?>"><?= e($article['title']) ?></a>
-        <p class="pub-list__meta"><?= e($article['shortSource']) ?></p>
+        <a class="pub-list__link" href="<?= url('bibliotheque', null, 'article-' . ($i + 1)) ?>">
+          <?= photo($article['photo'], 'pub-list__cover') ?>
+          <span>
+            <span class="pub-list__title"><?= e($article['title']) ?></span>
+            <span class="pub-list__meta"><?= e($article['shortSource']) ?></span>
+          </span>
+        </a>
       </li>
 <?php endforeach; ?>
     </ul>
     <p class="more-link"><?= text_link('The whole Library →', url('bibliotheque')) ?></p>
   </div>
 </section>
-
-<p class="motto__note">Symbols guide humankind.</p>
 
 <?= cta() ?>
 <?php require __DIR__ . '/../inc/footer.php'; ?>

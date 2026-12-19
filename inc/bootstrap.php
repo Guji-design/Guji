@@ -108,7 +108,7 @@ function photo(int $number, string $classes = ''): string
     }
 
     // Vignettes sans bouton de galerie, utilisables dans un lien.
-    if (in_array($classes, ['civic-archive__cover', 'video__cover'], true)) {
+    if (in_array($classes, ['pub-list__cover', 'civic-archive__cover', 'video__cover'], true)) {
         return '<span class="' . e($classes) . '">' . $media . '</span>';
     }
 

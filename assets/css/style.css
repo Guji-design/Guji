@@ -244,7 +244,6 @@ a.lang-switch__other:hover { color: var(--marine); }
 .hero__actions { margin-top: 34px; }
 
 /* Devise de l'Accueil */
-.motto__note { padding: 28px 0; text-align: center; font-size: 19px; font-style: italic; color: var(--gris-bleu); }
 
 /* ---------- 6. Sections ---------- */
 .section {
@@ -378,11 +377,24 @@ a.lang-switch__other:hover { color: var(--marine); }
 }
 .link-list__item:hover .round-icon { background: var(--marine); color: var(--ivoire); border-color: var(--marine); }
 
-.pub-list__item { padding: 14px 0 15px; border-top: var(--filet); }
+.pub-list__item { border-top: var(--filet); }
 .pub-list__item:last-child { border-bottom: var(--filet); }
+.pub-list__link {
+  display: grid;
+  grid-template-columns: clamp(90px, 18vw, 166px) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(12px, 2vw, 24px);
+  padding: 14px 0 15px;
+  text-decoration: none;
+}
+.pub-list__cover img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: contain; background: #fff; border: var(--filet); }
+@media (max-width: 540px) {
+  .pub-list__link { grid-template-columns: 1fr; }
+  .pub-list__cover { width: min(100%, 200px); }
+}
 .pub-list__title { font-size: 22px; line-height: 1.3; color: var(--marine); }
-.pub-list__title:hover { text-decoration: underline; text-decoration-color: var(--argent); text-underline-offset: 4px; }
-.pub-list__meta { font-size: 16px; line-height: 1.4; color: var(--gris-bleu); }
+.pub-list__link:hover .pub-list__title { text-decoration: underline; text-decoration-color: var(--argent); text-underline-offset: 4px; }
+.pub-list__meta { display: block; font-size: 16px; line-height: 1.4; color: var(--gris-bleu); }
 
 /* ---------- 9. Photos ---------- */
 .photo { --photo-h: 190px; display: flex; flex-direction: column; min-width: 0; }
