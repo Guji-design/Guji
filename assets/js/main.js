@@ -2,10 +2,36 @@
 const toggle = document.querySelector(".menu-toggle");
 const mobileMenu = document.getElementById("menu-mobile");
 if (toggle && mobileMenu) {
+  mobileMenu.addEventListener("click", (event) => {
+    if (!event.target.closest("a")) return;
+    toggle.setAttribute("aria-expanded", "false");
+    mobileMenu.hidden = true;
+  });
   toggle.addEventListener("click", () => {
     const open = toggle.getAttribute("aria-expanded") === "true";
     toggle.setAttribute("aria-expanded", String(!open));
     mobileMenu.hidden = open;
+  });
+}
+
+const libraryGroup = document.querySelector(".nav__group");
+if (libraryGroup) {
+  libraryGroup.addEventListener("click", (event) => {
+    if (event.target.closest(".library-menu__item")) libraryGroup.classList.add("is-dismissed");
+  });
+  const showLibrary = () => libraryGroup.classList.remove("is-dismissed");
+  libraryGroup.addEventListener("pointerenter", showLibrary);
+  libraryGroup.addEventListener("focusin", showLibrary);
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape") return;
+    if (mobileMenu && !mobileMenu.hidden) {
+      mobileMenu.hidden = true;
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.focus();
+    } else if (libraryGroup.matches(":hover, :focus-within")) {
+      if (libraryGroup.matches(":focus-within")) libraryGroup.querySelector("a").focus();
+      libraryGroup.classList.add("is-dismissed");
+    }
   });
 }
 

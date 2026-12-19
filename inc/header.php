@@ -9,6 +9,11 @@ $title = ($page['key'] ?? '') === 'accueil' || empty($page['title'])
     ? config('name')
     : $page['title'] . ' · ' . config('name');
 $path = !empty($page['key']) ? url($page['key']) : '/';
+$libraryLinks = [
+    [url('bibliotheque', null, 'articles'), 'footer.articles', 'nav.articles.note'],
+    [url('bibliotheque', null, 'documentaires'), 'nav.videos', 'nav.videos.note'],
+    [url('civisme'), 'page.civisme', 'nav.civic.note'],
+];
 $bodyClass = $page['class'] ?? nav_key();
 ?>
 <!doctype html>
@@ -65,9 +70,7 @@ $bodyClass = $page['class'] ?? nav_key();
 <?php endif; ?>
           <a class="nav__link<?= nav_key() === $key ? ' is-active' : '' ?>" href="<?= e(url($key)) ?>"<?= $path === url($key) ? ' aria-current="page"' : '' ?>><?= e(t("page.$key")) ?></a>
 <?php if ($key === 'bibliotheque'): ?>
-            <div class="nav__submenu">
-              <a class="nav__link<?= $path === url('civisme') ? ' is-active' : '' ?>" href="<?= e(url('civisme')) ?>"<?= $path === url('civisme') ? ' aria-current="page"' : '' ?>><?= e(t('page.civisme')) ?></a>
-            </div>
+            <?php include INC . "/partials/library-menu.php"; ?>
           </div>
 <?php endif; ?>
 <?php endforeach; ?>
@@ -83,7 +86,7 @@ $bodyClass = $page['class'] ?? nav_key();
 <?php foreach (array_merge(config('nav')['left'], config('nav')['right']) as $key): ?>
       <a class="menu-mobile__link<?= nav_key() === $key ? ' is-active' : '' ?>" href="<?= e(url($key)) ?>"<?= $path === url($key) ? ' aria-current="page"' : '' ?>><?= e(t("page.$key")) ?></a>
 <?php if ($key === 'bibliotheque'): ?>
-      <a class="menu-mobile__link menu-mobile__link--child<?= $path === url('civisme') ? ' is-active' : '' ?>" href="<?= e(url('civisme')) ?>"<?= $path === url('civisme') ? ' aria-current="page"' : '' ?>><?= e(t('page.civisme')) ?></a>
+      <?php include INC . "/partials/library-menu.php"; ?>
 <?php endif; ?>
 <?php endforeach; ?>
     </nav>
