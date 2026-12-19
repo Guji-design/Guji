@@ -7,6 +7,9 @@
   </main>
 
   <footer class="site-footer">
+    <div class="site-footer__signature">
+      <p class="site-footer__motto"><?= e(t('motto')) ?></p>
+    </div>
     <div class="site-footer__inner">
       <div class="site-footer__top">
         <div class="site-footer__brand">
@@ -20,15 +23,12 @@
           <p class="site-footer__heading"><?= e(t($heading)) ?></p>
           <ul class="site-footer__links">
 <?php foreach ($links as $link): ?>
-<?php if (($link[1] ?? '') === 'youtube' && !data('bibliotheque')['youtube']['url']) continue; ?>
             <li><a href="<?= e(url($link[0], null, $link[1] ?? '')) ?>"><?= e(t($link[2] ?? 'page.' . $link[0])) ?></a></li>
 <?php endforeach; ?>
           </ul>
         </nav>
 <?php endforeach; ?>
       </div>
-
-      <p class="site-footer__motto"><?= e(t('motto')) ?></p>
 
       <div class="site-footer__bottom">
         <p class="site-footer__copy"><?= e(t('copyright')) ?></p>

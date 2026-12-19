@@ -29,7 +29,7 @@ return [
     'footer' => [
         ['footer.site', [['accueil'], ['presentation'], ['parcours'], ['questions'], ['contact']]],
         ['footer.services', [['gemmes'], ['accompagnement']]],
-        ['footer.library', [['bibliotheque', 'articles', 'footer.articles'], ['bibliotheque', 'youtube', 'footer.youtube'], ['civisme']]],
+        ['footer.library', [['bibliotheque', 'articles', 'footer.articles'], ['bibliotheque', 'documentaires', 'nav.videos'], ['civisme']]],
     ],
     'legal' => ['mentions-legales', 'confidentialite'],
 

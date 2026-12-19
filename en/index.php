@@ -68,12 +68,7 @@ require __DIR__ . '/../inc/header.php';
   </div>
 </section>
 
-<div class="motto">
-  <div class="motto__row">
-    <p class="motto__quote"><?= e(t('motto')) ?></p>
-  </div>
-  <p class="motto__note">Symbols guide humankind.</p>
-</div>
+<p class="motto__note">Symbols guide humankind.</p>
 
 <?= cta() ?>
 <?php require __DIR__ . '/../inc/footer.php'; ?>
