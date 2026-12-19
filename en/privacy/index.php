@@ -21,7 +21,7 @@ require __DIR__ . '/../../inc/header.php';
 
 <section class="section">
   <div class="section__head"><h2 class="section__title">Sending and storage</h2></div>
-  <div class="section__body"><p>The form sends your enquiry and any files to Guji by email. The website does not save a copy of your message in a database. Correspondence remains in Guji’s mailbox.</p></div>
+  <div class="section__body"><p>The form sends your enquiry and any files to Guji by email. The website does not save a copy of your message in a database. Emails and attachments remain in Guji’s mailbox. To ask how long your correspondence is kept or request its deletion, you can reply directly to my email.</p></div>
 </section>
 
 <section class="section">

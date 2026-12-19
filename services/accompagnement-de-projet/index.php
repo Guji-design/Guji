@@ -17,7 +17,7 @@ require __DIR__ . '/../../inc/header.php';
 <section class="section">
   <div class="section__head"><h2 class="section__title">Le cadre de l'engagement</h2></div>
   <div class="section__body">
-    <p>La conception peut être sous-traitée à Bangkok ou vous pouvez me fournir vos conceptions assistées par ordinateur (CAO). Je choisis l'atelier, je lance la production, je contrôle la ou les pièces, je l'expédie.</p>
+    <p>Vous pouvez me confier vos fichiers de conception assistée par ordinateur (CAO) ou me demander d’organiser la conception à Bangkok. Je choisis l’atelier, suis la fabrication, contrôle chaque pièce et organise l’expédition.</p>
     <p>Nous convenons par écrit des conditions de confidentialité avant tout envoi de votre conception à l’atelier.</p>
     <div class="photo-grid photo-grid--2 photo-grid--terrain">
       <?= photo(26) ?>
@@ -27,7 +27,7 @@ require __DIR__ . '/../../inc/header.php';
 </section>
 
 <section class="section">
-  <div class="section__head"><h2 class="section__title">Les étapes</h2></div>
+  <div class="section__head"><h2 class="section__title">Les onze étapes du projet</h2></div>
   <div class="section__body">
     <?= steps([
         'Vous décrivez la pièce, les matières envisagées et la quantité souhaitée.',
@@ -43,7 +43,7 @@ require __DIR__ . '/../../inc/header.php';
         'J’organise l’expédition selon les modalités convenues avec vous.',
     ]) ?>
     <h3>Le développement de la pièce</h3>
-    <p>Avant de lancer une série, nous précisons si une pièce témoin est nécessaire, quelles caractéristiques consigner dans la fiche technique et quels rapports joindre au dossier.</p>
+    <p>Avant de lancer une série, nous décidons si une pièce témoin est nécessaire. Elle permet de vérifier les proportions, le sertissage et les finitions. Nous consignons les caractéristiques retenues dans une fiche technique et précisons les rapports à joindre au dossier.</p>
     <div class="photo-grid">
       <?= photo(52, 'photo--banner') ?>
     </div>
@@ -55,6 +55,7 @@ require __DIR__ . '/../../inc/header.php';
   <div class="section__body">
     <p>Cela tient en un constat : ma présence sur place.</p>
     <p>Des problèmes, il y en a toujours. La question est de savoir qui les voit le premier. Moi, parce que je suis dans l'atelier.</p>
+    <p>Nous fixons par écrit les étapes auxquelles vous souhaitez suivre le travail à distance, par vidéo ou en direct depuis l’atelier.</p>
   </div>
 </section>
 

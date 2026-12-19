@@ -17,7 +17,7 @@ require __DIR__ . '/../../../inc/header.php';
 <section class="section">
   <div class="section__head"><h2 class="section__title">The terms of engagement</h2></div>
   <div class="section__body">
-    <p>Design can be subcontracted in Bangkok, or you can provide your own computer-aided designs (CAD). I choose the workshop, launch production, inspect the piece or pieces, and ship them.</p>
+    <p>You can supply your own computer-aided design (CAD) files or ask me to arrange the design work in Bangkok. I select the workshop, oversee production, inspect each piece and arrange shipping.</p>
     <p>We agree the confidentiality terms in writing before I share your design with the workshop.</p>
     <div class="photo-grid photo-grid--2 photo-grid--terrain">
       <?= photo(26) ?>
@@ -27,7 +27,7 @@ require __DIR__ . '/../../../inc/header.php';
 </section>
 
 <section class="section">
-  <div class="section__head"><h2 class="section__title">The steps</h2></div>
+  <div class="section__head"><h2 class="section__title">The eleven stages of your project</h2></div>
   <div class="section__body">
     <?= steps([
         'Describe the piece, the materials you have in mind and the quantity you need.',
@@ -43,7 +43,7 @@ require __DIR__ . '/../../../inc/header.php';
         'I arrange shipping on the terms we have agreed.',
     ]) ?>
     <h3>Developing the piece</h3>
-    <p>Before a production run, we decide whether a sample is needed, which specifications to record in the technical sheet and which reports to include.</p>
+    <p>Before a production run, we decide whether to make a sample piece to check proportions, stone settings and finishes. We record the agreed specifications in a technical sheet and decide which reports to include.</p>
     <div class="photo-grid">
       <?= photo(52, 'photo--banner') ?>
     </div>
@@ -55,6 +55,7 @@ require __DIR__ . '/../../../inc/header.php';
   <div class="section__body">
     <p>It comes down to one thing: I am on site.</p>
     <p>There are always problems. The question is who sees them first. I do, because I am in the workshop.</p>
+    <p>We agree in writing when you would like to review progress remotely, through a video recording or a live call from the workshop.</p>
   </div>
 </section>
 

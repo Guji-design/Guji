@@ -21,7 +21,7 @@ require __DIR__ . '/../inc/header.php';
 
 <section class="section">
   <div class="section__head"><h2 class="section__title">Envoi et conservation</h2></div>
-  <div class="section__body"><p>Le formulaire transmet votre demande et vos fichiers à Guji par courriel. Le site ne conserve pas de copie de votre message dans une base de données. Les échanges restent dans la messagerie de Guji.</p></div>
+  <div class="section__body"><p>Le formulaire transmet votre demande et vos fichiers à Guji par courriel. Le site ne conserve pas de copie de votre message dans une base de données. Les courriels et leurs pièces jointes restent dans la messagerie de Guji. Pour connaître la durée de conservation de vos échanges ou demander leur suppression, vous pouvez répondre directement à mon courriel.</p></div>
 </section>
 
 <section class="section">

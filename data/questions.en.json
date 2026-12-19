@@ -12,9 +12,9 @@
     "items": [
       { "q": "Who signs the report?", "a": "The independent laboratory that issues the report signs it." },
       { "q": "Why “report” rather than “certificate”?", "a": "Words matter: what a laboratory issues is a gemmological report." },
-      { "q": "Which laboratory?", "a": "Where useful, I work with recognised laboratories in Bangkok. We choose one together based on the stone and your request." },
+      { "q": "Which laboratory?", "a": "We choose a recognised independent laboratory in Bangkok together, taking into account the stone’s value, its presumed origin, possible treatments and your requirements." },
       { "q": "Are the stones treated?", "a": "Some stones are treated, for example by heating. I explain which treatments have been disclosed and what I observe when examining the stone. If any doubt remains, we can ask an independent laboratory to investigate." },
-      { "q": "Where do the stones come from?", "a": "I source stones in Bangkok and Chanthaburi. They are mined in various countries. If you have a particular origin in mind, tell me when you first get in touch. We can then check whether a laboratory can give an opinion on the stone’s origin." },
+      { "q": "Where do the stones come from?", "a": "I source stones from my base in Bangkok. They are mined in various countries. If you have a particular origin in mind, tell me when you first get in touch. We can then check whether a laboratory can give an opinion on the stone’s origin." },
       { "q": "Natural or synthetic?", "a": "Natural gemstones form in nature. Synthetic gemstones are grown in a laboratory. Heating a natural stone does not make it synthetic. If there is any doubt, I suggest having the stone checked by an independent laboratory." }
     ]
   },

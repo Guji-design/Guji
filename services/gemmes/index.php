@@ -17,7 +17,7 @@ require __DIR__ . '/../../inc/header.php';
 <section class="section">
   <div class="section__head"><h2 class="section__title">Pourquoi un laboratoire tiers</h2></div>
   <div class="section__body">
-    <p>Mon examen éclaire votre choix. Lorsque c’est utile, je m’appuie sur les laboratoires reconnus de Bangkok pour faire vérifier la pierre.</p>
+    <p>J’examine personnellement chaque pierre. Lorsque sa valeur, son origine présumée, ses traitements éventuels ou votre demande le justifient, je fais appel à un laboratoire indépendant reconnu à Bangkok.</p>
     <div class="photo-grid"><?= photo(21, 'photo--banner') ?></div>
   </div>
 </section>
@@ -55,12 +55,13 @@ require __DIR__ . '/../../inc/header.php';
 
 <section class="section">
   <div class="section__head"><h2 class="section__title">Expédition</h2></div>
-  <div class="section__body"><p>J'organise l'expédition.</p></div>
+  <div class="section__body"><p>J’organise l’expédition de la pierre. Nous convenons par écrit des modalités selon sa valeur et le pays de livraison.</p></div>
 </section>
 
 <section class="section">
   <div class="section__head"><h2 class="section__title">Travailler ensemble à distance</h2></div>
-  <div class="section__body"><p>Décrivez la pierre recherchée dans le formulaire de contact. Je vous transmets mes observations sur la sélection. Nous convenons des photos ou des échanges vidéo utiles pour comparer les pierres, puis des modalités de paiement et d’expédition par écrit. Si un rapport est prévu, vous le recevez avant tout paiement.</p></div>
+  <div class="section__body"><p>Indiquez-moi la pierre recherchée, vos critères et votre budget. Je vous présente ma sélection et mes observations. Pour comparer les pierres, nous pouvons convenir d’un échange en direct ou d’un envoi de photos.</p>
+    <p>Nous fixons par écrit le prix, le mode et la date de paiement ainsi que les conditions d’expédition. Si un rapport de laboratoire est prévu, vous le recevez avant tout paiement.</p></div>
 </section>
 
 <?= cta() ?>
